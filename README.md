@@ -2,6 +2,10 @@
 
 **[Mulai di sini untuk produksi AFTER IV V6](after-iv/MULAI.md)** · [Status Hari 1–2](after-iv/episode.json) · [Template episode](after-iv/EPISODE.md)
 
+[Paket pindah AI · ZIP 5,7 MB](after-iv/AFTER-IV-V6-Pindah-AI.zip) · [Prompt ekspor Dots](after-iv/AFTER-IV-Ekspor-Master-Dots.md) · [Uji kesiapan produksi](after-iv/UJI-PRODUKSI.md)
+
+Di halaman ZIP, pilih **Download raw file**, ekstrak dan mulai dari **00-BACA-DULU.md**. Paket publik berisi dua MP4 uji, JPG pembanding, draf H01, catatan kesinambungan serta denah awal Blender. Master animasi dan rig karakter belum termasuk. [Checksum SHA-256](after-iv/SHA256SUMS).
+
 Untuk melanjutkan serial, pakai panduan V6 di atas. Prioritas sekarang adalah uji pembuka Hari 1 dengan narator orang ketiga. Kedua tokoh berakting tanpa dialog. Bagian berikut menyimpan konteks v1.1 dan draf lama, termasuk instruksi “lanjut” yang sudah digantikan untuk serial ini.
 
 ---

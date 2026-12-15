@@ -1,6 +1,8 @@
 # Memindahkan proyek Blender ke lingkungan lain
 
-Panduan ini membantu AI atau editor membedakan bahan yang bisa dipakai untuk menulis, menyunting dan melanjutkan animasi. File media dan sumber adegan disimpan oleh pemilik secara terpisah.
+Panduan ini membantu AI atau editor membedakan bahan yang bisa dipakai untuk menulis, menyunting dan melanjutkan animasi. [Paket publik](AFTER-IV-V6-Pindah-AI.zip) menyertakan dua cuplikan, gambar pembanding dan denah. Gunakan [prompt Dots](AFTER-IV-Ekspor-Master-Dots.md) untuk mengekspor master secara privat. Mengunggah prompt ke GitHub tidak menjalankan ekspor.
+
+Untuk memeriksa unduhan, cocokkan SHA-256 dengan [daftar checksum](SHA256SUMS). Ekstrak ZIP lalu jalankan `python3 verifikasi.py` di folder AFTER-IV-V6. Pemeriksaan ini hanya menguji integritas berkas paket.
 
 | Bahan | Yang bisa dilanjutkan | Yang harus diperiksa |
 |---|---|---|

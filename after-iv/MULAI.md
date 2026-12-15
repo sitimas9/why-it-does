@@ -3,6 +3,8 @@
 **Panduan kerja V6 · 15 Desember 2026 · uji Hari 1**  
 Why It Does untuk YouTube Shorts AS, Jadinya Begini untuk Facebook Indonesia. AFTER IV adalah nama kerja. Fokus awal kita membuat orang penasaran dan kembali besok. Tunda promosi produk dan ajakan belanja.
 
+[Unduh paket V6](AFTER-IV-V6-Pindah-AI.zip) · [Prompt ekspor master](AFTER-IV-Ekspor-Master-Dots.md) · [Uji produksi](UJI-PRODUKSI.md)
+
 ## Pesan untuk AI yang baru bergabung
 
 > Bantu aku sebagai penulis dan pengarah animasi. Baca panduan ini dan [status episode](episode.json). Jawab santai dalam bahasa Indonesia. Ikuti tugas terbaruku. Kalau aku cuma bilang “lanjut”, kerjakan pembuka Hari 1 dengan satu narator. Tulis satu versi VO siap baca, petunjuk suara dan gambar per detik, lalu tandai bagian yang belum ada gambarnya. Ceritakan kendala hanya jika memengaruhi hasil. Jangan mulai ulang dari pertanyaan tentang niche atau memilih karakter.
@@ -63,4 +65,4 @@ Dua klip vertikal 720 × 1280, 24 fps, dengan efek suara. Keduanya pratinjau. Be
 
 ## Serah terima
 
-Di akhir sesi catat apa yang diperiksa, hasil yang disetujui, perubahan benda, bagian yang masih usulan dan satu tugas berikutnya. Lihat [panduan aset](ASET.md) untuk pemeriksaan Blender. Gunakan [template episode](EPISODE.md) lalu perbarui status sesuai hasil nyata. Simpan proyek dan media di penyimpanan privat. GitHub publik memuat dokumentasi yang aman dibagikan. Jangan menyalin tautan privat, materi mentah atau data akun ke dalam catatan publik.
+Di akhir sesi catat apa yang diperiksa, hasil yang disetujui, perubahan benda, bagian yang masih usulan dan satu tugas berikutnya. Lihat [panduan aset](ASET.md) untuk pemeriksaan Blender. Gunakan [template episode](EPISODE.md) lalu perbarui status sesuai hasil nyata. GitHub memuat panduan dan paket contoh V6. Simpan master, rekaman mentah dan sumber tambahan di penyimpanan privat. Jangan menyalin tautan privat, materi mentah atau data akun ke dalam catatan publik.
