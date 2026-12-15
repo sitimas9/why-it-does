@@ -1,15 +1,16 @@
 # AFTER IV • Mulai di sini
 
-**Panduan kerja V6 · 15 Desember 2026 · uji Hari 1**  
-Why It Does untuk YouTube Shorts AS, Jadinya Begini untuk Facebook Indonesia. AFTER IV adalah nama kerja. Fokus awal kita membuat orang penasaran dan kembali besok. Tunda promosi produk dan ajakan belanja.
+**V6 • 15 Desember 2026 • Hari 1–7**
 
-[Unduh paket V6](AFTER-IV-V6-Pindah-AI.zip) · [Prompt ekspor master](AFTER-IV-Ekspor-Master-Dots.md) · [Uji produksi](UJI-PRODUKSI.md)
+[Status yang bisa dibaca mesin](episode.json) · [Uji suara dan gambar](UJI-PRODUKSI.md) · [Aset](ASET.md) · [Ganti latar](GANTI-LATAR.md)
 
-## Pesan untuk AI yang baru bergabung
+## Saat melanjutkan pekerjaan
 
-> Bantu aku sebagai penulis dan pengarah animasi. Baca panduan ini dan [status episode](episode.json). Jawab santai dalam bahasa Indonesia. Ikuti tugas terbaruku. Kalau aku cuma bilang “lanjut”, kerjakan pembuka Hari 1 dengan satu narator. Tulis satu versi VO siap baca, petunjuk suara dan gambar per detik, lalu tandai bagian yang belum ada gambarnya. Ceritakan kendala hanya jika memengaruhi hasil. Jangan mulai ulang dari pertanyaan tentang niche atau memilih karakter.
+> Baca episode.json dan periksa keluaran yang benar-benar tersedia. Pakai versi terbaru yang telah diperiksa. Bila diminta melanjutkan, kerjakan hanya tahap yang belum selesai. Sebutkan hasil yang berubah dan bukti pemeriksaannya. Kalau tidak memegang file proyek, lanjutkan pekerjaan editorial dari informasi yang tersedia.
 
-**Urutan acuan** — Arahan kreator yang terbaru, lalu keputusan pada panduan ini, kemudian catatan episode. Lampiran v1.1 berisi alternatif lama, termasuk monolog mekanik, dialog dua suara dan setelan TTS terdahulu. Simpan untuk sejarah. Blueprint utama masih menunggu hasil uji. Jangan pindah ke Hari 3 hanya karena rancangan Hari 2 sudah ada.
+Why It Does memakai bahasa Inggris AS untuk YouTube Shorts. Jadinya Begini memakai bahasa Indonesia untuk Facebook. Keduanya berbagi gambar dan punya ritme narasi masing-masing. Tunda promosi produk.
+
+Tujuh episode sudah punya gambar tinjau dan VO uji sintetis. Nilai keluwesan narasi secara terpisah dari tempo. Gunakan MP4 360 × 640 dengan efek suara dan takarir sebagai dasar uji VO. Cuplikan 6 dan 8 detik dalam [paket pindah AI](AFTER-IV-V6-Pindah-AI.zip) adalah pilot. Jangan memulai produksi dari cuplikan itu ketika pratinjau lengkap tersedia.
 
 ## Dunia yang perlu dikenali dalam sekali lihat
 
@@ -54,15 +55,10 @@ Pertahankan tampilan 3D V6 bergaya ilustrasi, siluet jelas, warna hangat di luar
 | H01, 6 detik | Sekitar 0,5 detik lampu padam. Air tetap mengalir sampai sekitar detik 4. Kakak tetap memegang gir dan sikat. | Apakah penonton merasakan air ini berharga? Jika perlu, potong ke permukaan air dan sisakan satu tetes dalam hening. |
 | H02, 8 detik | Sekitar 1,5 detik tetesan kena hidung. Kakak menunjuk. Sekitar detik 4 muncul jalan, lalu tiga jeriken dan ban kempis di detik 6–8. | Apakah penonton bisa menghubungkan roda yang dibawa Kakak dengan masalah di seberang? |
 
-Dua klip vertikal 720 × 1280, 24 fps, dengan efek suara. Keduanya pratinjau. Belum ada episode penuh atau VO yang disetujui. Bedakan yang terlihat, yang diusulkan, dan yang benar-benar sudah tayang.
-
-## Tugas sesuai alat yang tersedia
-
-- **Teks saja** — Serahkan narasi pendek, jeda, efek suara dan aksi per detik. Catat asumsi singkat.
-- **Bisa menyunting** — Gunakan pratinjau, gambar acuan dan diagram sederhana untuk uji cerita. Simpan VO terpisah. Ikuti durasi suara yang nyaman. Sekitar 75 detik adalah perkiraan untuk uji cerita lengkap. Uji pembukanya dulu.
-- **Bisa membuka Blender** — Periksa salinan proyek, versi, tautan aset, kamera, rig atau kontrol, dan animasi. File bernama blockout hanya denah awal. MP4 tidak menyimpan kontrol animasi. Tanpa master, beri tahu batasnya dan lanjutkan bagian editorial.
-- **Sebelum produksi** — Kreator memilih uji VO dan susunan cerita terlebih dahulu. Belum ada perintah render penuh, pembelian kredit, unggah episode atau perubahan blueprint. Render berikutnya hanya di cloud yang ditunjuk kreator.
+Dua cuplikan di tabel berasal dari uji awal 720 × 1280, 24 fps. Gunakan [catatan H01–H07](UJI-PRODUKSI.md) untuk durasi pratinjau terbaru.
 
 ## Serah terima
 
-Di akhir sesi catat apa yang diperiksa, hasil yang disetujui, perubahan benda, bagian yang masih usulan dan satu tugas berikutnya. Lihat [panduan aset](ASET.md) untuk pemeriksaan Blender. Gunakan [template episode](EPISODE.md) lalu perbarui status sesuai hasil nyata. GitHub memuat panduan dan paket contoh V6. Simpan master, rekaman mentah dan sumber tambahan di penyimpanan privat. Jangan menyalin tautan privat, materi mentah atau data akun ke dalam catatan publik.
+Catat bahasa, judul, durasi, versi gambar, nama berkas suara, hasil periksa dan satu pekerjaan berikutnya. Simpan salinan kerja terpisah. VO uji, persetujuan suara final, render HD dan izin tayang memiliki status masing-masing.
+
+Untuk membuka proyek, baca [panduan aset](ASET.md). Tinjau rencana perubahan sebelum memakai sumber daya berbayar. Jangan menaruh rekaman privat, tautan sementara atau informasi akun di catatan publik.

@@ -1,12 +1,13 @@
 # Why It Does × Jadinya Begini
 
-**[Mulai di sini untuk produksi AFTER IV V6](after-iv/MULAI.md)** · [Status Hari 1–2](after-iv/episode.json) · [Template episode](after-iv/EPISODE.md)
+[Mulai di sini](after-iv/MULAI.md) · [Status Hari 1–7](after-iv/episode.json) · [Panduan ganti latar](after-iv/GANTI-LATAR.md) · [Template episode](after-iv/EPISODE.md)
 
-[Paket pindah AI · ZIP 5,7 MB](after-iv/AFTER-IV-V6-Pindah-AI.zip) · [Prompt ekspor Dots](after-iv/AFTER-IV-Ekspor-Master-Dots.md) · [Uji kesiapan produksi](after-iv/UJI-PRODUKSI.md)
+**AFTER IV • V6**  
+Tujuh episode memiliki pratinjau untuk ponsel dalam bahasa Indonesia dan Inggris. Keempat belas versi bersuara untuk uji tempo sudah lolos pemeriksaan teknis. Tahap berikutnya adalah meninjau pelafalan dan pembawaan narator. Versi rilis HD belum disetujui. Baca [catatan produksi](after-iv/UJI-PRODUKSI.md) sebelum menjadwalkan pekerjaan baru.
 
-Di halaman ZIP, pilih **Download raw file**, ekstrak dan mulai dari **00-BACA-DULU.md**. Paket publik berisi dua MP4 uji, JPG pembanding, draf H01, catatan kesinambungan serta denah awal Blender. Master animasi dan rig karakter belum termasuk. [Checksum SHA-256](after-iv/SHA256SUMS).
+[Paket contoh V6](after-iv/AFTER-IV-V6-Pindah-AI.zip) berisi dua uji pembuka, gambar pembanding dan denah awal. Lihat [panduan aset](after-iv/ASET.md) dan [checksum](after-iv/SHA256SUMS) untuk membedakan versi.
 
-Untuk melanjutkan serial, pakai panduan V6 di atas. Prioritas sekarang adalah uji pembuka Hari 1 dengan narator orang ketiga. Kedua tokoh berakting tanpa dialog. Bagian berikut menyimpan konteks v1.1 dan draf lama, termasuk instruksi “lanjut” yang sudah digantikan untuk serial ini.
+Untuk memakai alur ini di seri lain, tentukan satu kebutuhan tokoh, satu hal yang terlihat janggal dan satu perubahan yang bisa diperlihatkan. Ganti latar dan aturan dunia lewat [profil cerita](after-iv/GANTI-LATAR.md). Arsip v1.1 di bawah mendokumentasikan keputusan lama.
 
 ---
 

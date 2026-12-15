@@ -1,10 +1,37 @@
-# AFTER IV • Dari pratinjau ke produksi rutin
+# AFTER IV • Catatan produksi Hari 1–7
 
-**15 Desember 2026 · Siap uji Hari 1. Produksi rutin belum teruji.**
+**15 Desember 2026**  
+Setiap hari memiliki dua pratinjau vertikal 360 × 640 pada 30 fps. Ketujuh paket sumber dan 14 MP4 cocok dengan daftar SHA-256 saat serah terima. Durasi total per bahasa 374 detik. Versi uji tempo menggunakan suara sintetis Flite. Pelafalan Indonesia masih terdengar beraksen. Kreator belum menyetujui suara final, rilis HD atau publikasi.
+
+## Pemeriksaan audio
+
+Sebanyak 513 potongan takarir dikelompokkan menjadi 306 bagian bacaan. Seluruh 14 versi bersuara lulus dekode. Hash H.264 tiap versi cocok dengan MP4 sumber, mencakup 22.440 frame untuk dua bahasa. WAV mono 48 kHz tersimpan terpisah agar editor dapat mengganti narasi tanpa mengubah gambar. Folder publik ini hanya mendokumentasikan hasil uji.
+
+| Hari | Detik | Cerita | Apa yang diperiksa |
+|---|---:|---|---|
+| H01 | 59 | Air yang masih mengalir | Tunjukkan lampu padam sebelum aliran berhenti. |
+| H02 | 53 | Tiga jeriken dalam satu perjalanan | Biarkan tetes air terdengar sebelum jawaban tentang roda. |
+| H03 | 52 | Roda dan ambang pintu | Perlihatkan perbandingan dua roda dengan beban sama. |
+| H04 | 52 | Gir untuk tanjakan | Jaga arah rantai dan posisi jendela sebagai patokan. |
+| H05 | 52 | Pesan lewat dua gelas | Jeda agar dua ketukan bisa dibedakan dari suara latar. |
+| H06 | 52 | Lampu dan dinamo | Perlihatkan apa yang berputar dan kapan lampu pertama padam. |
+| H07 | 54 | Sisa cahaya | Pertahankan perbedaan terang antara lampu aktif dan nyala sisa. |
+
+## Melanjutkan dari pratinjau
+
+1. Pastikan episode dan bahasa cocok. Salin gambar yang sudah lolos. Pertahankan versi asli hingga selesai membandingkan hasil.
+2. Gunakan takarir dari paket sunting episode. Draf produksi lebih awal memuat dua kalimat Indonesia yang kemudian berubah pada H01 dan H02. Kelompokkan teks pendek menjadi kalimat yang enak diucapkan. Periksa akhir kalimat melintasi pergantian kamera, terutama H06 versi Inggris.
+3. Rekam satu narator per bahasa. Pisahkan suara kering, efek dan takarir. Sisakan ruang untuk motor yang mati, tetes air dan ketukan. Jangan gandakan efek dari MP4 dan stem.
+4. Untuk perubahan audio saja, salin aliran video langsung. Bandingkan jumlah frame, hash aliran H.264 dan panjang trek audio dengan sumber. Dengarkan versi gabungan di ponsel. Bila narasi terasa dikejar waktu, utamakan revisi kalimat dan mintakan keputusan untuk perubahan teks yang sudah melekat pada gambar.
+5. Catat status setiap versi dan bagian yang perlu diperbaiki. Bedakan uji tempo dengan persetujuan pembawaan narator. Simpan hasil di ruang kerja privat sebelum ada izin tayang.
+
+## Jejak uji awal
+
+Catatan di bawah berasal dari tahap dua pilot dan dipertahankan untuk pembanding.
 
 Paket publik berisi contoh kerja 6 dan 8 detik. Satu episode utuh belum melewati siklus naskah, pengisian suara, penyuntingan, revisi dan persetujuan. Gunakan langkah berikut sebagai usulan uji, sesuaikan dengan anggaran kreator.
 
-## Urutan uji yang hemat render
+### Urutan uji yang hemat render
 
 | Tahap | Gunakan | Bukti yang dicari |
 |---|---|---|
@@ -16,7 +43,7 @@ Paket publik berisi contoh kerja 6 dan 8 detik. Satu episode utuh belum melewati
 
 Pengerjaan naskah dan daftar gambar untuk beberapa hari bisa berjalan sambil menunggu master. Jangan memesan banyak render berdasarkan perkiraan dua jam untuk 336 frame. Angka itu berasal dari uji awal dan tidak mencakup semua revisi. Lama produksi per episode perlu diukur.
 
-## Catatan satu putaran
+### Catatan satu putaran
 
 | Ukuran | H01 | H02 |
 |---|---|---|

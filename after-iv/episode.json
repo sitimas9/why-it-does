@@ -1,10 +1,10 @@
 {
   "series": "AFTER IV",
-  "as_of": "2026-12-15",
   "version": "V6",
-  "phase": "uji cerita, pratinjau visual tersedia",
+  "as_of": "2026-12-15",
+  "phase": "Pratinjau gambar dan VO uji lengkap untuk ditinjau. Suara final belum disetujui.",
   "current_episode": "H01",
-  "next_task": "Uji pembuka H01 dalam bahasa Indonesia dengan gambar yang sudah ada. Pisahkan teks VO dari arahan akting.",
+  "next_task": "Cek versi terbaru sebelum menyunting. Nilai naturalitas dan jeda narator pada pratinjau H01, lalu H02–H07. Jangan antrekan ulang visual yang telah lolos.",
   "working_choices": {
     "voices_per_language": 1,
     "pov": "orang ketiga",
@@ -17,23 +17,128 @@
     "blueprint_update_approved": false,
     "affiliate_now": false
   },
+  "review": {
+    "languages": [
+      "id-ID",
+      "en-US"
+    ],
+    "width": 360,
+    "height": 640,
+    "fps": 30,
+    "audio_sample_rate_hz": 48000,
+    "visual_file_count": 14,
+    "source_archives": 7,
+    "vo_final_approved": false,
+    "hd_rendered": false,
+    "publication": false,
+    "vo_guide_count": 14,
+    "unchanged_video_streams": 14,
+    "verified_frames_across_both_languages": 22440,
+    "vo_guide": "Flite untuk uji tempo, termasuk pelafalan khusus Indonesia"
+  },
   "episodes": [
     {
       "id": "H01",
-      "question": "Pompanya mati. Kok airnya masih ngalir?",
-      "preview": {"seconds": 6, "fps": 24, "frames": 144, "vo": false},
-      "observed": ["Lampu padam", "Air terus mengalir lalu berhenti", "Rani memegang wadah bening berkeran jingga", "Kakak memegang gir dan sikat"],
-      "proposed": ["Penampang tangki bertekanan", "Bilas gir memakai keran kecil", "Arahkan perhatian ke gerobak di seberang"],
-      "continuity": "Air tersimpan di wadah saat keran utama berhenti. Gir harus sempat dibersihkan sebelum awal H02.",
-      "gap": "Adegan mencari ember memerlukan gambar tambahan. Jangan menyebutnya terjadi di preview."
+      "story": "Air yang masih mengalir",
+      "preview": {
+        "seconds": 59,
+        "fps": 30,
+        "frames": 1770,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Tunjukkan lampu padam sebelum aliran berhenti.",
+      "continuity": "Gir bersih, persediaan air menipis, ban gerobak kempis.",
+      "pilot": {
+        "seconds": 6,
+        "fps": 24,
+        "frames": 144,
+        "vo": false
+      }
     },
     {
       "id": "H02",
-      "question": "Bagaimana membawa tiga jeriken dalam satu perjalanan?",
-      "preview": {"seconds": 8, "fps": 24, "frames": 192, "vo": false},
-      "observed": ["Lampu tetap mati", "Gir bersih di meja", "Galon kosong yang berbeda dari wadah berkeran", "Roda lepas di tangan Kakak", "Tiga jeriken di rak dan ban gerobak kempis"],
-      "proposed": ["Perbaiki roda", "Bandingkan gaya di gagang ketika beban yang sama digeser mendekati roda"],
-      "continuity": "Jangan pasang roda baru sebelum masalah ban diperlihatkan. Ambang pintu adalah opsi untuk episode berikutnya."
+      "story": "Tiga jeriken dalam satu perjalanan",
+      "preview": {
+        "seconds": 53,
+        "fps": 30,
+        "frames": 1590,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Biarkan tetes air terdengar sebelum jawaban tentang roda.",
+      "continuity": "Tiga jeriken masih penuh dan gerobak berhenti di ambang.",
+      "pilot": {
+        "seconds": 8,
+        "fps": 24,
+        "frames": 192,
+        "vo": false
+      }
+    },
+    {
+      "id": "H03",
+      "story": "Roda dan ambang pintu",
+      "preview": {
+        "seconds": 52,
+        "fps": 30,
+        "frames": 1560,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Perlihatkan perbandingan dua roda dengan beban sama.",
+      "continuity": "Papan membantu roda melewati ambang. Jalan berikutnya menanjak."
+    },
+    {
+      "id": "H04",
+      "story": "Gir untuk tanjakan",
+      "preview": {
+        "seconds": 52,
+        "fps": 30,
+        "frames": 1560,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Jaga arah rantai dan posisi jendela sebagai patokan.",
+      "continuity": "Kiriman tiba. Pesan dari gudang tidak terdengar."
+    },
+    {
+      "id": "H05",
+      "story": "Pesan lewat dua gelas",
+      "preview": {
+        "seconds": 52,
+        "fps": 30,
+        "frames": 1560,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Jeda agar dua ketukan bisa dibedakan dari suara latar.",
+      "continuity": "Dua lampu ditemukan tanpa baterai."
+    },
+    {
+      "id": "H06",
+      "story": "Lampu dan dinamo",
+      "preview": {
+        "seconds": 52,
+        "fps": 30,
+        "frames": 1560,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Perlihatkan apa yang berputar dan kapan lampu pertama padam.",
+      "continuity": "Lampu kedua masih menyala setelah roda berhenti."
+    },
+    {
+      "id": "H07",
+      "story": "Sisa cahaya",
+      "preview": {
+        "seconds": 54,
+        "fps": 30,
+        "frames": 1620,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Pertahankan perbedaan terang antara lampu aktif dan nyala sisa.",
+      "continuity": "Papan kembali lurus dan bengkel dibuka lagi."
     }
   ]
 }
