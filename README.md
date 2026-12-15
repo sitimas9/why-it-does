@@ -1,5 +1,14 @@
 # Why It Does × Jadinya Begini
 
+**[Mulai di sini untuk produksi AFTER IV V6](after-iv/MULAI.md)** · [Status Hari 1–2](after-iv/episode.json) · [Template episode](after-iv/EPISODE.md)
+
+Untuk melanjutkan serial, pakai panduan V6 di atas. Prioritas sekarang adalah uji pembuka Hari 1 dengan narator orang ketiga. Kedua tokoh berakting tanpa dialog. Bagian berikut menyimpan konteks v1.1 dan draf lama, termasuk instruksi “lanjut” yang sudah digantikan untuk serial ini.
+
+---
+
+<details>
+<summary>Arsip v1.1 · Panduan kanal dan dua draf awal</summary>
+
 **Panduan kreatif publik · v1.1 · 15 Desember 2026 WIB**
 
 Dua kanal edukasi, satu eksperimen cerita. Setelah Perang Dunia Keempat, seorang mekanik mencoba membuka kembali bengkel sepedanya. Setiap hari ia menemukan satu cara untuk memulihkan fungsi yang hilang. Setiap episode menjawab satu pertanyaan yang bisa diuji di dunia nyata.
@@ -263,3 +272,5 @@ Untuk Hari 1, bila gaya ini disetujui, coba pertahankan mekanisme tangki dan dis
 ---
 
 **Titik lanjut** — Lihat bagian 2 untuk posisi terakhir. Semua arahan pratinjau di atas adalah bahan yang hanya dijalankan atas permintaan kreator.
+
+</details>

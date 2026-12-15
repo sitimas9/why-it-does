@@ -1,0 +1,39 @@
+{
+  "series": "AFTER IV",
+  "as_of": "2026-12-15",
+  "version": "V6",
+  "phase": "uji cerita, pratinjau visual tersedia",
+  "current_episode": "H01",
+  "next_task": "Uji pembuka H01 dalam bahasa Indonesia dengan gambar yang sudah ada. Pisahkan teks VO dari arahan akting.",
+  "working_choices": {
+    "voices_per_language": 1,
+    "pov": "orang ketiga",
+    "dialogue": false,
+    "lip_sync": false,
+    "narrator_id_ID": "Camuy (pilihan uji, rekaman belum disetujui)",
+    "narrator_en_US": null,
+    "full_render_approved": false,
+    "publish_approved": false,
+    "blueprint_update_approved": false,
+    "affiliate_now": false
+  },
+  "episodes": [
+    {
+      "id": "H01",
+      "question": "Pompanya mati. Kok airnya masih ngalir?",
+      "preview": {"seconds": 6, "fps": 24, "frames": 144, "vo": false},
+      "observed": ["Lampu padam", "Air terus mengalir lalu berhenti", "Rani memegang wadah bening berkeran jingga", "Kakak memegang gir dan sikat"],
+      "proposed": ["Penampang tangki bertekanan", "Bilas gir memakai keran kecil", "Arahkan perhatian ke gerobak di seberang"],
+      "continuity": "Air tersimpan di wadah saat keran utama berhenti. Gir harus sempat dibersihkan sebelum awal H02.",
+      "gap": "Adegan mencari ember memerlukan gambar tambahan. Jangan menyebutnya terjadi di preview."
+    },
+    {
+      "id": "H02",
+      "question": "Bagaimana membawa tiga jeriken dalam satu perjalanan?",
+      "preview": {"seconds": 8, "fps": 24, "frames": 192, "vo": false},
+      "observed": ["Lampu tetap mati", "Gir bersih di meja", "Galon kosong yang berbeda dari wadah berkeran", "Roda lepas di tangan Kakak", "Tiga jeriken di rak dan ban gerobak kempis"],
+      "proposed": ["Perbaiki roda", "Bandingkan gaya di gagang ketika beban yang sama digeser mendekati roda"],
+      "continuity": "Jangan pasang roda baru sebelum masalah ban diperlihatkan. Ambang pintu adalah opsi untuk episode berikutnya."
+    }
+  ]
+}
