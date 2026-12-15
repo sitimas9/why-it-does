@@ -1,0 +1,34 @@
+{
+  "id": "stranded",
+  "title": "STRANDED",
+  "status": "draft",
+  "transition": "independent",
+  "setting": "Pulau berbatu selepas hujan, hari pertama di pantai.",
+  "characters": [
+    "Rani",
+    "Kakak"
+  ],
+  "wardrobe": {
+    "Rani": "Kemeja merah bata berlengan gulung, sanggul dan ikat kuning.",
+    "Kakak": "Kaus hijau kebiruan, kain jingga di pinggang."
+  },
+  "goal": "Memindahkan peti kain sebelum ombak berikutnya.",
+  "available": [
+    "peti yang sama",
+    "dua batang bulat",
+    "papan rata",
+    "pasir padat"
+  ],
+  "exclude": [
+    "sisa perang",
+    "bengkel",
+    "gerobak jingga",
+    "tangki tekanan",
+    "riwayat H07"
+  ],
+  "question": "Apa yang berubah saat alas peti menggelinding di atas batang?",
+  "opening": "Rani menggeser peti dengan satu tangan setelah Kakak gagal menariknya. Salah satu batang tertinggal.",
+  "visual_test": "Pertahankan peti, isi dan papan. Bandingkan geser dengan rol di atas papan. Tunjukkan kontak rol, lalu uji batasnya di pasir lunak.",
+  "claim_status": "Periksa pengaruh permukaan dan deformasi sebelum merekam.",
+  "next": "Bagaimana memindahkan batang dari belakang ke depan tanpa berhenti lama?"
+}

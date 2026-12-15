@@ -1,6 +1,10 @@
 # Memindahkan proyek Blender ke lingkungan lain
 
-Panduan ini membantu AI atau editor membedakan bahan yang bisa dipakai untuk menulis, menyunting dan melanjutkan animasi. [Paket publik](AFTER-IV-V6-Pindah-AI.zip) menyertakan dua cuplikan, gambar pembanding dan denah. Gunakan [prompt Dots](AFTER-IV-Ekspor-Master-Dots.md) untuk mengekspor master secara privat. Mengunggah prompt ke GitHub tidak menjalankan ekspor.
+Panduan ini membantu AI atau editor membedakan bahan yang bisa dipakai untuk menulis, menyunting dan melanjutkan animasi. [Paket publik](AFTER-IV-V6-Pindah-AI.zip) menyertakan dua cuplikan, gambar pembanding dan denah. [Master Lite](aset/AFTER-IV-V6-Master-Lite.zip) berisi master Blender 4.3.2 yang bisa diedit, dua adegan pilot, panduan rig, pose dan gambar pembanding. Tidak ada foley terpisah atau checkpoint di Lite. Versi ini sudah diuji dengan autoexec mati dan kedua scene aktif secara bergantian. Rujukan “privat” di dalam arsip berasal dari saat ekspor. Master Lite kini disertakan di repo atas permintaan pemilik.
+
+[ZIP produksi](batch-01/AFTER-IV-H01-H07-Produksi.zip) berisi arahan awal, naskah dan SRT draf. [Instruksi asli](batch-01/AFTER-IV-H01-H07-Dots.md) adalah arsip. Jangan menjalankan kembali tugas gambar yang telah selesai. Untuk pekerjaan audio gunakan [naskah terbaru per bahasa](vo/rekaman.json).
+
+Gunakan [prompt Dots](AFTER-IV-Ekspor-Master-Dots.md) untuk mengekspor master secara privat. Mengunggah prompt ke GitHub tidak menjalankan ekspor.
 
 Untuk memeriksa unduhan, cocokkan SHA-256 dengan [daftar checksum](SHA256SUMS). Ekstrak ZIP lalu jalankan `python3 verifikasi.py` di folder AFTER-IV-V6. Pemeriksaan ini hanya menguji integritas berkas paket.
 
@@ -20,3 +24,5 @@ Untuk memeriksa unduhan, cocokkan SHA-256 dengan [daftar checksum](SHA256SUMS). 
 5. Catat bukti yang benar-benar diperiksa dan bagian yang gagal. Jika hanya ada denah atau pratinjau, lanjutkan naskah atau susunan adegan. Jangan membuat ulang wajah dari nol selama sumber asli masih bisa dipulihkan.
 
 Simpan master sumber tanpa perubahan. Buat salinan kerja per episode, pisahkan rekaman narator, efek, subtitle dan ekspor setiap bahasa. Catat versi induk untuk tiap perubahan.
+
+Jalankan `sha256sum -c SHA256-PAKET.txt` dari folder after-iv untuk memeriksa [dua ZIP tambahan](SHA256-PAKET.txt).

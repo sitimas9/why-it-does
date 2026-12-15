@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "active": "after-iv",
+  "default_transition": "independent",
+  "worlds": [
+    {
+      "id": "after-iv",
+      "title": "AFTER IV",
+      "status": "active",
+      "premise": "Pascaperang, dua saudara memulihkan fungsi bengkel.",
+      "profile": "../after-iv/MULAI.md",
+      "memory": "../after-iv/episode.json"
+    },
+    {
+      "id": "stranded",
+      "title": "STRANDED",
+      "status": "draft",
+      "premise": "Terdampar, memindahkan barang sebelum ombak naik.",
+      "profile": "stranded/profil.json",
+      "memory": "stranded/memori.json"
+    },
+    {
+      "id": "back-in-time",
+      "title": "BACK IN TIME",
+      "status": "idea",
+      "premise": "Pendinginan tanpa listrik di kota kuno.",
+      "profile": null,
+      "memory": null
+    },
+    {
+      "id": "red-planet",
+      "title": "RED PLANET",
+      "status": "idea",
+      "premise": "Hubungan tekanan dan titik didih di Mars.",
+      "profile": null,
+      "memory": null
+    },
+    {
+      "id": "the-last-city",
+      "title": "THE LAST CITY",
+      "status": "idea",
+      "premise": "Cara sebuah bangunan memperoleh listrik.",
+      "profile": null,
+      "memory": null
+    },
+    {
+      "id": "what-if",
+      "title": "WHAT IF",
+      "status": "idea",
+      "premise": "Eksperimen pikiran dengan gravitasi berbeda.",
+      "profile": null,
+      "memory": null
+    }
+  ]
+}

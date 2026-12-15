@@ -1,13 +1,28 @@
 # Why It Does × Jadinya Begini
 
-[Mulai di sini](after-iv/MULAI.md) · [Status Hari 1–7](after-iv/episode.json) · [Panduan ganti latar](after-iv/GANTI-LATAR.md) · [Template episode](after-iv/EPISODE.md)
+**Satu pertanyaan sains dalam setiap petualangan Rani dan Kakak.** Latar, kostum dan masalah boleh berganti. Penonton mengenali mereka dari cara Rani mengamati dan cara Kakak mencoba.
 
-**AFTER IV • V6**  
-Tujuh episode memiliki pratinjau untuk ponsel dalam bahasa Indonesia dan Inggris. Keempat belas versi bersuara untuk uji tempo sudah lolos pemeriksaan teknis. Tahap berikutnya adalah meninjau pelafalan dan pembawaan narator. Versi rilis HD belum disetujui. Baca [catatan produksi](after-iv/UJI-PRODUKSI.md) sebelum menjadwalkan pekerjaan baru.
+[Mulai untuk AI](AGENTS.md) · [Identitas lintas musim](serial/IDENTITAS.md) · [Daftar dunia](serial/dunia.json) · [Cara pindah latar](serial/PINDAH.md)
 
-[Paket contoh V6](after-iv/AFTER-IV-V6-Pindah-AI.zip) berisi dua uji pembuka, gambar pembanding dan denah awal. Lihat [panduan aset](after-iv/ASET.md) dan [checksum](after-iv/SHA256SUMS) untuk membedakan versi.
+## Mulai dari pekerjaan yang tepat
 
-Untuk memakai alur ini di seri lain, tentukan satu kebutuhan tokoh, satu hal yang terlihat janggal dan satu perubahan yang bisa diperlihatkan. Ganti latar dan aturan dunia lewat [profil cerita](after-iv/GANTI-LATAR.md). Arsip v1.1 di bawah mendokumentasikan keputusan lama.
+| Kebutuhan | Buka |
+|---|---|
+| Lanjut AFTER IV | [Panduan](after-iv/MULAI.md) dan [status tiap episode](after-iv/episode.json) |
+| Ganti suara tanpa render ulang | [Urutan kerja](after-iv/vo/README.md) dan [14 naskah terpisah](after-iv/vo/rekaman.json) |
+| Ambil karakter dan adegan | [Master Lite · 3,16 MB](after-iv/aset/AFTER-IV-V6-Master-Lite.zip) dan [panduan aset](after-iv/ASET.md) |
+| Pelajari perencanaan tujuh hari | [Arahan awal](after-iv/batch-01/AFTER-IV-H01-H07-Dots.md) dan [ZIP produksi](after-iv/batch-01/AFTER-IV-H01-H07-Produksi.zip) |
+| Lihat pilot awal | [Paket V6 · 5,7 MB](after-iv/AFTER-IV-V6-Pindah-AI.zip) berisi cuplikan 6 dan 8 detik serta denah |
+| Coba latar lain | [Contoh pulau](serial/stranded/profil.json) atau [contoh pasar](after-iv/GANTI-LATAR.md) |
+| Periksa perpindahan sesi | [Uji penerimaan](serial/UJI.md) dan [catatan versi](CHANGELOG.md) |
+
+**Posisi kerja** · V6 memiliki 14 video tinjau dengan narator uji Flite. H01 Indonesia sekarang memakai edit V7 selama 124 detik. Pertahankan 6 detik pertama dengan Camuy. H01 Inggris masih 59 detik. Jangan menimpa pratinjau, menjalankan ulang batch lama atau menganggap rilis HD sudah disetujui.
+
+## Pesan untuk sesi baru
+
+> Baca AGENTS.md, buka profil yang dipilih, lalu cek status episode dan bahasanya. Lanjutkan hanya pekerjaan yang belum selesai. Kalau aku menyebut dunia lain, buat draf terpisah. Sebutkan secara ringkas apa yang kamu pakai kembali dan apa yang benar-benar berubah.
+
+Untuk navigasi tanpa alat, semua panduan dapat dibaca sebagai Markdown dan JSON. Folder ini memuat materi pengembangan. Belum ada ketentuan penjualan atau lisensi komersial yang ditetapkan dalam pembaruan ini.
 
 ---
 

@@ -1,6 +1,10 @@
 # AFTER IV • Mulai di sini
 
-**V6 • 15 Desember 2026 • Hari 1–7**
+**V6 dan H01 ID V7 • Hari 1–7**
+
+[Identitas lintas musim](../serial/IDENTITAS.md) · [Naskah terbaru](vo/README.md)
+
+H01 versi Indonesia memakai edit V7 berdurasi 124 detik. Pertahankan 6 detik awal dan lanjutkan rekaman setelahnya. H01 Inggris serta H02–H07 tetap memakai gambar V6. Petunjuk uji di bawah menjelaskan versi awal.
 
 [Status yang bisa dibaca mesin](episode.json) · [Uji suara dan gambar](UJI-PRODUKSI.md) · [Aset](ASET.md) · [Ganti latar](GANTI-LATAR.md)
 

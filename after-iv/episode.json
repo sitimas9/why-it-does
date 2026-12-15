@@ -2,16 +2,16 @@
   "series": "AFTER IV",
   "version": "V6",
   "as_of": "2026-12-15",
-  "phase": "Pratinjau gambar dan VO uji lengkap untuk ditinjau. Suara final belum disetujui.",
+  "phase": "V6 memiliki 14 VO uji. H01 ID berlanjut ke edit V7 dengan pembuka Camuy.",
   "current_episode": "H01",
-  "next_task": "Cek versi terbaru sebelum menyunting. Nilai naturalitas dan jeda narator pada pratinjau H01, lalu H02–H07. Jangan antrekan ulang visual yang telah lolos.",
+  "next_task": "Cek rekaman terbaru untuk bahasa yang diminta. H01 ID mulai dari detik 6 V7. Pertahankan gambar dan pembuka. Lihat vo/rekaman.json sebelum mengambil keputusan.",
   "working_choices": {
     "voices_per_language": 1,
     "pov": "orang ketiga",
     "dialogue": false,
     "lip_sync": false,
-    "narrator_id_ID": "Camuy (pilihan uji, rekaman belum disetujui)",
-    "narrator_en_US": null,
+    "narrator_id_ID": "Camuy, pembuka H01 ID sudah digunakan",
+    "narrator_en_US": "Lani, kandidat draf",
     "full_render_approved": false,
     "publish_approved": false,
     "blueprint_update_approved": false,
@@ -34,7 +34,8 @@
     "vo_guide_count": 14,
     "unchanged_video_streams": 14,
     "verified_frames_across_both_languages": 22440,
-    "vo_guide": "Flite untuk uji tempo, termasuk pelafalan khusus Indonesia"
+    "vo_guide": "Flite untuk uji tempo, termasuk pelafalan khusus Indonesia",
+    "scope": "V6, versi uji tempo"
   },
   "episodes": [
     {
@@ -54,6 +55,19 @@
         "fps": 24,
         "frames": 144,
         "vo": false
+      },
+      "edit_id_ID": {
+        "version": "V7",
+        "seconds": 124,
+        "recorded_intro_s": 6,
+        "next_recording_start_s": 6,
+        "vo_final_approved": false,
+        "source_video": "AFTER-IV-H01-V7-ID-PENDING-VO.mp4"
+      },
+      "edit_en_US": {
+        "version": "V6",
+        "seconds": 59,
+        "vo_final_approved": false
       }
     },
     {
@@ -140,5 +154,6 @@
       "check": "Pertahankan perbedaan terang antara lampu aktif dan nyala sisa.",
       "continuity": "Papan kembali lurus dan bengkel dibuka lagi."
     }
-  ]
+  ],
+  "vo_manifest": "vo/rekaman.json"
 }

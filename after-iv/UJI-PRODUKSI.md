@@ -1,11 +1,14 @@
 # AFTER IV • Catatan produksi Hari 1–7
 
-**15 Desember 2026**  
+**Pengukuran V6 · 15 Desember 2026**
+
+H01 ID sekarang memiliki [edit V7 sepanjang 124 detik](vo/README.md). Statistik di bawah hanya mengacu pada arsip V6.
+
 Setiap hari memiliki dua pratinjau vertikal 360 × 640 pada 30 fps. Ketujuh paket sumber dan 14 MP4 cocok dengan daftar SHA-256 saat serah terima. Durasi total per bahasa 374 detik. Versi uji tempo menggunakan suara sintetis Flite. Pelafalan Indonesia masih terdengar beraksen. Kreator belum menyetujui suara final, rilis HD atau publikasi.
 
 ## Pemeriksaan audio
 
-Sebanyak 513 potongan takarir dikelompokkan menjadi 306 bagian bacaan. Seluruh 14 versi bersuara lulus dekode. Hash H.264 tiap versi cocok dengan MP4 sumber, mencakup 22.440 frame untuk dua bahasa. WAV mono 48 kHz tersimpan terpisah agar editor dapat mengganti narasi tanpa mengubah gambar. Folder publik ini hanya mendokumentasikan hasil uji.
+Sebanyak 513 potongan takarir dikelompokkan menjadi 306 bagian bacaan. Seluruh 14 versi bersuara lulus dekode. Hash H.264 tiap versi cocok dengan MP4 sumber, mencakup 22.440 frame untuk dua bahasa. WAV mono 48 kHz tersimpan terpisah agar editor dapat mengganti narasi tanpa mengubah gambar. Rekaman uji disimpan terpisah dari teks narator.
 
 | Hari | Detik | Cerita | Apa yang diperiksa |
 |---|---:|---|---|
@@ -47,7 +50,7 @@ Pengerjaan naskah dan daftar gambar untuk beberapa hari bisa berjalan sambil men
 
 | Ukuran | H01 | H02 |
 |---|---|---|
-| Bahan visual tersedia | Pratinjau 6 dtk | Pratinjau 8 dtk |
+| Bahan visual tersedia | Edit ID 124 dtk dan EN 59 dtk | Edit ID dan EN 53 dtk |
 | VO final | Belum | Belum |
 | Durasi episode disetujui | — | — |
 | Durasi gambar 3D baru / pakai ulang | — | — |
