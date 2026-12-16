@@ -1,6 +1,8 @@
 # Why It Does · Blueprint 2.1
 
-**Satu masalah yang dekat dengan penonton, satu percobaan yang terlihat, satu hal yang bisa mereka pakai.** Kreator menulis naskah. ChatGPT mencari ide, memeriksa klaim dan menyiapkan VO. Dot mengerjakan animasi 2D, pemasangan suara dan pemeriksaan akhir.
+**Satu masalah yang dekat dengan penonton, satu percobaan yang terlihat, satu hal yang bisa mereka pakai.** Kreator mengurus naskah, VO dan publikasi. ChatGPT mencari ide dan meninjau hasil. Dot mengerjakan visual, master bisu, subtitle dan pemeriksaan.
+
+[Pedoman produksi](bible/PRODUKSI.md) memuat pola cerita, gaya visual, aturan dua bahasa dan alur kerja di Dots Cloud. Pembaruan publik terbatas pada aturan yang dapat dipakai lintas episode. Simpan materi produksi dan status terbaru setiap episode secara privat.
 
 [Mulai dengan AI](PROMPT-MULAI.md) · [Kirim instruksi ke Dot](PROMPT-DOT.md) · [Metode](bible/METODE.md) · [Status episode](worlds/after-iv/episode.json)
 
@@ -45,4 +47,4 @@ Perintah terakhir menghasilkan `private/H01-ID/AFTER-IV-H01-ID-Camuy.mp4` dan la
 | Mengubah gambar sesuai arahan kreator | [Proyek Remotion](engine/remotion/README.md) · React, SVG, Sharp, FFmpeg |
 | Memindahkan karakter ke dunia baru | [Identitas](bible/IDENTITAS.md), [dunia](bible/dunia.json) dan [prosedur pindah](bible/PINDAH.md) |
 
-H02–H07 masih berupa rujukan lama. Jangan memprosesnya sebagai episode gaya baru. STRANDED masih draf. Riwayat versi lama disimpan terpisah. Untuk distribusi, periksa [draf lisensi](LICENSE-DRAFT.md) dan keluarkan seluruh media privat. [Catatan perubahan](CHANGELOG.md).
+Gunakan arahan privat terbaru dari kreator untuk menentukan episode yang sudah disetujui. Acuan lama tidak memberi izin produksi. STRANDED masih draf. Riwayat versi lama disimpan terpisah. Untuk distribusi, periksa [draf lisensi](LICENSE-DRAFT.md) dan keluarkan seluruh media privat. [Catatan perubahan](CHANGELOG.md).

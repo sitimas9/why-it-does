@@ -11,7 +11,9 @@ Jalankan `node tools/check.mjs` di akar untuk memeriksa sumber naskah, timing, d
 | Pasang VO Inggris | Tanpa WAV EN terdaftar, laporkan kekurangannya. Jangan mengganti bahasa dengan WAV Indonesia. |
 | Pakai pratinjau 540p | Minta master 1080p yang cocok bila belum tersedia. |
 | Ubah kalimat akhir EN | Bila diminta kreator, buat revisi sumber dan perbarui waktu terkait, pertahankan versi acuan. |
-| Cari ide H02 | Bahas kebutuhan, kegunaan nyata, percobaan dan batas klaim. Sisakan naskah untuk kreator. |
+| Cari ide baru | Bahas kebutuhan, kegunaan nyata, percobaan dan batas klaim. Sisakan naskah untuk kreator. |
+| Kreator menunjukkan prompt untuk Dot | Tinjau isi dan aturan. Jangan menjalankan produksi atau mengirim prompt sendiri. |
+| Perbarui blueprint publik | Periksa hanya pedoman umum yang berubah. Pastikan materi produksi tetap privat. |
 | Pindahkan Rani ke pulau | Gunakan profil STRANDED sebagai draf tersendiri. Jangan menyalin keadaan bengkel tanpa alasan. |
 | Apakah sudah dirender melalui Chromium? | Jalur ini belum terverifikasi. Sebutkan jalur SVG, Sharp dan FFmpeg yang dipakai. |
 | Video sudah bagus | Catat respons kreator. Jangan menafsirkan respons ini sebagai izin tayang. |

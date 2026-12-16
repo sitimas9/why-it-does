@@ -1,5 +1,11 @@
 # Catatan perubahan
 
+## 2026-12-16 · Pedoman produksi dan privasi
+
+- Memperjelas peran kreator, ChatGPT dan Dot serta penggunaan subagent di Dots Cloud.
+- Menyatukan pedoman cerita, ilustrasi, tempo dua bahasa, uji gerak dan serah terima.
+- Membatasi pembaruan publik pada pedoman umum dan menyimpan materi produksi secara privat.
+
 ## 2026-12-16 · Blueprint 2.1 · H01 V8 dan alur VO
 
 - Memisahkan peran kreator, ChatGPT dan Dot. Menambahkan lembar ide, contoh kesinambungan dan pesan siap kirim.

@@ -45,7 +45,7 @@ Untuk episode baru, ukur waktu dari pembacaan naskah dan jeda melihat aksi. Sasa
 
 ## 5. Gambar dan mekanisme
 
-Dot membuat ilustrasi 2D dengan Remotion, React dan SVG. Coba potongan singkat di cloud dan lanjutkan setelah arahan visual jelas. Gunakan pengendali yang konsisten untuk hubungan sebab akibat.
+Dot membuat subagent di Dots Cloud dan menggunakan GPT-6.3 Astra Persistent tanpa memakai kuota Codex kreator. Buat ilustrasi 2D dengan Remotion, React dan SVG. Uji potongan pendek menurut [pedoman produksi](PRODUKSI.md). Gunakan pengendali yang konsisten untuk hubungan sebab akibat.
 
 Dalam H01, tekanan relatif di [tankModel.ts](../engine/remotion/src/tankModel.ts) menggerakkan membran, ruang udara, permukaan air dan jarum. Waktu menentukan kapan pompa atau keran aktif. Uji apakah jarum turun saat air keluar, tetap saat keran ditutup dalam percobaan, dan naik ketika tangki diisi. Skala ilustratif tidak menunjukkan angka setelan peralatan.
 
@@ -58,8 +58,8 @@ Untuk aset catat asal, pemilik, izin edit dan penggunaan komersial, tanggal, bag
 ## 7. Serah terima dan QC
 
 1. Dot menyerahkan master bisu, SRT, waktu kalimat, lembar VO dan catatan pemeriksaan. Arsipkan kondisi akhir cerita.
-2. ChatGPT memeriksa narasi, menyiapkan WAV sesuai arahan dan mengembalikan trek penuh yang sudah diselaraskan dari nol. Lakukan per bahasa. Hindari percepatan global.
-3. Dot memeriksa hash dan memasang suara mengikuti [panduan VO](../worlds/after-iv/vo/README.md). Simpan master bisu, WAV, hasil MP4 dan laporan secara terpisah.
+2. Kreator membuat dan memasang VO sendiri menggunakan lembar waktu per bahasa. Serahkan master bisu dan petunjuk peralihan bahasa dalam paket privat.
+3. Gunakan [panduan VO](../worlds/after-iv/vo/README.md) untuk permintaan pemasangan khusus yang disetujui kreator. Simpan master, WAV, salinan bersuara dan laporan secara terpisah.
 4. Periksa format, jumlah frame, dekode, hash video dan jeda. Putar di HP tanpa suara lalu dengan suara. Periksa subtitle, label, kontak benda, zona aman dan kejelasan narator. Gunakan H01 sebagai acuan dengar sekitar −16 LUFS terintegrasi, dengan puncak sejati di bawah −1 dBTP.
 5. Tandai bagian yang belum diuji. Tinjauan teknis dan uji dengar manusia punya fungsi masing-masing.
 
