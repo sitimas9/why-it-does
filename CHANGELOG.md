@@ -1,12 +1,21 @@
 # Catatan perubahan
 
-## Serah terima lintas musim • H01 ID V7
+## 2026-12-16 · Blueprint 2.1 · H01 V8 dan alur VO
 
-- Pisahkan identitas kanal dari profil dunia dan riwayat episode. AFTER IV tetap aktif. STRANDED tersedia sebagai draf.
-- Pertahankan arsip V6. Tambah cabang edit H01 ID 124 detik. Enam detik pembuka sudah memiliki Camuy. H01 EN tetap 59 detik.
-- Simpan 14 draf narasi bersama durasi, bahasa dan nama video sumber. Teks belum berarti rekaman lengkap.
+- Memisahkan peran kreator, ChatGPT dan Dot. Menambahkan lembar ide, contoh kesinambungan dan pesan siap kirim.
+- Menyatukan status H01 pada master V8 berdurasi 95 detik. Memindahkan status usang dan 14 draf rekaman terdahulu ke riwayat.
+- Menambahkan data perkiraan waktu bicara Camuy, acuan hash media, pemeriksaan sumber, pemasangan WAV dan laporan QC. Tidak mengubah gambar, naskah atau subtitle.
+- Menyediakan pilihan paket ringan tanpa media kerja dan paket Dot yang membawa dua sumber privat Indonesia.
+- Memperbarui checksum engine agar cocok dengan berkas aktual, termasuk pengabaian keluaran MP4 oleh Git. Kedua hash master bisu tetap sama.
 
-## Master Lite dan paket produksi
+## 2026-12-16 · Struktur baru untuk Remotion
 
-- [Commit 72f2503](https://github.com/sitimas9/why-it-does/commit/72f250356e236ed3be8653418366a89f27d1ce26) memuat master Blender ringan, paket perencanaan dan prompt awal Dots.
-- [Commit bd3f764](https://github.com/sitimas9/why-it-does/commit/bd3f764ab78fb120635fd9317212b8439cc04b1b) mencatat uji suara V6 dan eksperimen pasar pagi.
+- Repo ditata ulang jadi `bible/` (metode dan identitas), `worlds/` (dunia dan status), `episodes/` (hasil per episode), `engine/remotion/` (proyek video) dan `archive/` (riwayat).
+- Tambah proyek Remotion H01 V8: 95 detik, ID dan EN, ilustrasi 2D vektor, tanpa audio.
+- Tambah `bible/METODE.md` yang merangkum cara membuat episode.
+- `AGENTS.md` ditulis ulang untuk struktur baru. Versi lama ada di `archive/AGENTS-lama.md`.
+- `worlds/after-iv/episode.json` diperbarui ke V8. Status V6 asli disimpan di `archive/blender-v6/episode-v6.json`.
+- Master Blender, paket V6, README v1.1 dan perintah lama dipindah ke `archive/`.
+- Ditambah `LICENSE-DRAFT.md`: daftar keputusan lisensi, belum menjadi lisensi.
+
+Riwayat sebelumnya (V6, H01 ID V7, Master Lite) ada di `archive/CHANGELOG-lama.md`.

@@ -1,0 +1,67 @@
+{
+  "id": "pasar-pagi",
+  "versi": 1,
+  "status": "contoh cerita",
+  "dunia": {
+    "tempat": "Pasar pesisir sebelum jam buka",
+    "waktu": "Pagi menjelang terik",
+    "kebutuhan": "Antar es sebelum lapak ikan buka",
+    "tersedia": [
+      "gerobak",
+      "sepeda",
+      "papan rak",
+      "peti es"
+    ],
+    "batas": [
+      "Lorong sempit",
+      "Gerobak tidak dapat masuk lewat pintu lain"
+    ]
+  },
+  "tokoh": [
+    {
+      "nama": "Ayu",
+      "peran": "Pedagang ikan",
+      "ciri": "Celemek nila",
+      "reaksi": "Menelusuri gerak roda dengan mata sebelum meraih papan"
+    },
+    {
+      "nama": "Damar",
+      "peran": "Pengantar es",
+      "ciri": "Topi anyaman",
+      "reaksi": "Mendorong sekali, lalu berhenti dan melihat titik tumpu"
+    }
+  ],
+  "format": {
+    "bahasa": [
+      "id-ID",
+      "en-US"
+    ],
+    "narator_per_bahasa": 1,
+    "sudut_pandang": "orang ketiga",
+    "dialog": false,
+    "rasio": "9:16",
+    "fps": 30
+  },
+  "episode": {
+    "id": "P01",
+    "awal": "Peti masih di atas gerobak. Es mulai mencair.",
+    "pembuka": "Gerobak tersentak di satu ubin. Sepeda di sebelahnya lewat.",
+    "pertanyaan": "Kenapa roda yang satu melewati ubin dengan mudah?",
+    "uji": {
+      "ubah": "Jari-jari roda",
+      "tetap": [
+        "Beban",
+        "Tinggi ambang",
+        "Dorongan mendatar melalui pusat roda"
+      ]
+    },
+    "tindakan": "Ayu memilih papan yang muat di lorong dan membuat landai.",
+    "akhir": "Es sampai di lapak. Setetes air jatuh dari peti.",
+    "berikutnya": "Bagaimana memperlambat es mencair?"
+  },
+  "status_produksi": {
+    "gambar": "ide",
+    "suara": "ide",
+    "izin_tayang": false
+  }
+}

@@ -1,0 +1,3587 @@
+{
+  "title": "AFTER IV • H01 — Air Terakhir di Bengkel",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 95,
+  "durationInFrames": 2850,
+  "timing": "[startFrame, endFrame); startSec/endSec are rounded to six decimals. Start inclusive, end exclusive. 30 fps, non-drop.",
+  "audio": "No audio stream. VO alignment targets are editorial, not measured from a recording.",
+  "scenes": [
+    {
+      "id": "S01",
+      "startFrame": 0,
+      "endFrame": 180,
+      "startSec": 0,
+      "endSec": 6,
+      "ID": "Keran masih mengalir",
+      "EN": "The running tap"
+    },
+    {
+      "id": "S02",
+      "startFrame": 180,
+      "endFrame": 450,
+      "startSec": 6,
+      "endSec": 15,
+      "ID": "Kembali ke bengkel Ayah",
+      "EN": "Back at the workshop"
+    },
+    {
+      "id": "S03",
+      "startFrame": 450,
+      "endFrame": 660,
+      "startSec": 15,
+      "endSec": 22,
+      "ID": "Ember dan setoples air",
+      "EN": "A bucket and a jar"
+    },
+    {
+      "id": "S04",
+      "startFrame": 660,
+      "endFrame": 990,
+      "startSec": 22,
+      "endSec": 33,
+      "ID": "Mengikuti pipa",
+      "EN": "Follow the pipe"
+    },
+    {
+      "id": "S05",
+      "startFrame": 990,
+      "endFrame": 1290,
+      "startSec": 33,
+      "endSec": 43,
+      "ID": "Buka, tutup, buka lagi",
+      "EN": "Open, close, open again"
+    },
+    {
+      "id": "S06",
+      "startFrame": 1290,
+      "endFrame": 1560,
+      "startSec": 43,
+      "endSec": 52,
+      "ID": "Di dalam tangki tekan",
+      "EN": "Inside the pressure tank"
+    },
+    {
+      "id": "S07",
+      "startFrame": 1560,
+      "endFrame": 1920,
+      "startSec": 52,
+      "endSec": 64,
+      "ID": "Tadi • mengisi tangki",
+      "EN": "Earlier • filling the tank"
+    },
+    {
+      "id": "S08",
+      "startFrame": 1920,
+      "endFrame": 2220,
+      "startSec": 64,
+      "endSec": 74,
+      "ID": "Sekarang • udara mendorong air",
+      "EN": "Now • air pushes water out"
+    },
+    {
+      "id": "S09",
+      "startFrame": 2220,
+      "endFrame": 2550,
+      "startSec": 74,
+      "endSec": 85,
+      "ID": "Diam di garis tanda",
+      "EN": "Silence at the mark"
+    },
+    {
+      "id": "S10",
+      "startFrame": 2550,
+      "endFrame": 2850,
+      "startSec": 85,
+      "endSec": 95,
+      "ID": "Katup dan pompa ban",
+      "EN": "The valve and the bike pump"
+    }
+  ],
+  "shots": [
+    {
+      "id": "P01",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3,
+      "description": "Lampu padam. Aliran belum berhenti."
+    },
+    {
+      "id": "P02",
+      "startFrame": 90,
+      "endFrame": 180,
+      "startSec": 3,
+      "endSec": 6,
+      "description": "Air mengenai permukaan kaca."
+    },
+    {
+      "id": "P03",
+      "startFrame": 180,
+      "endFrame": 285,
+      "startSec": 6,
+      "endSec": 9.5,
+      "description": "Tampak luar bengkel. Kakak dan Rani pulang."
+    },
+    {
+      "id": "P04",
+      "startFrame": 285,
+      "endFrame": 375,
+      "startSec": 9.5,
+      "endSec": 12.5,
+      "description": "Keduanya menyadari listrik padam."
+    },
+    {
+      "id": "P05",
+      "startFrame": 375,
+      "endFrame": 450,
+      "startSec": 12.5,
+      "endSec": 15,
+      "description": "Keran dan toples."
+    },
+    {
+      "id": "P06",
+      "startFrame": 450,
+      "endFrame": 525,
+      "startSec": 15,
+      "endSec": 17.5,
+      "description": "Kakak hendak mengambil ember."
+    },
+    {
+      "id": "P07",
+      "startFrame": 525,
+      "endFrame": 594,
+      "startSec": 17.5,
+      "endSec": 19.8,
+      "description": "Rani menutup keran."
+    },
+    {
+      "id": "P08",
+      "startFrame": 594,
+      "endFrame": 660,
+      "startSec": 19.8,
+      "endSec": 22,
+      "description": "Satu toples. Riak mereda."
+    },
+    {
+      "id": "P09",
+      "startFrame": 660,
+      "endFrame": 744,
+      "startSec": 22,
+      "endSec": 24.8,
+      "description": "Kakak yakin. Rani ragu."
+    },
+    {
+      "id": "P10",
+      "startFrame": 744,
+      "endFrame": 783,
+      "startSec": 24.8,
+      "endSec": 26.1,
+      "description": "Tatapan Rani mengarah ke pipa."
+    },
+    {
+      "id": "P11",
+      "startFrame": 783,
+      "endFrame": 840,
+      "startSec": 26.1,
+      "endSec": 28,
+      "description": "Ikuti pipa ke balik tembok."
+    },
+    {
+      "id": "P12",
+      "startFrame": 840,
+      "endFrame": 918,
+      "startSec": 28,
+      "endSec": 30.6,
+      "description": "Pipa terhubung ke tangki biru."
+    },
+    {
+      "id": "P13",
+      "startFrame": 918,
+      "endFrame": 990,
+      "startSec": 30.6,
+      "endSec": 33,
+      "description": "Fokus pada pengukur tekanan."
+    },
+    {
+      "id": "P14",
+      "startFrame": 990,
+      "endFrame": 1080,
+      "startSec": 33,
+      "endSec": 36,
+      "description": "Keran terbuka. Jarum turun."
+    },
+    {
+      "id": "P15",
+      "startFrame": 1080,
+      "endFrame": 1155,
+      "startSec": 36,
+      "endSec": 38.5,
+      "description": "Keran ditutup. Jarum tertahan."
+    },
+    {
+      "id": "P16",
+      "startFrame": 1155,
+      "endFrame": 1290,
+      "startSec": 38.5,
+      "endSec": 43,
+      "description": "Keran dibuka kembali. Debit melemah."
+    },
+    {
+      "id": "P17",
+      "startFrame": 1290,
+      "endFrame": 1350,
+      "startSec": 43,
+      "endSec": 45,
+      "description": "Penampang tangki."
+    },
+    {
+      "id": "P18",
+      "startFrame": 1350,
+      "endFrame": 1419,
+      "startSec": 45,
+      "endSec": 47.3,
+      "description": "Perhatikan pengukur."
+    },
+    {
+      "id": "P19",
+      "startFrame": 1419,
+      "endFrame": 1494,
+      "startSec": 47.3,
+      "endSec": 49.8,
+      "description": "Sorot membran karet."
+    },
+    {
+      "id": "P20",
+      "startFrame": 1494,
+      "endFrame": 1560,
+      "startSec": 49.8,
+      "endSec": 52,
+      "description": "Bedakan air dan udara."
+    },
+    {
+      "id": "P21",
+      "startFrame": 1560,
+      "endFrame": 1674,
+      "startSec": 52,
+      "endSec": 55.8,
+      "description": "Kilas balik: pompa mengisi dari bawah."
+    },
+    {
+      "id": "P22",
+      "startFrame": 1674,
+      "endFrame": 1743,
+      "startSec": 55.8,
+      "endSec": 58.1,
+      "description": "Membran naik. Udara terjepit."
+    },
+    {
+      "id": "P23",
+      "startFrame": 1743,
+      "endFrame": 1851,
+      "startSec": 58.1,
+      "endSec": 61.7,
+      "description": "Analogi pegas."
+    },
+    {
+      "id": "P24",
+      "startFrame": 1851,
+      "endFrame": 1920,
+      "startSec": 61.7,
+      "endSec": 64,
+      "description": "Jarum naik."
+    },
+    {
+      "id": "P25",
+      "startFrame": 1920,
+      "endFrame": 2007,
+      "startSec": 64,
+      "endSec": 66.9,
+      "description": "Kini: listrik padam. Keran terbuka."
+    },
+    {
+      "id": "P26",
+      "startFrame": 2007,
+      "endFrame": 2109,
+      "startSec": 66.9,
+      "endSec": 70.3,
+      "description": "Membran turun."
+    },
+    {
+      "id": "P27",
+      "startFrame": 2109,
+      "endFrame": 2220,
+      "startSec": 70.3,
+      "endSec": 74,
+      "description": "Air keluar. Jarum turun."
+    },
+    {
+      "id": "P28",
+      "startFrame": 2220,
+      "endFrame": 2304,
+      "startSec": 74,
+      "endSec": 76.8,
+      "description": "Melewati garis tanda."
+    },
+    {
+      "id": "P29",
+      "startFrame": 2304,
+      "endFrame": 2400,
+      "startSec": 76.8,
+      "endSec": 80,
+      "description": "Pompa tetap mati."
+    },
+    {
+      "id": "P30",
+      "startFrame": 2400,
+      "endFrame": 2475,
+      "startSec": 80,
+      "endSec": 82.5,
+      "description": "Masih ada air di dasar."
+    },
+    {
+      "id": "P31",
+      "startFrame": 2475,
+      "endFrame": 2550,
+      "startSec": 82.5,
+      "endSec": 85,
+      "description": "Tetes terakhir."
+    },
+    {
+      "id": "P32",
+      "startFrame": 2550,
+      "endFrame": 2655,
+      "startSec": 85,
+      "endSec": 88.5,
+      "description": "Katup udara."
+    },
+    {
+      "id": "P33",
+      "startFrame": 2655,
+      "endFrame": 2804,
+      "startSec": 88.5,
+      "endSec": 93.466667,
+      "description": "Rani dan Kakak saling pandang. Jeda."
+    },
+    {
+      "id": "P34",
+      "startFrame": 2804,
+      "endFrame": 2850,
+      "startSec": 93.466667,
+      "endSec": 95,
+      "description": "Pompa ban di meja."
+    }
+  ],
+  "labels": [
+    {
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3,
+      "ID": "Skenario fiksi",
+      "EN": "Fictional scenario",
+      "type": "fiction"
+    },
+    {
+      "startFrame": 180,
+      "endFrame": 270,
+      "startSec": 6,
+      "endSec": 9,
+      "ID": "HARI 1 • SETELAH PERANG DUNIA IV",
+      "EN": "DAY 1 • AFTER WORLD WAR IV",
+      "type": "day"
+    },
+    {
+      "startFrame": 840,
+      "endFrame": 2655,
+      "startSec": 28,
+      "endSec": 88.5,
+      "ID": "Ilustrasi",
+      "EN": "Illustration",
+      "type": "diagram"
+    },
+    {
+      "startFrame": 1560,
+      "endFrame": 1920,
+      "startSec": 52,
+      "endSec": 64,
+      "ID": "Tadi",
+      "EN": "Earlier",
+      "type": "time-jump"
+    }
+  ],
+  "pressure": {
+    "units": "Normalized visual curve only, not actual pressure settings",
+    "interpolation": "Monotone cubic; see src/tankModel.ts",
+    "cutInMark": 0.29,
+    "knots": [
+      {
+        "timeSec": 28,
+        "pressure": 0.76
+      },
+      {
+        "timeSec": 33.18,
+        "pressure": 0.76
+      },
+      {
+        "timeSec": 34.54,
+        "pressure": 0.553
+      },
+      {
+        "timeSec": 35.91,
+        "pressure": 0.365
+      },
+      {
+        "timeSec": 38.62,
+        "pressure": 0.365
+      },
+      {
+        "timeSec": 39.7,
+        "pressure": 0.179
+      },
+      {
+        "timeSec": 41.22,
+        "pressure": 0.078
+      },
+      {
+        "timeSec": 42.84,
+        "pressure": 0.028
+      },
+      {
+        "timeSec": 52.22,
+        "pressure": 0.028
+      },
+      {
+        "timeSec": 55.8,
+        "pressure": 0.26
+      },
+      {
+        "timeSec": 58.1,
+        "pressure": 0.445
+      },
+      {
+        "timeSec": 61.7,
+        "pressure": 0.766
+      },
+      {
+        "timeSec": 63.96,
+        "pressure": 0.95
+      },
+      {
+        "timeSec": 64.55,
+        "pressure": 0.95
+      },
+      {
+        "timeSec": 66.9,
+        "pressure": 0.82
+      },
+      {
+        "timeSec": 70.3,
+        "pressure": 0.597
+      },
+      {
+        "timeSec": 74,
+        "pressure": 0.347
+      },
+      {
+        "timeSec": 75.18,
+        "pressure": 0.29
+      },
+      {
+        "timeSec": 77.85,
+        "pressure": 0.178
+      },
+      {
+        "timeSec": 80.3,
+        "pressure": 0.083
+      },
+      {
+        "timeSec": 82.5,
+        "pressure": 0.041
+      },
+      {
+        "timeSec": 84.76,
+        "pressure": 0
+      },
+      {
+        "timeSec": 88.5,
+        "pressure": 0
+      }
+    ],
+    "openIntervals": [
+      {
+        "startFrame": 994,
+        "endFrame": 1080,
+        "startSec": 33.133333,
+        "endSec": 36
+      },
+      {
+        "startFrame": 1157,
+        "endFrame": 1290,
+        "startSec": 38.566667,
+        "endSec": 43
+      },
+      {
+        "startFrame": 1935,
+        "endFrame": 2655,
+        "startSec": 64.5,
+        "endSec": 88.5
+      }
+    ],
+    "pumpOn": {
+      "startFrame": 1564,
+      "endFrame": 1920,
+      "startSec": 52.133333,
+      "endSec": 64
+    },
+    "views": [
+      {
+        "timeSec": 28,
+        "view": "pipe-to-tank"
+      },
+      {
+        "timeSec": 30.6,
+        "view": "look-at-needle"
+      },
+      {
+        "timeSec": 33,
+        "view": "open"
+      },
+      {
+        "timeSec": 36,
+        "view": "close"
+      },
+      {
+        "timeSec": 38.5,
+        "view": "reopen"
+      },
+      {
+        "timeSec": 43,
+        "view": "cutaway"
+      },
+      {
+        "timeSec": 45,
+        "view": "gauge"
+      },
+      {
+        "timeSec": 47.3,
+        "view": "diaphragm"
+      },
+      {
+        "timeSec": 49.8,
+        "view": "water-and-air"
+      },
+      {
+        "timeSec": 52,
+        "view": "pump-on"
+      },
+      {
+        "timeSec": 55.8,
+        "view": "diaphragm-rises"
+      },
+      {
+        "timeSec": 58.1,
+        "view": "spring"
+      },
+      {
+        "timeSec": 61.7,
+        "view": "needle-rises"
+      },
+      {
+        "timeSec": 64,
+        "view": "power-out"
+      },
+      {
+        "timeSec": 66.9,
+        "view": "air-expands"
+      },
+      {
+        "timeSec": 70.3,
+        "view": "pressure-falls"
+      },
+      {
+        "timeSec": 74,
+        "view": "cut-in-mark"
+      },
+      {
+        "timeSec": 76.8,
+        "view": "silent-pump"
+      },
+      {
+        "timeSec": 80,
+        "view": "residual-water"
+      },
+      {
+        "timeSec": 82.5,
+        "view": "drips"
+      },
+      {
+        "timeSec": 85,
+        "view": "valve"
+      }
+    ]
+  },
+  "voice": {
+    "ID": {
+      "sentences": [
+        {
+          "id": "ID-V01",
+          "scene": "S01",
+          "startFrame": 0,
+          "endFrame": 84,
+          "startSec": 0,
+          "endSec": 2.8,
+          "text": "Lho, pompanya udah mati."
+        },
+        {
+          "id": "ID-V02",
+          "scene": "S01",
+          "startFrame": 84,
+          "endFrame": 180,
+          "startSec": 2.8,
+          "endSec": 6,
+          "text": "Kok airnya masih ngalir?"
+        },
+        {
+          "id": "ID-V03",
+          "scene": "S02",
+          "startFrame": 180,
+          "endFrame": 264,
+          "startSec": 6,
+          "endSec": 8.8,
+          "text": "Hari pertama setelah Perang Dunia Keempat."
+        },
+        {
+          "id": "ID-V04",
+          "scene": "S02",
+          "startFrame": 264,
+          "endFrame": 368,
+          "startSec": 8.8,
+          "endSec": 12.266667,
+          "text": "Rani sama kakaknya pulang ke bengkel Ayah."
+        },
+        {
+          "id": "ID-V05",
+          "scene": "S02",
+          "startFrame": 368,
+          "endFrame": 398,
+          "startSec": 12.266667,
+          "endSec": 13.266667,
+          "text": "Listrik mati."
+        },
+        {
+          "id": "ID-V06",
+          "scene": "S02",
+          "startFrame": 398,
+          "endFrame": 450,
+          "startSec": 13.266667,
+          "endSec": 15,
+          "text": "Tapi keran masih ngalir."
+        },
+        {
+          "id": "ID-V07",
+          "scene": "S03",
+          "startFrame": 450,
+          "endFrame": 525,
+          "startSec": 15,
+          "endSec": 17.5,
+          "text": "Kakaknya mau ngambil ember."
+        },
+        {
+          "id": "ID-V08",
+          "scene": "S03",
+          "startFrame": 525,
+          "endFrame": 594,
+          "startSec": 17.5,
+          "endSec": 19.8,
+          "text": "Rani malah nutup keran."
+        },
+        {
+          "id": "ID-V09",
+          "scene": "S03",
+          "startFrame": 594,
+          "endFrame": 660,
+          "startSec": 19.8,
+          "endSec": 22,
+          "text": "Padahal baru setoples yang ketampung."
+        },
+        {
+          "id": "ID-V10",
+          "scene": "S04",
+          "startFrame": 660,
+          "endFrame": 749,
+          "startSec": 22,
+          "endSec": 24.966667,
+          "text": "Kakaknya yakin kalau dibuka lagi, airnya tetap deras."
+        },
+        {
+          "id": "ID-V11",
+          "scene": "S04",
+          "startFrame": 749,
+          "endFrame": 776,
+          "startSec": 24.966667,
+          "endSec": 25.866667,
+          "text": "Rani nggak."
+        },
+        {
+          "id": "ID-V12",
+          "scene": "S04",
+          "startFrame": 776,
+          "endFrame": 831,
+          "startSec": 25.866667,
+          "endSec": 27.7,
+          "text": "Coba ikutin pipa ini."
+        },
+        {
+          "id": "ID-V13",
+          "scene": "S04",
+          "startFrame": 831,
+          "endFrame": 927,
+          "startSec": 27.7,
+          "endSec": 30.9,
+          "text": "Ujungnya ke tangki biru di balik tembok."
+        },
+        {
+          "id": "ID-V14",
+          "scene": "S04",
+          "startFrame": 927,
+          "endFrame": 990,
+          "startSec": 30.9,
+          "endSec": 33,
+          "text": "Perhatiin jarum di atasnya."
+        },
+        {
+          "id": "ID-V15",
+          "scene": "S05",
+          "startFrame": 990,
+          "endFrame": 1074,
+          "startSec": 33,
+          "endSec": 35.8,
+          "text": "Dibuka... jarumnya turun."
+        },
+        {
+          "id": "ID-V16",
+          "scene": "S05",
+          "startFrame": 1080,
+          "endFrame": 1148,
+          "startSec": 36,
+          "endSec": 38.266667,
+          "text": "Ditutup... berhenti."
+        },
+        {
+          "id": "ID-V17",
+          "scene": "S05",
+          "startFrame": 1155,
+          "endFrame": 1216,
+          "startSec": 38.5,
+          "endSec": 40.533333,
+          "text": "Dibuka lagi... turun lagi."
+        },
+        {
+          "id": "ID-V18",
+          "scene": "S05",
+          "startFrame": 1216,
+          "endFrame": 1290,
+          "startSec": 40.533333,
+          "endSec": 43,
+          "text": "Dan kali ini, airnya cuma netes."
+        },
+        {
+          "id": "ID-V19",
+          "scene": "S06",
+          "startFrame": 1290,
+          "endFrame": 1353,
+          "startSec": 43,
+          "endSec": 45.1,
+          "text": "Ini namanya tangki tekan."
+        },
+        {
+          "id": "ID-V20",
+          "scene": "S06",
+          "startFrame": 1353,
+          "endFrame": 1422,
+          "startSec": 45.1,
+          "endSec": 47.4,
+          "text": "Jarum itu pengukur tekanan."
+        },
+        {
+          "id": "ID-V21",
+          "scene": "S06",
+          "startFrame": 1422,
+          "endFrame": 1494,
+          "startSec": 47.4,
+          "endSec": 49.8,
+          "text": "Di dalamnya ada membran karet."
+        },
+        {
+          "id": "ID-V22",
+          "scene": "S06",
+          "startFrame": 1494,
+          "endFrame": 1560,
+          "startSec": 49.8,
+          "endSec": 52,
+          "text": "Bawahnya air, atasnya udara."
+        },
+        {
+          "id": "ID-V23",
+          "scene": "S07",
+          "startFrame": 1560,
+          "endFrame": 1667,
+          "startSec": 52,
+          "endSec": 55.566667,
+          "text": "Waktu listrik nyala, pompa ngisi air dari bawah."
+        },
+        {
+          "id": "ID-V24",
+          "scene": "S07",
+          "startFrame": 1667,
+          "endFrame": 1754,
+          "startSec": 55.566667,
+          "endSec": 58.466667,
+          "text": "Membrannya terdorong naik, dan udara di atas kejepit."
+        },
+        {
+          "id": "ID-V25",
+          "scene": "S07",
+          "startFrame": 1754,
+          "endFrame": 1799,
+          "startSec": 58.466667,
+          "endSec": 59.966667,
+          "text": "Kayak pegas yang ditekan."
+        },
+        {
+          "id": "ID-V26",
+          "scene": "S07",
+          "startFrame": 1799,
+          "endFrame": 1886,
+          "startSec": 59.966667,
+          "endSec": 62.866667,
+          "text": "Makin ditekan, makin kuat dorongannya."
+        },
+        {
+          "id": "ID-V27",
+          "scene": "S07",
+          "startFrame": 1886,
+          "endFrame": 1920,
+          "startSec": 62.866667,
+          "endSec": 64,
+          "text": "Jarum naik."
+        },
+        {
+          "id": "ID-V28",
+          "scene": "S08",
+          "startFrame": 1920,
+          "endFrame": 2012,
+          "startSec": 64,
+          "endSec": 67.066667,
+          "text": "Pompa mati, keran dibuka... udara balik ngembang."
+        },
+        {
+          "id": "ID-V29",
+          "scene": "S08",
+          "startFrame": 2012,
+          "endFrame": 2114,
+          "startSec": 67.066667,
+          "endSec": 70.466667,
+          "text": "Dia dorong membrannya turun, dan air keluar."
+        },
+        {
+          "id": "ID-V30",
+          "scene": "S08",
+          "startFrame": 2114,
+          "endFrame": 2180,
+          "startSec": 70.466667,
+          "endSec": 72.666667,
+          "text": "Tiap air keluar, tekanannya turun."
+        },
+        {
+          "id": "ID-V31",
+          "scene": "S08",
+          "startFrame": 2180,
+          "endFrame": 2220,
+          "startSec": 72.666667,
+          "endSec": 74,
+          "text": "Jarumnya ikut turun."
+        },
+        {
+          "id": "ID-V32",
+          "scene": "S09",
+          "startFrame": 2220,
+          "endFrame": 2330,
+          "startSec": 74,
+          "endSec": 77.666667,
+          "text": "Biasanya, jarum sampai garis ini, pompa nyala sendiri."
+        },
+        {
+          "id": "ID-V33",
+          "scene": "S09",
+          "startFrame": 2330,
+          "endFrame": 2378,
+          "startSec": 77.666667,
+          "endSec": 79.266667,
+          "text": "Suara yang Rani hafal banget."
+        },
+        {
+          "id": "ID-V34",
+          "scene": "S09",
+          "startFrame": 2378,
+          "endFrame": 2414,
+          "startSec": 79.266667,
+          "endSec": 80.466667,
+          "text": "Tapi hari itu... sepi."
+        },
+        {
+          "id": "ID-V35",
+          "scene": "S09",
+          "startFrame": 2417,
+          "endFrame": 2450,
+          "startSec": 80.566667,
+          "endSec": 81.666667,
+          "text": "Tangkinya belum kosong."
+        },
+        {
+          "id": "ID-V36",
+          "scene": "S09",
+          "startFrame": 2450,
+          "endFrame": 2481,
+          "startSec": 81.666667,
+          "endSec": 82.7,
+          "text": "Tekanannya yang habis."
+        },
+        {
+          "id": "ID-V37",
+          "scene": "S09",
+          "startFrame": 2481,
+          "endFrame": 2550,
+          "startSec": 82.7,
+          "endSec": 85,
+          "text": "Sisa air di dalam nggak ada yang ngedorong."
+        },
+        {
+          "id": "ID-V38",
+          "scene": "S10",
+          "startFrame": 2550,
+          "endFrame": 2570,
+          "startSec": 85,
+          "endSec": 85.666667,
+          "text": "Eh, bentar."
+        },
+        {
+          "id": "ID-V39",
+          "scene": "S10",
+          "startFrame": 2570,
+          "endFrame": 2640,
+          "startSec": 85.666667,
+          "endSec": 88,
+          "text": "Tangki ini punya katup udara di atasnya."
+        },
+        {
+          "id": "ID-V40",
+          "scene": "S10",
+          "startFrame": 2640,
+          "endFrame": 2684,
+          "startSec": 88,
+          "endSec": 89.466667,
+          "text": "Airnya masih ada."
+        },
+        {
+          "id": "ID-V41",
+          "scene": "S10",
+          "startFrame": 2684,
+          "endFrame": 2725,
+          "startSec": 89.466667,
+          "endSec": 90.833333,
+          "text": "Yang kurang cuma tekanan."
+        },
+        {
+          "id": "ID-V42",
+          "scene": "S10",
+          "startFrame": 2725,
+          "endFrame": 2790,
+          "startSec": 90.833333,
+          "endSec": 93,
+          "text": "Dan mereka tahu alat yang bisa nambahin..."
+        },
+        {
+          "id": "ID-V43",
+          "scene": "S10",
+          "startFrame": 2804,
+          "endFrame": 2850,
+          "startSec": 93.466667,
+          "endSec": 95,
+          "text": "Pompa ban."
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "ID-C01",
+          "scene": "S01",
+          "startFrame": 0,
+          "endFrame": 44,
+          "startSec": 0,
+          "endSec": 1.466667,
+          "text": "Lho, pompanya",
+          "rows": [
+            "Lho, pompanya"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C02",
+          "scene": "S01",
+          "startFrame": 44,
+          "endFrame": 84,
+          "startSec": 1.466667,
+          "endSec": 2.8,
+          "text": "udah mati.",
+          "rows": [
+            "udah mati."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C03",
+          "scene": "S01",
+          "startFrame": 84,
+          "endFrame": 131,
+          "startSec": 2.8,
+          "endSec": 4.366667,
+          "text": "Kok airnya",
+          "rows": [
+            "Kok airnya"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C04",
+          "scene": "S01",
+          "startFrame": 131,
+          "endFrame": 180,
+          "startSec": 4.366667,
+          "endSec": 6,
+          "text": "masih ngalir?",
+          "rows": [
+            "masih ngalir?"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C05",
+          "scene": "S02",
+          "startFrame": 180,
+          "endFrame": 222,
+          "startSec": 6,
+          "endSec": 7.4,
+          "text": "Hari pertama setelah",
+          "rows": [
+            "Hari pertama setelah"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C06",
+          "scene": "S02",
+          "startFrame": 222,
+          "endFrame": 264,
+          "startSec": 7.4,
+          "endSec": 8.8,
+          "text": "Perang Dunia Keempat.",
+          "rows": [
+            "Perang Dunia Keempat."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C07",
+          "scene": "S02",
+          "startFrame": 264,
+          "endFrame": 311,
+          "startSec": 8.8,
+          "endSec": 10.366667,
+          "text": "Rani sama kakaknya",
+          "rows": [
+            "Rani sama kakaknya"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C08",
+          "scene": "S02",
+          "startFrame": 311,
+          "endFrame": 368,
+          "startSec": 10.366667,
+          "endSec": 12.266667,
+          "text": "pulang ke bengkel Ayah.",
+          "rows": [
+            "pulang",
+            "ke bengkel Ayah."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C09",
+          "scene": "S02",
+          "startFrame": 368,
+          "endFrame": 398,
+          "startSec": 12.266667,
+          "endSec": 13.266667,
+          "text": "Listrik mati.",
+          "rows": [
+            "Listrik mati."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C10",
+          "scene": "S02",
+          "startFrame": 398,
+          "endFrame": 423,
+          "startSec": 13.266667,
+          "endSec": 14.1,
+          "text": "Tapi keran",
+          "rows": [
+            "Tapi keran"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C11",
+          "scene": "S02",
+          "startFrame": 423,
+          "endFrame": 450,
+          "startSec": 14.1,
+          "endSec": 15,
+          "text": "masih ngalir.",
+          "rows": [
+            "masih ngalir."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C12",
+          "scene": "S03",
+          "startFrame": 450,
+          "endFrame": 487,
+          "startSec": 15,
+          "endSec": 16.233333,
+          "text": "Kakaknya mau",
+          "rows": [
+            "Kakaknya mau"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C13",
+          "scene": "S03",
+          "startFrame": 487,
+          "endFrame": 525,
+          "startSec": 16.233333,
+          "endSec": 17.5,
+          "text": "ngambil ember.",
+          "rows": [
+            "ngambil ember."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C14",
+          "scene": "S03",
+          "startFrame": 525,
+          "endFrame": 559,
+          "startSec": 17.5,
+          "endSec": 18.633333,
+          "text": "Rani malah",
+          "rows": [
+            "Rani malah"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C15",
+          "scene": "S03",
+          "startFrame": 559,
+          "endFrame": 594,
+          "startSec": 18.633333,
+          "endSec": 19.8,
+          "text": "nutup keran.",
+          "rows": [
+            "nutup keran."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C16",
+          "scene": "S03",
+          "startFrame": 594,
+          "endFrame": 632,
+          "startSec": 19.8,
+          "endSec": 21.066667,
+          "text": "Padahal baru setoples",
+          "rows": [
+            "Padahal baru setoples"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C17",
+          "scene": "S03",
+          "startFrame": 632,
+          "endFrame": 660,
+          "startSec": 21.066667,
+          "endSec": 22,
+          "text": "yang ketampung.",
+          "rows": [
+            "yang ketampung."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C18",
+          "scene": "S04",
+          "startFrame": 660,
+          "endFrame": 685,
+          "startSec": 22,
+          "endSec": 22.833333,
+          "text": "Kakaknya yakin",
+          "rows": [
+            "Kakaknya yakin"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C19",
+          "scene": "S04",
+          "startFrame": 685,
+          "endFrame": 717,
+          "startSec": 22.833333,
+          "endSec": 23.9,
+          "text": "kalau dibuka lagi,",
+          "rows": [
+            "kalau dibuka lagi,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C20",
+          "scene": "S04",
+          "startFrame": 717,
+          "endFrame": 749,
+          "startSec": 23.9,
+          "endSec": 24.966667,
+          "text": "airnya tetap deras.",
+          "rows": [
+            "airnya tetap deras."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C21",
+          "scene": "S04",
+          "startFrame": 749,
+          "endFrame": 776,
+          "startSec": 24.966667,
+          "endSec": 25.866667,
+          "text": "Rani nggak.",
+          "rows": [
+            "Rani nggak."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C22",
+          "scene": "S04",
+          "startFrame": 776,
+          "endFrame": 805,
+          "startSec": 25.866667,
+          "endSec": 26.833333,
+          "text": "Coba ikutin",
+          "rows": [
+            "Coba ikutin"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C23",
+          "scene": "S04",
+          "startFrame": 805,
+          "endFrame": 831,
+          "startSec": 26.833333,
+          "endSec": 27.7,
+          "text": "pipa ini.",
+          "rows": [
+            "pipa ini."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C24",
+          "scene": "S04",
+          "startFrame": 831,
+          "endFrame": 886,
+          "startSec": 27.7,
+          "endSec": 29.533333,
+          "text": "Ujungnya ke tangki biru",
+          "rows": [
+            "Ujungnya ke tangki biru"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C25",
+          "scene": "S04",
+          "startFrame": 886,
+          "endFrame": 927,
+          "startSec": 29.533333,
+          "endSec": 30.9,
+          "text": "di balik tembok.",
+          "rows": [
+            "di balik tembok."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C26",
+          "scene": "S04",
+          "startFrame": 927,
+          "endFrame": 961,
+          "startSec": 30.9,
+          "endSec": 32.033333,
+          "text": "Perhatiin jarum",
+          "rows": [
+            "Perhatiin jarum"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C27",
+          "scene": "S04",
+          "startFrame": 961,
+          "endFrame": 990,
+          "startSec": 32.033333,
+          "endSec": 33,
+          "text": "di atasnya.",
+          "rows": [
+            "di atasnya."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C28",
+          "scene": "S05",
+          "startFrame": 990,
+          "endFrame": 1074,
+          "startSec": 33,
+          "endSec": 35.8,
+          "text": "Dibuka... jarumnya turun.",
+          "rows": [
+            "Dibuka... jarumnya turun."
+          ],
+          "fontSize": 69
+        },
+        {
+          "id": "ID-C29",
+          "scene": "S05",
+          "startFrame": 1080,
+          "endFrame": 1148,
+          "startSec": 36,
+          "endSec": 38.266667,
+          "text": "Ditutup... berhenti.",
+          "rows": [
+            "Ditutup... berhenti."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C30",
+          "scene": "S05",
+          "startFrame": 1155,
+          "endFrame": 1186,
+          "startSec": 38.5,
+          "endSec": 39.533333,
+          "text": "Dibuka lagi...",
+          "rows": [
+            "Dibuka lagi..."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C31",
+          "scene": "S05",
+          "startFrame": 1186,
+          "endFrame": 1216,
+          "startSec": 39.533333,
+          "endSec": 40.533333,
+          "text": "turun lagi.",
+          "rows": [
+            "turun lagi."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C32",
+          "scene": "S05",
+          "startFrame": 1216,
+          "endFrame": 1251,
+          "startSec": 40.533333,
+          "endSec": 41.7,
+          "text": "Dan kali ini,",
+          "rows": [
+            "Dan kali ini,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C33",
+          "scene": "S05",
+          "startFrame": 1251,
+          "endFrame": 1290,
+          "startSec": 41.7,
+          "endSec": 43,
+          "text": "airnya cuma netes.",
+          "rows": [
+            "airnya cuma netes."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C34",
+          "scene": "S06",
+          "startFrame": 1290,
+          "endFrame": 1321,
+          "startSec": 43,
+          "endSec": 44.033333,
+          "text": "Ini namanya",
+          "rows": [
+            "Ini namanya"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C35",
+          "scene": "S06",
+          "startFrame": 1321,
+          "endFrame": 1353,
+          "startSec": 44.033333,
+          "endSec": 45.1,
+          "text": "tangki tekan.",
+          "rows": [
+            "tangki tekan."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C36",
+          "scene": "S06",
+          "startFrame": 1353,
+          "endFrame": 1384,
+          "startSec": 45.1,
+          "endSec": 46.133333,
+          "text": "Jarum itu",
+          "rows": [
+            "Jarum itu"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C37",
+          "scene": "S06",
+          "startFrame": 1384,
+          "endFrame": 1422,
+          "startSec": 46.133333,
+          "endSec": 47.4,
+          "text": "pengukur tekanan.",
+          "rows": [
+            "pengukur tekanan."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C38",
+          "scene": "S06",
+          "startFrame": 1422,
+          "endFrame": 1462,
+          "startSec": 47.4,
+          "endSec": 48.733333,
+          "text": "Di dalamnya ada",
+          "rows": [
+            "Di dalamnya ada"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C39",
+          "scene": "S06",
+          "startFrame": 1462,
+          "endFrame": 1494,
+          "startSec": 48.733333,
+          "endSec": 49.8,
+          "text": "membran karet.",
+          "rows": [
+            "membran karet."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C40",
+          "scene": "S06",
+          "startFrame": 1494,
+          "endFrame": 1527,
+          "startSec": 49.8,
+          "endSec": 50.9,
+          "text": "Bawahnya air,",
+          "rows": [
+            "Bawahnya air,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C41",
+          "scene": "S06",
+          "startFrame": 1527,
+          "endFrame": 1560,
+          "startSec": 50.9,
+          "endSec": 52,
+          "text": "atasnya udara.",
+          "rows": [
+            "atasnya udara."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C42",
+          "scene": "S07",
+          "startFrame": 1560,
+          "endFrame": 1601,
+          "startSec": 52,
+          "endSec": 53.366667,
+          "text": "Waktu listrik nyala,",
+          "rows": [
+            "Waktu listrik nyala,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C43",
+          "scene": "S07",
+          "startFrame": 1601,
+          "endFrame": 1639,
+          "startSec": 53.366667,
+          "endSec": 54.633333,
+          "text": "pompa ngisi air",
+          "rows": [
+            "pompa ngisi air"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C44",
+          "scene": "S07",
+          "startFrame": 1639,
+          "endFrame": 1667,
+          "startSec": 54.633333,
+          "endSec": 55.566667,
+          "text": "dari bawah.",
+          "rows": [
+            "dari bawah."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C45",
+          "scene": "S07",
+          "startFrame": 1667,
+          "endFrame": 1703,
+          "startSec": 55.566667,
+          "endSec": 56.766667,
+          "text": "Membrannya terdorong naik,",
+          "rows": [
+            "Membrannya",
+            "terdorong naik,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C46",
+          "scene": "S07",
+          "startFrame": 1703,
+          "endFrame": 1725,
+          "startSec": 56.766667,
+          "endSec": 57.5,
+          "text": "dan udara",
+          "rows": [
+            "dan udara"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C47",
+          "scene": "S07",
+          "startFrame": 1725,
+          "endFrame": 1754,
+          "startSec": 57.5,
+          "endSec": 58.466667,
+          "text": "di atas kejepit.",
+          "rows": [
+            "di atas kejepit."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C48",
+          "scene": "S07",
+          "startFrame": 1754,
+          "endFrame": 1776,
+          "startSec": 58.466667,
+          "endSec": 59.2,
+          "text": "Kayak pegas",
+          "rows": [
+            "Kayak pegas"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C49",
+          "scene": "S07",
+          "startFrame": 1776,
+          "endFrame": 1799,
+          "startSec": 59.2,
+          "endSec": 59.966667,
+          "text": "yang ditekan.",
+          "rows": [
+            "yang ditekan."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C50",
+          "scene": "S07",
+          "startFrame": 1799,
+          "endFrame": 1835,
+          "startSec": 59.966667,
+          "endSec": 61.166667,
+          "text": "Makin ditekan,",
+          "rows": [
+            "Makin ditekan,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C51",
+          "scene": "S07",
+          "startFrame": 1835,
+          "endFrame": 1886,
+          "startSec": 61.166667,
+          "endSec": 62.866667,
+          "text": "makin kuat dorongannya.",
+          "rows": [
+            "makin kuat dorongannya."
+          ],
+          "fontSize": 68
+        },
+        {
+          "id": "ID-C52",
+          "scene": "S07",
+          "startFrame": 1886,
+          "endFrame": 1920,
+          "startSec": 62.866667,
+          "endSec": 64,
+          "text": "Jarum naik.",
+          "rows": [
+            "Jarum naik."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C53",
+          "scene": "S08",
+          "startFrame": 1920,
+          "endFrame": 1946,
+          "startSec": 64,
+          "endSec": 64.866667,
+          "text": "Pompa mati,",
+          "rows": [
+            "Pompa mati,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C54",
+          "scene": "S08",
+          "startFrame": 1946,
+          "endFrame": 1974,
+          "startSec": 64.866667,
+          "endSec": 65.8,
+          "text": "keran dibuka...",
+          "rows": [
+            "keran dibuka..."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C55",
+          "scene": "S08",
+          "startFrame": 1974,
+          "endFrame": 2012,
+          "startSec": 65.8,
+          "endSec": 67.066667,
+          "text": "udara balik ngembang.",
+          "rows": [
+            "udara balik ngembang."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C56",
+          "scene": "S08",
+          "startFrame": 2012,
+          "endFrame": 2041,
+          "startSec": 67.066667,
+          "endSec": 68.033333,
+          "text": "Dia dorong",
+          "rows": [
+            "Dia dorong"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C57",
+          "scene": "S08",
+          "startFrame": 2041,
+          "endFrame": 2076,
+          "startSec": 68.033333,
+          "endSec": 69.2,
+          "text": "membrannya turun,",
+          "rows": [
+            "membrannya turun,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C58",
+          "scene": "S08",
+          "startFrame": 2076,
+          "endFrame": 2114,
+          "startSec": 69.2,
+          "endSec": 70.466667,
+          "text": "dan air keluar.",
+          "rows": [
+            "dan air keluar."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C59",
+          "scene": "S08",
+          "startFrame": 2114,
+          "endFrame": 2149,
+          "startSec": 70.466667,
+          "endSec": 71.633333,
+          "text": "Tiap air keluar,",
+          "rows": [
+            "Tiap air keluar,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C60",
+          "scene": "S08",
+          "startFrame": 2149,
+          "endFrame": 2180,
+          "startSec": 71.633333,
+          "endSec": 72.666667,
+          "text": "tekanannya turun.",
+          "rows": [
+            "tekanannya turun."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C61",
+          "scene": "S08",
+          "startFrame": 2180,
+          "endFrame": 2220,
+          "startSec": 72.666667,
+          "endSec": 74,
+          "text": "Jarumnya ikut turun.",
+          "rows": [
+            "Jarumnya ikut turun."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C62",
+          "scene": "S09",
+          "startFrame": 2220,
+          "endFrame": 2251,
+          "startSec": 74,
+          "endSec": 75.033333,
+          "text": "Biasanya, jarum",
+          "rows": [
+            "Biasanya, jarum"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C63",
+          "scene": "S09",
+          "startFrame": 2251,
+          "endFrame": 2289,
+          "startSec": 75.033333,
+          "endSec": 76.3,
+          "text": "sampai garis ini,",
+          "rows": [
+            "sampai garis ini,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C64",
+          "scene": "S09",
+          "startFrame": 2289,
+          "endFrame": 2330,
+          "startSec": 76.3,
+          "endSec": 77.666667,
+          "text": "pompa nyala sendiri.",
+          "rows": [
+            "pompa nyala sendiri."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C65",
+          "scene": "S09",
+          "startFrame": 2330,
+          "endFrame": 2350,
+          "startSec": 77.666667,
+          "endSec": 78.333333,
+          "text": "Suara yang",
+          "rows": [
+            "Suara yang"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C66",
+          "scene": "S09",
+          "startFrame": 2350,
+          "endFrame": 2378,
+          "startSec": 78.333333,
+          "endSec": 79.266667,
+          "text": "Rani hafal banget.",
+          "rows": [
+            "Rani hafal banget."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C67",
+          "scene": "S09",
+          "startFrame": 2378,
+          "endFrame": 2414,
+          "startSec": 79.266667,
+          "endSec": 80.466667,
+          "text": "Tapi hari itu... sepi.",
+          "rows": [
+            "Tapi hari itu... sepi."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C68",
+          "scene": "S09",
+          "startFrame": 2417,
+          "endFrame": 2450,
+          "startSec": 80.566667,
+          "endSec": 81.666667,
+          "text": "Tangkinya belum kosong.",
+          "rows": [
+            "Tangkinya belum kosong."
+          ],
+          "fontSize": 69
+        },
+        {
+          "id": "ID-C69",
+          "scene": "S09",
+          "startFrame": 2450,
+          "endFrame": 2481,
+          "startSec": 81.666667,
+          "endSec": 82.7,
+          "text": "Tekanannya yang habis.",
+          "rows": [
+            "Tekanannya yang habis."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C70",
+          "scene": "S09",
+          "startFrame": 2481,
+          "endFrame": 2513,
+          "startSec": 82.7,
+          "endSec": 83.766667,
+          "text": "Sisa air di dalam",
+          "rows": [
+            "Sisa air di dalam"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C71",
+          "scene": "S09",
+          "startFrame": 2513,
+          "endFrame": 2550,
+          "startSec": 83.766667,
+          "endSec": 85,
+          "text": "nggak ada yang ngedorong.",
+          "rows": [
+            "nggak ada",
+            "yang ngedorong."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C72",
+          "scene": "S10",
+          "startFrame": 2550,
+          "endFrame": 2570,
+          "startSec": 85,
+          "endSec": 85.666667,
+          "text": "Eh, bentar.",
+          "rows": [
+            "Eh, bentar."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C73",
+          "scene": "S10",
+          "startFrame": 2570,
+          "endFrame": 2598,
+          "startSec": 85.666667,
+          "endSec": 86.6,
+          "text": "Tangki ini punya",
+          "rows": [
+            "Tangki ini punya"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C74",
+          "scene": "S10",
+          "startFrame": 2598,
+          "endFrame": 2619,
+          "startSec": 86.6,
+          "endSec": 87.3,
+          "text": "katup udara",
+          "rows": [
+            "katup udara"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C75",
+          "scene": "S10",
+          "startFrame": 2619,
+          "endFrame": 2640,
+          "startSec": 87.3,
+          "endSec": 88,
+          "text": "di atasnya.",
+          "rows": [
+            "di atasnya."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C76",
+          "scene": "S10",
+          "startFrame": 2640,
+          "endFrame": 2684,
+          "startSec": 88,
+          "endSec": 89.466667,
+          "text": "Airnya masih ada.",
+          "rows": [
+            "Airnya masih ada."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C77",
+          "scene": "S10",
+          "startFrame": 2684,
+          "endFrame": 2704,
+          "startSec": 89.466667,
+          "endSec": 90.133333,
+          "text": "Yang kurang",
+          "rows": [
+            "Yang kurang"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C78",
+          "scene": "S10",
+          "startFrame": 2704,
+          "endFrame": 2725,
+          "startSec": 90.133333,
+          "endSec": 90.833333,
+          "text": "cuma tekanan.",
+          "rows": [
+            "cuma tekanan."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C79",
+          "scene": "S10",
+          "startFrame": 2725,
+          "endFrame": 2753,
+          "startSec": 90.833333,
+          "endSec": 91.766667,
+          "text": "Dan mereka tahu",
+          "rows": [
+            "Dan mereka tahu"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C80",
+          "scene": "S10",
+          "startFrame": 2753,
+          "endFrame": 2790,
+          "startSec": 91.766667,
+          "endSec": 93,
+          "text": "alat yang bisa nambahin...",
+          "rows": [
+            "alat yang bisa",
+            "nambahin..."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "ID-C81",
+          "scene": "S10",
+          "startFrame": 2804,
+          "endFrame": 2850,
+          "startSec": 93.466667,
+          "endSec": 95,
+          "text": "Pompa ban.",
+          "rows": [
+            "Pompa ban."
+          ],
+          "fontSize": 73
+        }
+      ]
+    },
+    "EN": {
+      "sentences": [
+        {
+          "id": "EN-V01",
+          "scene": "S01",
+          "startFrame": 0,
+          "endFrame": 15,
+          "startSec": 0,
+          "endSec": 0.5,
+          "text": "Wait."
+        },
+        {
+          "id": "EN-V02",
+          "scene": "S01",
+          "startFrame": 15,
+          "endFrame": 84,
+          "startSec": 0.5,
+          "endSec": 2.8,
+          "text": "The pump's dead."
+        },
+        {
+          "id": "EN-V03",
+          "scene": "S01",
+          "startFrame": 84,
+          "endFrame": 180,
+          "startSec": 2.8,
+          "endSec": 6,
+          "text": "So why is the water still running?"
+        },
+        {
+          "id": "EN-V04",
+          "scene": "S02",
+          "startFrame": 180,
+          "endFrame": 264,
+          "startSec": 6,
+          "endSec": 8.8,
+          "text": "Day one after World War Four."
+        },
+        {
+          "id": "EN-V05",
+          "scene": "S02",
+          "startFrame": 264,
+          "endFrame": 368,
+          "startSec": 8.8,
+          "endSec": 12.266667,
+          "text": "Rani and her brother are back at their father's workshop."
+        },
+        {
+          "id": "EN-V06",
+          "scene": "S02",
+          "startFrame": 368,
+          "endFrame": 398,
+          "startSec": 12.266667,
+          "endSec": 13.266667,
+          "text": "No power."
+        },
+        {
+          "id": "EN-V07",
+          "scene": "S02",
+          "startFrame": 398,
+          "endFrame": 450,
+          "startSec": 13.266667,
+          "endSec": 15,
+          "text": "But the tap still runs."
+        },
+        {
+          "id": "EN-V08",
+          "scene": "S03",
+          "startFrame": 450,
+          "endFrame": 525,
+          "startSec": 15,
+          "endSec": 17.5,
+          "text": "Her brother reaches for a bucket."
+        },
+        {
+          "id": "EN-V09",
+          "scene": "S03",
+          "startFrame": 525,
+          "endFrame": 594,
+          "startSec": 17.5,
+          "endSec": 19.8,
+          "text": "Rani shuts the tap."
+        },
+        {
+          "id": "EN-V10",
+          "scene": "S03",
+          "startFrame": 594,
+          "endFrame": 660,
+          "startSec": 19.8,
+          "endSec": 22,
+          "text": "They've barely filled a jar."
+        },
+        {
+          "id": "EN-V11",
+          "scene": "S04",
+          "startFrame": 660,
+          "endFrame": 749,
+          "startSec": 22,
+          "endSec": 24.966667,
+          "text": "Her brother's sure it'll keep flowing hard."
+        },
+        {
+          "id": "EN-V12",
+          "scene": "S04",
+          "startFrame": 749,
+          "endFrame": 776,
+          "startSec": 24.966667,
+          "endSec": 25.866667,
+          "text": "Rani isn't."
+        },
+        {
+          "id": "EN-V13",
+          "scene": "S04",
+          "startFrame": 776,
+          "endFrame": 831,
+          "startSec": 25.866667,
+          "endSec": 27.7,
+          "text": "Follow this pipe."
+        },
+        {
+          "id": "EN-V14",
+          "scene": "S04",
+          "startFrame": 831,
+          "endFrame": 927,
+          "startSec": 27.7,
+          "endSec": 30.9,
+          "text": "It leads to a blue tank behind the wall."
+        },
+        {
+          "id": "EN-V15",
+          "scene": "S04",
+          "startFrame": 927,
+          "endFrame": 990,
+          "startSec": 30.9,
+          "endSec": 33,
+          "text": "Watch the needle on top."
+        },
+        {
+          "id": "EN-V16",
+          "scene": "S05",
+          "startFrame": 990,
+          "endFrame": 1074,
+          "startSec": 33,
+          "endSec": 35.8,
+          "text": "Open... the needle drops."
+        },
+        {
+          "id": "EN-V17",
+          "scene": "S05",
+          "startFrame": 1080,
+          "endFrame": 1148,
+          "startSec": 36,
+          "endSec": 38.266667,
+          "text": "Close... it stops."
+        },
+        {
+          "id": "EN-V18",
+          "scene": "S05",
+          "startFrame": 1155,
+          "endFrame": 1216,
+          "startSec": 38.5,
+          "endSec": 40.533333,
+          "text": "Open again... it drops again."
+        },
+        {
+          "id": "EN-V19",
+          "scene": "S05",
+          "startFrame": 1216,
+          "endFrame": 1290,
+          "startSec": 40.533333,
+          "endSec": 43,
+          "text": "And this time, just a trickle."
+        },
+        {
+          "id": "EN-V20",
+          "scene": "S06",
+          "startFrame": 1290,
+          "endFrame": 1353,
+          "startSec": 43,
+          "endSec": 45.1,
+          "text": "This is a pressure tank."
+        },
+        {
+          "id": "EN-V21",
+          "scene": "S06",
+          "startFrame": 1353,
+          "endFrame": 1422,
+          "startSec": 45.1,
+          "endSec": 47.4,
+          "text": "That needle is a pressure gauge."
+        },
+        {
+          "id": "EN-V22",
+          "scene": "S06",
+          "startFrame": 1422,
+          "endFrame": 1494,
+          "startSec": 47.4,
+          "endSec": 49.8,
+          "text": "Inside, a rubber membrane."
+        },
+        {
+          "id": "EN-V23",
+          "scene": "S06",
+          "startFrame": 1494,
+          "endFrame": 1560,
+          "startSec": 49.8,
+          "endSec": 52,
+          "text": "Water below, air above."
+        },
+        {
+          "id": "EN-V24",
+          "scene": "S07",
+          "startFrame": 1560,
+          "endFrame": 1667,
+          "startSec": 52,
+          "endSec": 55.566667,
+          "text": "When the power's on, the pump pushes water in from below."
+        },
+        {
+          "id": "EN-V25",
+          "scene": "S07",
+          "startFrame": 1667,
+          "endFrame": 1754,
+          "startSec": 55.566667,
+          "endSec": 58.466667,
+          "text": "The membrane rises and squeezes the air above it."
+        },
+        {
+          "id": "EN-V26",
+          "scene": "S07",
+          "startFrame": 1754,
+          "endFrame": 1799,
+          "startSec": 58.466667,
+          "endSec": 59.966667,
+          "text": "Like pressing down a spring."
+        },
+        {
+          "id": "EN-V27",
+          "scene": "S07",
+          "startFrame": 1799,
+          "endFrame": 1886,
+          "startSec": 59.966667,
+          "endSec": 62.866667,
+          "text": "The more it's squeezed, the harder it pushes back."
+        },
+        {
+          "id": "EN-V28",
+          "scene": "S07",
+          "startFrame": 1886,
+          "endFrame": 1920,
+          "startSec": 62.866667,
+          "endSec": 64,
+          "text": "The needle climbs."
+        },
+        {
+          "id": "EN-V29",
+          "scene": "S08",
+          "startFrame": 1920,
+          "endFrame": 2012,
+          "startSec": 64,
+          "endSec": 67.066667,
+          "text": "Pump's off, tap's open... the air expands back out."
+        },
+        {
+          "id": "EN-V30",
+          "scene": "S08",
+          "startFrame": 2012,
+          "endFrame": 2114,
+          "startSec": 67.066667,
+          "endSec": 70.466667,
+          "text": "It pushes the membrane down, and the water goes out with it."
+        },
+        {
+          "id": "EN-V31",
+          "scene": "S08",
+          "startFrame": 2114,
+          "endFrame": 2180,
+          "startSec": 70.466667,
+          "endSec": 72.666667,
+          "text": "Every drop that leaves, the pressure falls."
+        },
+        {
+          "id": "EN-V32",
+          "scene": "S08",
+          "startFrame": 2180,
+          "endFrame": 2220,
+          "startSec": 72.666667,
+          "endSec": 74,
+          "text": "The needle falls too."
+        },
+        {
+          "id": "EN-V33",
+          "scene": "S09",
+          "startFrame": 2220,
+          "endFrame": 2330,
+          "startSec": 74,
+          "endSec": 77.666667,
+          "text": "Normally, when the needle hits this line, the pump kicks in by itself."
+        },
+        {
+          "id": "EN-V34",
+          "scene": "S09",
+          "startFrame": 2330,
+          "endFrame": 2378,
+          "startSec": 77.666667,
+          "endSec": 79.266667,
+          "text": "A sound Rani knows by heart."
+        },
+        {
+          "id": "EN-V35",
+          "scene": "S09",
+          "startFrame": 2378,
+          "endFrame": 2414,
+          "startSec": 79.266667,
+          "endSec": 80.466667,
+          "text": "But today... silence."
+        },
+        {
+          "id": "EN-V36",
+          "scene": "S09",
+          "startFrame": 2417,
+          "endFrame": 2450,
+          "startSec": 80.566667,
+          "endSec": 81.666667,
+          "text": "The tank isn't empty."
+        },
+        {
+          "id": "EN-V37",
+          "scene": "S09",
+          "startFrame": 2450,
+          "endFrame": 2481,
+          "startSec": 81.666667,
+          "endSec": 82.7,
+          "text": "The pressure is."
+        },
+        {
+          "id": "EN-V38",
+          "scene": "S09",
+          "startFrame": 2481,
+          "endFrame": 2550,
+          "startSec": 82.7,
+          "endSec": 85,
+          "text": "Nothing's left to push the water that remains."
+        },
+        {
+          "id": "EN-V39",
+          "scene": "S10",
+          "startFrame": 2550,
+          "endFrame": 2565,
+          "startSec": 85,
+          "endSec": 85.5,
+          "text": "Wait."
+        },
+        {
+          "id": "EN-V40",
+          "scene": "S10",
+          "startFrame": 2565,
+          "endFrame": 2640,
+          "startSec": 85.5,
+          "endSec": 88,
+          "text": "This tank has an air valve on top."
+        },
+        {
+          "id": "EN-V41",
+          "scene": "S10",
+          "startFrame": 2640,
+          "endFrame": 2684,
+          "startSec": 88,
+          "endSec": 89.466667,
+          "text": "The water's still in there."
+        },
+        {
+          "id": "EN-V42",
+          "scene": "S10",
+          "startFrame": 2684,
+          "endFrame": 2725,
+          "startSec": 89.466667,
+          "endSec": 90.833333,
+          "text": "All it's missing is pressure."
+        },
+        {
+          "id": "EN-V43",
+          "scene": "S10",
+          "startFrame": 2725,
+          "endFrame": 2790,
+          "startSec": 90.833333,
+          "endSec": 93,
+          "text": "And they know something that can add it..."
+        },
+        {
+          "id": "EN-V44",
+          "scene": "S10",
+          "startFrame": 2804,
+          "endFrame": 2850,
+          "startSec": 93.466667,
+          "endSec": 95,
+          "text": "A bike pump."
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "EN-C01",
+          "scene": "S01",
+          "startFrame": 0,
+          "endFrame": 84,
+          "startSec": 0,
+          "endSec": 2.8,
+          "text": "Wait. The pump's dead.",
+          "rows": [
+            "Wait. The pump's dead."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C02",
+          "scene": "S01",
+          "startFrame": 84,
+          "endFrame": 122,
+          "startSec": 2.8,
+          "endSec": 4.066667,
+          "text": "So why is",
+          "rows": [
+            "So why is"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C03",
+          "scene": "S01",
+          "startFrame": 122,
+          "endFrame": 180,
+          "startSec": 4.066667,
+          "endSec": 6,
+          "text": "the water still running?",
+          "rows": [
+            "the water still running?"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C04",
+          "scene": "S02",
+          "startFrame": 180,
+          "endFrame": 222,
+          "startSec": 6,
+          "endSec": 7.4,
+          "text": "Day one after",
+          "rows": [
+            "Day one after"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C05",
+          "scene": "S02",
+          "startFrame": 222,
+          "endFrame": 264,
+          "startSec": 7.4,
+          "endSec": 8.8,
+          "text": "World War Four.",
+          "rows": [
+            "World War Four."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C06",
+          "scene": "S02",
+          "startFrame": 264,
+          "endFrame": 303,
+          "startSec": 8.8,
+          "endSec": 10.1,
+          "text": "Rani and her brother",
+          "rows": [
+            "Rani and her brother"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C07",
+          "scene": "S02",
+          "startFrame": 303,
+          "endFrame": 331,
+          "startSec": 10.1,
+          "endSec": 11.033333,
+          "text": "are back at",
+          "rows": [
+            "are back at"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C08",
+          "scene": "S02",
+          "startFrame": 331,
+          "endFrame": 368,
+          "startSec": 11.033333,
+          "endSec": 12.266667,
+          "text": "their father's workshop.",
+          "rows": [
+            "their father's workshop."
+          ],
+          "fontSize": 72
+        },
+        {
+          "id": "EN-C09",
+          "scene": "S02",
+          "startFrame": 368,
+          "endFrame": 398,
+          "startSec": 12.266667,
+          "endSec": 13.266667,
+          "text": "No power.",
+          "rows": [
+            "No power."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C10",
+          "scene": "S02",
+          "startFrame": 398,
+          "endFrame": 426,
+          "startSec": 13.266667,
+          "endSec": 14.2,
+          "text": "But the tap",
+          "rows": [
+            "But the tap"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C11",
+          "scene": "S02",
+          "startFrame": 426,
+          "endFrame": 450,
+          "startSec": 14.2,
+          "endSec": 15,
+          "text": "still runs.",
+          "rows": [
+            "still runs."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C12",
+          "scene": "S03",
+          "startFrame": 450,
+          "endFrame": 490,
+          "startSec": 15,
+          "endSec": 16.333333,
+          "text": "Her brother reaches",
+          "rows": [
+            "Her brother reaches"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C13",
+          "scene": "S03",
+          "startFrame": 490,
+          "endFrame": 525,
+          "startSec": 16.333333,
+          "endSec": 17.5,
+          "text": "for a bucket.",
+          "rows": [
+            "for a bucket."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C14",
+          "scene": "S03",
+          "startFrame": 525,
+          "endFrame": 561,
+          "startSec": 17.5,
+          "endSec": 18.7,
+          "text": "Rani shuts",
+          "rows": [
+            "Rani shuts"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C15",
+          "scene": "S03",
+          "startFrame": 561,
+          "endFrame": 594,
+          "startSec": 18.7,
+          "endSec": 19.8,
+          "text": "the tap.",
+          "rows": [
+            "the tap."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C16",
+          "scene": "S03",
+          "startFrame": 594,
+          "endFrame": 625,
+          "startSec": 19.8,
+          "endSec": 20.833333,
+          "text": "They've barely",
+          "rows": [
+            "They've barely"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C17",
+          "scene": "S03",
+          "startFrame": 625,
+          "endFrame": 660,
+          "startSec": 20.833333,
+          "endSec": 22,
+          "text": "filled a jar.",
+          "rows": [
+            "filled a jar."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C18",
+          "scene": "S04",
+          "startFrame": 660,
+          "endFrame": 700,
+          "startSec": 22,
+          "endSec": 23.333333,
+          "text": "Her brother's sure",
+          "rows": [
+            "Her brother's sure"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C19",
+          "scene": "S04",
+          "startFrame": 700,
+          "endFrame": 749,
+          "startSec": 23.333333,
+          "endSec": 24.966667,
+          "text": "it'll keep flowing hard.",
+          "rows": [
+            "it'll keep flowing hard."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C20",
+          "scene": "S04",
+          "startFrame": 749,
+          "endFrame": 776,
+          "startSec": 24.966667,
+          "endSec": 25.866667,
+          "text": "Rani isn't.",
+          "rows": [
+            "Rani isn't."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C21",
+          "scene": "S04",
+          "startFrame": 776,
+          "endFrame": 831,
+          "startSec": 25.866667,
+          "endSec": 27.7,
+          "text": "Follow this pipe.",
+          "rows": [
+            "Follow this pipe."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C22",
+          "scene": "S04",
+          "startFrame": 831,
+          "endFrame": 862,
+          "startSec": 27.7,
+          "endSec": 28.733333,
+          "text": "It leads to",
+          "rows": [
+            "It leads to"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C23",
+          "scene": "S04",
+          "startFrame": 862,
+          "endFrame": 893,
+          "startSec": 28.733333,
+          "endSec": 29.766667,
+          "text": "a blue tank",
+          "rows": [
+            "a blue tank"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C24",
+          "scene": "S04",
+          "startFrame": 893,
+          "endFrame": 927,
+          "startSec": 29.766667,
+          "endSec": 30.9,
+          "text": "behind the wall.",
+          "rows": [
+            "behind the wall."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C25",
+          "scene": "S04",
+          "startFrame": 927,
+          "endFrame": 965,
+          "startSec": 30.9,
+          "endSec": 32.166667,
+          "text": "Watch the needle",
+          "rows": [
+            "Watch the needle"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C26",
+          "scene": "S04",
+          "startFrame": 965,
+          "endFrame": 990,
+          "startSec": 32.166667,
+          "endSec": 33,
+          "text": "on top.",
+          "rows": [
+            "on top."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C27",
+          "scene": "S05",
+          "startFrame": 990,
+          "endFrame": 1074,
+          "startSec": 33,
+          "endSec": 35.8,
+          "text": "Open... the needle drops.",
+          "rows": [
+            "Open...",
+            "the needle drops."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C28",
+          "scene": "S05",
+          "startFrame": 1080,
+          "endFrame": 1148,
+          "startSec": 36,
+          "endSec": 38.266667,
+          "text": "Close... it stops.",
+          "rows": [
+            "Close... it stops."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C29",
+          "scene": "S05",
+          "startFrame": 1155,
+          "endFrame": 1182,
+          "startSec": 38.5,
+          "endSec": 39.4,
+          "text": "Open again...",
+          "rows": [
+            "Open again..."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C30",
+          "scene": "S05",
+          "startFrame": 1182,
+          "endFrame": 1216,
+          "startSec": 39.4,
+          "endSec": 40.533333,
+          "text": "it drops again.",
+          "rows": [
+            "it drops again."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C31",
+          "scene": "S05",
+          "startFrame": 1216,
+          "endFrame": 1253,
+          "startSec": 40.533333,
+          "endSec": 41.766667,
+          "text": "And this time,",
+          "rows": [
+            "And this time,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C32",
+          "scene": "S05",
+          "startFrame": 1253,
+          "endFrame": 1290,
+          "startSec": 41.766667,
+          "endSec": 43,
+          "text": "just a trickle.",
+          "rows": [
+            "just a trickle."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C33",
+          "scene": "S06",
+          "startFrame": 1290,
+          "endFrame": 1322,
+          "startSec": 43,
+          "endSec": 44.066667,
+          "text": "This is a",
+          "rows": [
+            "This is a"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C34",
+          "scene": "S06",
+          "startFrame": 1322,
+          "endFrame": 1353,
+          "startSec": 44.066667,
+          "endSec": 45.1,
+          "text": "pressure tank.",
+          "rows": [
+            "pressure tank."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C35",
+          "scene": "S06",
+          "startFrame": 1353,
+          "endFrame": 1387,
+          "startSec": 45.1,
+          "endSec": 46.233333,
+          "text": "That needle is",
+          "rows": [
+            "That needle is"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C36",
+          "scene": "S06",
+          "startFrame": 1387,
+          "endFrame": 1422,
+          "startSec": 46.233333,
+          "endSec": 47.4,
+          "text": "a pressure gauge.",
+          "rows": [
+            "a pressure gauge."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C37",
+          "scene": "S06",
+          "startFrame": 1422,
+          "endFrame": 1494,
+          "startSec": 47.4,
+          "endSec": 49.8,
+          "text": "Inside, a rubber membrane.",
+          "rows": [
+            "Inside,",
+            "a rubber membrane."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C38",
+          "scene": "S06",
+          "startFrame": 1494,
+          "endFrame": 1528,
+          "startSec": 49.8,
+          "endSec": 50.933333,
+          "text": "Water below,",
+          "rows": [
+            "Water below,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C39",
+          "scene": "S06",
+          "startFrame": 1528,
+          "endFrame": 1560,
+          "startSec": 50.933333,
+          "endSec": 52,
+          "text": "air above.",
+          "rows": [
+            "air above."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C40",
+          "scene": "S07",
+          "startFrame": 1560,
+          "endFrame": 1598,
+          "startSec": 52,
+          "endSec": 53.266667,
+          "text": "When the power's on,",
+          "rows": [
+            "When the power's on,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C41",
+          "scene": "S07",
+          "startFrame": 1598,
+          "endFrame": 1637,
+          "startSec": 53.266667,
+          "endSec": 54.566667,
+          "text": "the pump pushes water",
+          "rows": [
+            "the pump pushes water"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C42",
+          "scene": "S07",
+          "startFrame": 1637,
+          "endFrame": 1667,
+          "startSec": 54.566667,
+          "endSec": 55.566667,
+          "text": "in from below.",
+          "rows": [
+            "in from below."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C43",
+          "scene": "S07",
+          "startFrame": 1667,
+          "endFrame": 1698,
+          "startSec": 55.566667,
+          "endSec": 56.6,
+          "text": "The membrane rises",
+          "rows": [
+            "The membrane rises"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C44",
+          "scene": "S07",
+          "startFrame": 1698,
+          "endFrame": 1721,
+          "startSec": 56.6,
+          "endSec": 57.366667,
+          "text": "and squeezes",
+          "rows": [
+            "and squeezes"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C45",
+          "scene": "S07",
+          "startFrame": 1721,
+          "endFrame": 1754,
+          "startSec": 57.366667,
+          "endSec": 58.466667,
+          "text": "the air above it.",
+          "rows": [
+            "the air above it."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C46",
+          "scene": "S07",
+          "startFrame": 1754,
+          "endFrame": 1781,
+          "startSec": 58.466667,
+          "endSec": 59.366667,
+          "text": "Like pressing down",
+          "rows": [
+            "Like pressing down"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C47",
+          "scene": "S07",
+          "startFrame": 1781,
+          "endFrame": 1799,
+          "startSec": 59.366667,
+          "endSec": 59.966667,
+          "text": "a spring.",
+          "rows": [
+            "a spring."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C48",
+          "scene": "S07",
+          "startFrame": 1799,
+          "endFrame": 1836,
+          "startSec": 59.966667,
+          "endSec": 61.2,
+          "text": "The more it's squeezed,",
+          "rows": [
+            "The more it's squeezed,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C49",
+          "scene": "S07",
+          "startFrame": 1836,
+          "endFrame": 1858,
+          "startSec": 61.2,
+          "endSec": 61.933333,
+          "text": "the harder",
+          "rows": [
+            "the harder"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C50",
+          "scene": "S07",
+          "startFrame": 1858,
+          "endFrame": 1886,
+          "startSec": 61.933333,
+          "endSec": 62.866667,
+          "text": "it pushes back.",
+          "rows": [
+            "it pushes back."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C51",
+          "scene": "S07",
+          "startFrame": 1886,
+          "endFrame": 1920,
+          "startSec": 62.866667,
+          "endSec": 64,
+          "text": "The needle climbs.",
+          "rows": [
+            "The needle climbs."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C52",
+          "scene": "S08",
+          "startFrame": 1920,
+          "endFrame": 1942,
+          "startSec": 64,
+          "endSec": 64.733333,
+          "text": "Pump's off,",
+          "rows": [
+            "Pump's off,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C53",
+          "scene": "S08",
+          "startFrame": 1942,
+          "endFrame": 1963,
+          "startSec": 64.733333,
+          "endSec": 65.433333,
+          "text": "tap's open...",
+          "rows": [
+            "tap's open..."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C54",
+          "scene": "S08",
+          "startFrame": 1963,
+          "endFrame": 1992,
+          "startSec": 65.433333,
+          "endSec": 66.4,
+          "text": "the air expands",
+          "rows": [
+            "the air expands"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C55",
+          "scene": "S08",
+          "startFrame": 1992,
+          "endFrame": 2012,
+          "startSec": 66.4,
+          "endSec": 67.066667,
+          "text": "back out.",
+          "rows": [
+            "back out."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C56",
+          "scene": "S08",
+          "startFrame": 2012,
+          "endFrame": 2037,
+          "startSec": 67.066667,
+          "endSec": 67.9,
+          "text": "It pushes the",
+          "rows": [
+            "It pushes the"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C57",
+          "scene": "S08",
+          "startFrame": 2037,
+          "endFrame": 2059,
+          "startSec": 67.9,
+          "endSec": 68.633333,
+          "text": "membrane down,",
+          "rows": [
+            "membrane down,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C58",
+          "scene": "S08",
+          "startFrame": 2059,
+          "endFrame": 2084,
+          "startSec": 68.633333,
+          "endSec": 69.466667,
+          "text": "and the water",
+          "rows": [
+            "and the water"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C59",
+          "scene": "S08",
+          "startFrame": 2084,
+          "endFrame": 2114,
+          "startSec": 69.466667,
+          "endSec": 70.466667,
+          "text": "goes out with it.",
+          "rows": [
+            "goes out with it."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C60",
+          "scene": "S08",
+          "startFrame": 2114,
+          "endFrame": 2150,
+          "startSec": 70.466667,
+          "endSec": 71.666667,
+          "text": "Every drop that leaves,",
+          "rows": [
+            "Every drop that leaves,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C61",
+          "scene": "S08",
+          "startFrame": 2150,
+          "endFrame": 2180,
+          "startSec": 71.666667,
+          "endSec": 72.666667,
+          "text": "the pressure falls.",
+          "rows": [
+            "the pressure falls."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C62",
+          "scene": "S08",
+          "startFrame": 2180,
+          "endFrame": 2220,
+          "startSec": 72.666667,
+          "endSec": 74,
+          "text": "The needle falls too.",
+          "rows": [
+            "The needle falls too."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C63",
+          "scene": "S09",
+          "startFrame": 2220,
+          "endFrame": 2255,
+          "startSec": 74,
+          "endSec": 75.166667,
+          "text": "Normally, when the needle",
+          "rows": [
+            "Normally, when",
+            "the needle"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C64",
+          "scene": "S09",
+          "startFrame": 2255,
+          "endFrame": 2280,
+          "startSec": 75.166667,
+          "endSec": 76,
+          "text": "hits this line,",
+          "rows": [
+            "hits this line,"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C65",
+          "scene": "S09",
+          "startFrame": 2280,
+          "endFrame": 2306,
+          "startSec": 76,
+          "endSec": 76.866667,
+          "text": "the pump kicks",
+          "rows": [
+            "the pump kicks"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C66",
+          "scene": "S09",
+          "startFrame": 2306,
+          "endFrame": 2330,
+          "startSec": 76.866667,
+          "endSec": 77.666667,
+          "text": "in by itself.",
+          "rows": [
+            "in by itself."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C67",
+          "scene": "S09",
+          "startFrame": 2330,
+          "endFrame": 2353,
+          "startSec": 77.666667,
+          "endSec": 78.433333,
+          "text": "A sound Rani",
+          "rows": [
+            "A sound Rani"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C68",
+          "scene": "S09",
+          "startFrame": 2353,
+          "endFrame": 2378,
+          "startSec": 78.433333,
+          "endSec": 79.266667,
+          "text": "knows by heart.",
+          "rows": [
+            "knows by heart."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C69",
+          "scene": "S09",
+          "startFrame": 2378,
+          "endFrame": 2414,
+          "startSec": 79.266667,
+          "endSec": 80.466667,
+          "text": "But today... silence.",
+          "rows": [
+            "But today... silence."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C70",
+          "scene": "S09",
+          "startFrame": 2417,
+          "endFrame": 2450,
+          "startSec": 80.566667,
+          "endSec": 81.666667,
+          "text": "The tank isn't empty.",
+          "rows": [
+            "The tank isn't empty."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C71",
+          "scene": "S09",
+          "startFrame": 2450,
+          "endFrame": 2481,
+          "startSec": 81.666667,
+          "endSec": 82.7,
+          "text": "The pressure is.",
+          "rows": [
+            "The pressure is."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C72",
+          "scene": "S09",
+          "startFrame": 2481,
+          "endFrame": 2502,
+          "startSec": 82.7,
+          "endSec": 83.4,
+          "text": "Nothing's left",
+          "rows": [
+            "Nothing's left"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C73",
+          "scene": "S09",
+          "startFrame": 2502,
+          "endFrame": 2530,
+          "startSec": 83.4,
+          "endSec": 84.333333,
+          "text": "to push the water",
+          "rows": [
+            "to push the water"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C74",
+          "scene": "S09",
+          "startFrame": 2530,
+          "endFrame": 2550,
+          "startSec": 84.333333,
+          "endSec": 85,
+          "text": "that remains.",
+          "rows": [
+            "that remains."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C75",
+          "scene": "S10",
+          "startFrame": 2550,
+          "endFrame": 2588,
+          "startSec": 85,
+          "endSec": 86.266667,
+          "text": "Wait. This tank has",
+          "rows": [
+            "Wait. This tank has"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C76",
+          "scene": "S10",
+          "startFrame": 2588,
+          "endFrame": 2618,
+          "startSec": 86.266667,
+          "endSec": 87.266667,
+          "text": "an air valve",
+          "rows": [
+            "an air valve"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C77",
+          "scene": "S10",
+          "startFrame": 2618,
+          "endFrame": 2640,
+          "startSec": 87.266667,
+          "endSec": 88,
+          "text": "on top.",
+          "rows": [
+            "on top."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C78",
+          "scene": "S10",
+          "startFrame": 2640,
+          "endFrame": 2659,
+          "startSec": 88,
+          "endSec": 88.633333,
+          "text": "The water's",
+          "rows": [
+            "The water's"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C79",
+          "scene": "S10",
+          "startFrame": 2659,
+          "endFrame": 2684,
+          "startSec": 88.633333,
+          "endSec": 89.466667,
+          "text": "still in there.",
+          "rows": [
+            "still in there."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C80",
+          "scene": "S10",
+          "startFrame": 2684,
+          "endFrame": 2707,
+          "startSec": 89.466667,
+          "endSec": 90.233333,
+          "text": "All it's missing",
+          "rows": [
+            "All it's missing"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C81",
+          "scene": "S10",
+          "startFrame": 2707,
+          "endFrame": 2725,
+          "startSec": 90.233333,
+          "endSec": 90.833333,
+          "text": "is pressure.",
+          "rows": [
+            "is pressure."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C82",
+          "scene": "S10",
+          "startFrame": 2725,
+          "endFrame": 2748,
+          "startSec": 90.833333,
+          "endSec": 91.6,
+          "text": "And they know",
+          "rows": [
+            "And they know"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C83",
+          "scene": "S10",
+          "startFrame": 2748,
+          "endFrame": 2769,
+          "startSec": 91.6,
+          "endSec": 92.3,
+          "text": "something that",
+          "rows": [
+            "something that"
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C84",
+          "scene": "S10",
+          "startFrame": 2769,
+          "endFrame": 2790,
+          "startSec": 92.3,
+          "endSec": 93,
+          "text": "can add it...",
+          "rows": [
+            "can add it..."
+          ],
+          "fontSize": 73
+        },
+        {
+          "id": "EN-C85",
+          "scene": "S10",
+          "startFrame": 2804,
+          "endFrame": 2850,
+          "startSec": 93.466667,
+          "endSec": 95,
+          "text": "A bike pump.",
+          "rows": [
+            "A bike pump."
+          ],
+          "fontSize": 73
+        }
+      ]
+    }
+  }
+}

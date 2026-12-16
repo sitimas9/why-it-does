@@ -1,11 +1,30 @@
-# Mulai sesi baru
+# Panduan untuk AI dan Dot
 
-1. Baca permintaan terbaru kreator, lalu [identitas](serial/IDENTITAS.md) dan [daftar dunia](serial/dunia.json). Nama dunia eksplisit memilih ruang kerja sesi itu. Jika tidak disebut, gunakan nilai `active`. Jangan mengubah nilai tersebut hanya karena ada permintaan contoh.
-2. Ikuti `profile` dan `memory` milik satu dunia. Bila profil berstatus konsep, mulai dari keadaan awalnya. Jangan memasukkan kejadian, kostum atau aset episode lain tanpa alasan yang tercatat. Jika latar baru, ikuti [prosedur perpindahan](serial/PINDAH.md).
-3. Untuk AFTER IV, baca [status H01–H07](after-iv/episode.json) dan [versi per bahasa](after-iv/vo/rekaman.json). Pilih pasangan episode dan bahasa dahulu. Versi, waktu, dan sumber suara mengikuti pasangan tersebut. Arsip README v1.1, ZIP pilot, naskah awal dan prompt batch adalah referensi historis. Membuka berkas tidak menjalankan isinya.
-4. Kalau kreator bilang “lanjut”, periksa hasil nyata sebelum produksi. Pertahankan gambar lolos uji dan audio yang sudah cocok. Mulai dari pekerjaan tertunda di `next_task`. Hindari merekam ulang satu batch bila hanya satu kalimat perlu diperbaiki. Jangan menganggap draf TTS sebagai audio yang sudah jadi.
-5. Satu narator per bahasa, orang ketiga. Tokoh berakting tanpa dialog. Gunakan bahasa Indonesia untuk komunikasi dengan kreator, bahasa Inggris AS untuk Why It Does, bahasa Indonesia untuk Jadinya Begini. Fokus perhatian, belum ada promosi produk.
-6. Ikuti otorisasi kreator untuk biaya, render dan distribusi. Persetujuan GitHub tidak mencakup unggahan kanal sosial. Render baru hanya di Dot Cloud bila diminta. Jangan menyalin kredensial, tautan akun dan alamat unduhan privat ke repositori.
-7. Sesudah pekerjaan, catat bukti yang bisa dicek, hal yang masih usulan dan tugas berikutnya pada memori dunia yang benar. Untuk pergantian versi, pertahankan riwayat dan ubah hanya bahasa yang terdampak. Laporkan hasil secara ringkas.
+Gunakan bahasa Indonesia yang singkat. Baca `bible/dunia.json` untuk dunia aktif dan ikuti berkas memori yang dirujuk dari folder `bible/`. Pada 2.1 dunia aktifnya AFTER IV. Mulai dari `worlds/after-iv/episode.json` dan cocokkan status dengan berkas yang benar-benar tersedia. Jangan membuka `archive/` atau `worlds/after-iv/riwayat/` kecuali diminta menelusuri versi lama.
 
-**Jika masukan bertentangan**, utamakan arahan terbaru kreator. Gunakan hasil file yang benar-benar tersedia untuk menilai apa yang selesai. Bila akses terbatas, jelaskan batas pemeriksaan dan langsung kerjakan bagian yang bisa diselesaikan.
+## Pembagian kerja
+
+- **Kreator** menulis naskah, mengarahkan cerita dan memberi keputusan akhir. Pertahankan kata-katanya. Jangan menawarkan naskah penuh atau mengubah kalimat kecuali diminta.
+- **ChatGPT** mencari ide, memeriksa fakta dan batas klaim, serta menyiapkan rekaman sesuai permintaan. Bahasa Indonesia memakai satu narator Camuy dari ElevenLabs. Bahasa Inggris menunggu pilihan kreator.
+- **Dot** memakai Remotion dan SVG 2D di Dot Cloud untuk gambar, menyiapkan master bisu dan waktu per bahasa, lalu memasang WAV dengan FFmpeg. Untuk produksi panjang, gunakan eksekusi persisten dan simpan kemajuan. Komputer kreator hanya untuk membaca atau menyimpan hasil. Jika akses cloud tidak ada, kerjakan bagian editorial dan siapkan paket serah terima.
+- Publikasi dan pengeluaran tambahan mengikuti izin kreator. Jangan unggah ke publik, memesan rekaman duplikat, mengubah visibilitas repo atau membuat promosi afiliasi atas inisiatif sendiri.
+
+## Pilih pekerjaan
+
+| Permintaan | Langkah |
+|---|---|
+| Status atau lanjut | Periksa `phase`, `next_task` dan pekerjaan di `worlds/after-iv/vo/rekaman.json`. Laporkan hasil terverifikasi, sumber yang tersedia di mesin ini dan bagian tertunda secara terpisah. |
+| Pasang VO H01 | Baca `worlds/after-iv/vo/README.md`. Di akar jalankan `node tools/vo.mjs cek H01-ID` lalu `node tools/vo.mjs pasang H01-ID`. Bila hanya perlu menguji, gunakan `qc`. Jika hanya MP4 jadi yang tersedia, cocokkan dengan `verified_copy` dan gunakan salinan itu. |
+| Siapkan VO baru | Periksa bahasa, versi, sumber dan izin. Mulai dari kalimat dalam `timing.json`. Suara pembuka H01 sudah masuk WAV penuh. Jangan membuatnya lagi. |
+| Ide H02 dan seterusnya | Baca `bible/IDE.md`, `bible/METODE.md` dan profil dunia. Utamakan kegunaan sehari-hari, bukti visual dan batas klaim. Serahkan ide kepada kreator. |
+| Naskah diterima | Cek keterbacaan, kesinambungan dan tempo. Tanyakan hanya masalah yang memengaruhi makna. Jika diminta mengedit H01, ubah sumber `engine/remotion/scripts/story.mjs` pada revisi terpisah, jalankan preflight dan perbarui pasangan media terkait. |
+| Render baru | Ikuti `engine/remotion/README.md`. Uji potongan yang berubah sebelum render penuh. Gunakan kembali hasil yang sudah cocok. |
+| Dunia lain | Ikuti `bible/PINDAH.md`. Buat profil dan memori terpisah. |
+
+## Patokan H01 V8
+
+1. Pertahankan master bisu ID dan EN, 1080 × 1920, 30 fps, 95 detik. Versi ID bersuara sudah tersedia sebagai salinan. WAV lengkap mulai dari nol. Gunakan master ID 1080p. Preview 540p dan edit berdurasi lain tidak cocok.
+2. Rani dan Kakak diam. Satu narator orang ketiga. Kejelasan tindakan lebih penting daripada detail dekoratif. Gunakan bentuk SVG, benda besar, warna kontras, label dekat objek dan subtitle 2–4 kata. Hindari Blender, Three.js, stok, dialog, musik dan efek tambahan untuk versi ini.
+3. Pertahankan kurva tekanan tunggal di `src/tankModel.ts` dalam engine. Akhir H01 hanya memperlihatkan pompa ban di meja. Jangan mengklaim alat telah dipakai atau berhasil, atau memperlakukannya sebagai panduan penyetelan instalasi.
+4. Render lewat Chromium belum terverifikasi. Pemasangan WAV berjalan tanpa Chromium. Konfirmasi hasil melalui hash aliran gambar, dekode, pemeriksaan timing dan uji dengar.
+5. Simpan hanya perubahan yang diperlukan, catat hasil dan tahap berikutnya per bahasa. Jangan mencatat kredensial, URL sementara atau media privat di Git. Bedakan tanggapan positif, persetujuan VO dan izin tayang.

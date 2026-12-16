@@ -1,0 +1,38 @@
+{
+  "name": "after-iv-h01-air-terakhir",
+  "private": true,
+  "description": "AFTER IV • Hari 1 / Air Terakhir di Bengkel",
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "npm run render",
+    "studio": "remotion studio src/index.ts",
+    "preflight": "node --import tsx scripts/timeline.mjs && tsc --noEmit && node --import tsx scripts/qc.ts",
+    "render": "npm run preflight && node --import tsx scripts/offline.mjs",
+    "proof": "npm run preflight && node --import tsx scripts/offline.mjs --proof",
+    "render:chrome": "npm run preflight && node scripts/render.mjs",
+    "proof:chrome": "npm run preflight && node scripts/render.mjs --proof",
+    "qc:full": "npm run preflight && node --import tsx scripts/qc.ts --every-frame"
+  },
+  "dependencies": {
+    "@fontsource/nunito-sans": "5.2.6",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.550",
+    "sharp": "0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.3",
+    "@types/react": "19.2.10",
+    "@types/react-dom": "19.2.3",
+    "fontkit": "2.0.4",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}

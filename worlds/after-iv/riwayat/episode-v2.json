@@ -1,0 +1,179 @@
+{
+  "series": "AFTER IV",
+  "version": "V8-remotion",
+  "as_of": "2026-12-16",
+  "phase": "H01 V8 sudah dirender sebagai film bisu ID dan EN lewat proyek Remotion (engine/remotion). H02-H07 masih gambar V6 (arsip Blender) dan perlu diadaptasi ke gaya 2D vektor.",
+  "current_episode": "H01",
+  "next_task": "Putuskan durasi H01 (95 detik sekarang, target 60-70 detik). Uji jalur render Chromium Remotion di mesin pembuat. Rekam VO dari episodes/after-iv/h01/VO-CUES.md. Lalu adaptasi H02 ke engine/remotion.",
+  "working_choices": {
+    "voices_per_language": 1,
+    "pov": "orang ketiga",
+    "dialogue": false,
+    "lip_sync": false,
+    "narrator_id_ID": "Camuy, pembuka H01 ID sudah digunakan",
+    "narrator_en_US": "Lani, kandidat draf",
+    "full_render_approved": false,
+    "publish_approved": false,
+    "blueprint_update_approved": false,
+    "affiliate_now": false,
+    "engine": "remotion (2D vektor SVG, tanpa three.js)",
+    "style": "storyboard V7: ilustrasi 2D flat, panel mekanisme satu parameter"
+  },
+  "review": {
+    "languages": [
+      "id-ID",
+      "en-US"
+    ],
+    "width": 360,
+    "height": 640,
+    "fps": 30,
+    "audio_sample_rate_hz": 48000,
+    "visual_file_count": 14,
+    "source_archives": 7,
+    "vo_final_approved": false,
+    "hd_rendered": false,
+    "publication": false,
+    "vo_guide_count": 14,
+    "unchanged_video_streams": 14,
+    "verified_frames_across_both_languages": 22440,
+    "vo_guide": "Flite untuk uji tempo, termasuk pelafalan khusus Indonesia",
+    "scope": "V6, versi uji tempo"
+  },
+  "episodes": [
+    {
+      "id": "H01",
+      "story": "Air yang masih mengalir",
+      "preview": {
+        "seconds": 59,
+        "fps": 30,
+        "frames": 1770,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Tunjukkan lampu padam sebelum aliran berhenti.",
+      "continuity": "Gir bersih, persediaan air menipis, ban gerobak kempis.",
+      "pilot": {
+        "seconds": 6,
+        "fps": 24,
+        "frames": 144,
+        "vo": false
+      },
+      "edit_id_ID": {
+        "version": "V7",
+        "seconds": 124,
+        "recorded_intro_s": 6,
+        "next_recording_start_s": 6,
+        "vo_final_approved": false,
+        "source_video": "AFTER-IV-H01-V7-ID-PENDING-VO.mp4"
+      },
+      "edit_en_US": {
+        "version": "V6",
+        "seconds": 59,
+        "vo_final_approved": false
+      },
+      "edit_v8": {
+        "seconds": 95,
+        "fps": 30,
+        "size": "1080x1920",
+        "audio": false,
+        "languages": [
+          "id-ID",
+          "en-US"
+        ],
+        "project": "engine/remotion",
+        "snapshot": "episodes/after-iv/h01",
+        "render_path": "offline (React SVG + Sharp + FFmpeg). Jalur Chromium Remotion belum diverifikasi.",
+        "vo_final_approved": false,
+        "publish_approved": false
+      },
+      "supersedes": "edit_id_ID V7 (124 detik) dan edit_en_US V6 (59 detik) sebagai acuan naskah"
+    },
+    {
+      "id": "H02",
+      "story": "Tiga jeriken dalam satu perjalanan",
+      "preview": {
+        "seconds": 53,
+        "fps": 30,
+        "frames": 1590,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Biarkan tetes air terdengar sebelum jawaban tentang roda.",
+      "continuity": "Tiga jeriken masih penuh dan gerobak berhenti di ambang.",
+      "pilot": {
+        "seconds": 8,
+        "fps": 24,
+        "frames": 192,
+        "vo": false
+      }
+    },
+    {
+      "id": "H03",
+      "story": "Roda dan ambang pintu",
+      "preview": {
+        "seconds": 52,
+        "fps": 30,
+        "frames": 1560,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Perlihatkan perbandingan dua roda dengan beban sama.",
+      "continuity": "Papan membantu roda melewati ambang. Jalan berikutnya menanjak."
+    },
+    {
+      "id": "H04",
+      "story": "Gir untuk tanjakan",
+      "preview": {
+        "seconds": 52,
+        "fps": 30,
+        "frames": 1560,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Jaga arah rantai dan posisi jendela sebagai patokan.",
+      "continuity": "Kiriman tiba. Pesan dari gudang tidak terdengar."
+    },
+    {
+      "id": "H05",
+      "story": "Pesan lewat dua gelas",
+      "preview": {
+        "seconds": 52,
+        "fps": 30,
+        "frames": 1560,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Jeda agar dua ketukan bisa dibedakan dari suara latar.",
+      "continuity": "Dua lampu ditemukan tanpa baterai."
+    },
+    {
+      "id": "H06",
+      "story": "Lampu dan dinamo",
+      "preview": {
+        "seconds": 52,
+        "fps": 30,
+        "frames": 1560,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Perlihatkan apa yang berputar dan kapan lampu pertama padam.",
+      "continuity": "Lampu kedua masih menyala setelah roda berhenti."
+    },
+    {
+      "id": "H07",
+      "story": "Sisa cahaya",
+      "preview": {
+        "seconds": 54,
+        "fps": 30,
+        "frames": 1620,
+        "vo_final_approved": false,
+        "vo_guide": true
+      },
+      "check": "Pertahankan perbedaan terang antara lampu aktif dan nyala sisa.",
+      "continuity": "Papan kembali lurus dan bengkel dibuka lagi."
+    }
+  ],
+  "vo_manifest": "vo/rekaman.json",
+  "legacy_note": "Entri V6 dan V7 lama disimpan di archive/blender-v6/episode-v6.json",
+  "read_first": "AGENTS.md (akar repo). Jangan buka archive/."
+}

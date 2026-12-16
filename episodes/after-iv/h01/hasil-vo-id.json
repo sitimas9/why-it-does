@@ -1,0 +1,16 @@
+{
+  "key": "H01-ID",
+  "cut": "V8",
+  "output": "AFTER-IV-H01-ID-Camuy.mp4",
+  "sha256": "9697e6ce1894130261ceb38acd52540fdd1a1ba2cbfc240015f61fc74d9065f2",
+  "video_sha256": "df42ef5ea62f95663f3478812586d18753c169a57afe7aefa8bd6236dedb261b",
+  "original_image_stream": true,
+  "full_decode": true,
+  "frames": 2850,
+  "seconds": 95,
+  "sample_rate": 48000,
+  "channels": 2,
+  "aac_wav_correlation": 0.999956,
+  "non_silent_cues": 43,
+  "manual_review": "Cek pengucapan dan gerak di ponsel. Pemeriksaan ini tidak memberikan izin tayang."
+}

@@ -1,0 +1,224 @@
+{
+  "key": "H01-ID",
+  "cut": "V8",
+  "wav_sha256": "2f4cbb9e9cadbdfee797cf7c8f1197501d2ce45694aca36cbba1f409f62ac743",
+  "note": "Perkiraan bagian bersuara dari sesi penyuntingan, resolusi 10 ms. Cocokkan id ke voice.ID.sentences dalam timing.json. Ini bukan waktu potong atau batas fonem.",
+  "offset_s": 0,
+  "detected": [
+    {
+      "id": "ID-V01",
+      "start_s": 0.59,
+      "end_s": 2.1
+    },
+    {
+      "id": "ID-V02",
+      "start_s": 3.32,
+      "end_s": 4.75
+    },
+    {
+      "id": "ID-V03",
+      "start_s": 6.07,
+      "end_s": 8.38
+    },
+    {
+      "id": "ID-V04",
+      "start_s": 9.11,
+      "end_s": 11.48
+    },
+    {
+      "id": "ID-V05",
+      "start_s": 12.34,
+      "end_s": 13.14
+    },
+    {
+      "id": "ID-V06",
+      "start_s": 13.38,
+      "end_s": 14.67
+    },
+    {
+      "id": "ID-V07",
+      "start_s": 15.4,
+      "end_s": 16.71
+    },
+    {
+      "id": "ID-V08",
+      "start_s": 17.86,
+      "end_s": 19.13
+    },
+    {
+      "id": "ID-V09",
+      "start_s": 19.86,
+      "end_s": 21.82
+    },
+    {
+      "id": "ID-V10",
+      "start_s": 21.97,
+      "end_s": 24.89
+    },
+    {
+      "id": "ID-V11",
+      "start_s": 25.07,
+      "end_s": 25.81
+    },
+    {
+      "id": "ID-V12",
+      "start_s": 26.08,
+      "end_s": 27.11
+    },
+    {
+      "id": "ID-V13",
+      "start_s": 28.15,
+      "end_s": 30.19
+    },
+    {
+      "id": "ID-V14",
+      "start_s": 31.03,
+      "end_s": 32.36
+    },
+    {
+      "id": "ID-V15",
+      "start_s": 33.16,
+      "end_s": 35.26
+    },
+    {
+      "id": "ID-V16",
+      "start_s": 36.17,
+      "end_s": 37.59
+    },
+    {
+      "id": "ID-V17",
+      "start_s": 38.53,
+      "end_s": 40.24
+    },
+    {
+      "id": "ID-V18",
+      "start_s": 40.51,
+      "end_s": 42.73
+    },
+    {
+      "id": "ID-V19",
+      "start_s": 43.13,
+      "end_s": 44.84
+    },
+    {
+      "id": "ID-V20",
+      "start_s": 45.18,
+      "end_s": 46.84
+    },
+    {
+      "id": "ID-V21",
+      "start_s": 47.48,
+      "end_s": 49.09
+    },
+    {
+      "id": "ID-V22",
+      "start_s": 49.79,
+      "end_s": 51.76
+    },
+    {
+      "id": "ID-V23",
+      "start_s": 52.14,
+      "end_s": 55.0
+    },
+    {
+      "id": "ID-V24",
+      "start_s": 55.44,
+      "end_s": 58.2
+    },
+    {
+      "id": "ID-V25",
+      "start_s": 58.48,
+      "end_s": 59.68
+    },
+    {
+      "id": "ID-V26",
+      "start_s": 60.07,
+      "end_s": 62.4
+    },
+    {
+      "id": "ID-V27",
+      "start_s": 62.93,
+      "end_s": 63.62
+    },
+    {
+      "id": "ID-V28",
+      "start_s": 64.02,
+      "end_s": 67.07
+    },
+    {
+      "id": "ID-V29",
+      "start_s": 67.21,
+      "end_s": 69.8
+    },
+    {
+      "id": "ID-V30",
+      "start_s": 70.45,
+      "end_s": 72.42
+    },
+    {
+      "id": "ID-V31",
+      "start_s": 72.64,
+      "end_s": 73.76
+    },
+    {
+      "id": "ID-V32",
+      "start_s": 73.92,
+      "end_s": 76.94
+    },
+    {
+      "id": "ID-V33",
+      "start_s": 77.13,
+      "end_s": 78.74
+    },
+    {
+      "id": "ID-V34",
+      "start_s": 78.86,
+      "end_s": 80.54
+    },
+    {
+      "id": "ID-V35",
+      "start_s": 80.75,
+      "end_s": 81.83
+    },
+    {
+      "id": "ID-V36",
+      "start_s": 81.94,
+      "end_s": 83.05
+    },
+    {
+      "id": "ID-V37",
+      "start_s": 83.15,
+      "end_s": 84.92
+    },
+    {
+      "id": "ID-V38",
+      "start_s": 85.13,
+      "end_s": 85.69
+    },
+    {
+      "id": "ID-V39",
+      "start_s": 85.84,
+      "end_s": 87.92
+    },
+    {
+      "id": "ID-V40",
+      "start_s": 88.2,
+      "end_s": 89.14
+    },
+    {
+      "id": "ID-V41",
+      "start_s": 89.43,
+      "end_s": 90.7
+    },
+    {
+      "id": "ID-V42",
+      "start_s": 90.89,
+      "end_s": 92.86
+    },
+    {
+      "id": "ID-V43",
+      "start_s": 93.6,
+      "end_s": 94.35
+    }
+  ]
+}

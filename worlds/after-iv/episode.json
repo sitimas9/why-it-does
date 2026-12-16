@@ -1,0 +1,144 @@
+{
+  "series": "AFTER IV",
+  "version": "V8-remotion",
+  "as_of": "2026-12-16",
+  "phase": "H01 V8 · 95 detik. Dua master bisu tersedia terpisah. Salinan ID dengan VO Camuy telah diperiksa, versi EN menunggu VO. Belum dipublikasikan.",
+  "current_episode": "H01",
+  "next_task": "Cek keberadaan paket H01-ID dan gunakan hasil Camuy yang sudah ada. Bila diminta memasang VO, jalankan perintah pasang pada pasangan terverifikasi. Untuk episode berikutnya, tawarkan ide H02 yang menyambung penutup dan tunggu naskah kreator.",
+  "working_choices": {
+    "voices_per_language": 1,
+    "pov": "orang ketiga",
+    "dialogue": false,
+    "lip_sync": false,
+    "narrator_id_ID": "Camuy",
+    "narrator_en_US": "Belum dipilih. Lani hanya kandidat.",
+    "script_owner": "creator",
+    "idea_research": "ChatGPT",
+    "voice_production": "ChatGPT dan ElevenLabs",
+    "animation_and_mux": "Dot Cloud",
+    "full_render_approved": false,
+    "publish_approved": false,
+    "blueprint_update_approved": true,
+    "affiliate_now": false,
+    "engine": "Remotion · React + SVG 2D",
+    "style": "Gambar sederhana. Setiap gerak harus memperjelas sebab, tindakan atau hasil."
+  },
+  "review": {
+    "scope": "H01 V8",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames_per_language": 2850,
+    "hd_rendered": true,
+    "audio_sample_rate_hz": 48000,
+    "publication": false,
+    "tracks": {
+      "ID": {
+        "cues": 43,
+        "cards": 81,
+        "vo_ready": true,
+        "mux_verified": true,
+        "reference_lufs": -16.0,
+        "reference_true_peak_dbtp": -1.9,
+        "approval": "Tanggapan positif. Izin tayang belum diberikan."
+      },
+      "EN": {
+        "cues": 44,
+        "cards": 85,
+        "vo_ready": false,
+        "mux_verified": false
+      }
+    }
+  },
+  "episodes": [
+    {
+      "id": "H01",
+      "story": "Air Terakhir di Bengkel",
+      "check": "Lampu padam sementara air mengalir. Uji keran pada detik 33–43. Beri jeda sebelum pompa ban.",
+      "continuity": "Di bengkel listrik masih mati. Masih ada air di ilustrasi tangki. Rani dan Kakak melihat pompa ban di atas meja. Belum terlihat ada yang menggunakannya.",
+      "edit_v8": {
+        "seconds": 95,
+        "fps": 30,
+        "frames": 2850,
+        "size": "1080x1920",
+        "languages": [
+          "id-ID",
+          "en-US"
+        ],
+        "project": "engine/remotion",
+        "snapshot": "episodes/after-iv/h01",
+        "render_path": "React dan SVG dari proyek Remotion, Sharp lalu FFmpeg. Render Chromium belum terverifikasi.",
+        "masters_silent": true,
+        "vo_manifest_keys": [
+          "H01-ID",
+          "H01-EN"
+        ],
+        "publish_approved": false
+      }
+    },
+    {
+      "id": "H02",
+      "story": "Tiga jeriken dalam satu perjalanan",
+      "status": "legacy_idea_only",
+      "source": "V6",
+      "adapted_to_v8": false,
+      "script_owner": "creator",
+      "legacy_check": "Biarkan tetes air terdengar sebelum jawaban tentang roda.",
+      "legacy_continuity": "Tiga jeriken masih penuh dan gerobak berhenti di ambang."
+    },
+    {
+      "id": "H03",
+      "story": "Roda dan ambang pintu",
+      "status": "legacy_idea_only",
+      "source": "V6",
+      "adapted_to_v8": false,
+      "script_owner": "creator",
+      "legacy_check": "Perlihatkan perbandingan dua roda dengan beban sama.",
+      "legacy_continuity": "Papan membantu roda melewati ambang. Jalan berikutnya menanjak."
+    },
+    {
+      "id": "H04",
+      "story": "Gir untuk tanjakan",
+      "status": "legacy_idea_only",
+      "source": "V6",
+      "adapted_to_v8": false,
+      "script_owner": "creator",
+      "legacy_check": "Jaga arah rantai dan posisi jendela sebagai patokan.",
+      "legacy_continuity": "Kiriman tiba. Pesan dari gudang tidak terdengar."
+    },
+    {
+      "id": "H05",
+      "story": "Pesan lewat dua gelas",
+      "status": "legacy_idea_only",
+      "source": "V6",
+      "adapted_to_v8": false,
+      "script_owner": "creator",
+      "legacy_check": "Jeda agar dua ketukan bisa dibedakan dari suara latar.",
+      "legacy_continuity": "Dua lampu ditemukan tanpa baterai."
+    },
+    {
+      "id": "H06",
+      "story": "Lampu dan dinamo",
+      "status": "legacy_idea_only",
+      "source": "V6",
+      "adapted_to_v8": false,
+      "script_owner": "creator",
+      "legacy_check": "Perlihatkan apa yang berputar dan kapan lampu pertama padam.",
+      "legacy_continuity": "Lampu kedua masih menyala setelah roda berhenti."
+    },
+    {
+      "id": "H07",
+      "story": "Sisa cahaya",
+      "status": "legacy_idea_only",
+      "source": "V6",
+      "adapted_to_v8": false,
+      "script_owner": "creator",
+      "legacy_check": "Pertahankan perbedaan terang antara lampu aktif dan nyala sisa.",
+      "legacy_continuity": "Papan kembali lurus dan bengkel dibuka lagi."
+    }
+  ],
+  "vo_manifest": "vo/rekaman.json",
+  "legacy_note": "riwayat/ memuat status lama dan 14 draf VO. Tidak masuk antrean rekaman aktif. H02–H07 perlu ditinjau ulang oleh kreator.",
+  "read_first": "AGENTS.md (akar repo). Jangan buka archive/.",
+  "blueprint_version": "2.1"
+}

@@ -8,16 +8,16 @@
       "title": "AFTER IV",
       "status": "active",
       "premise": "Pascaperang, dua saudara memulihkan fungsi bengkel.",
-      "profile": "../after-iv/MULAI.md",
-      "memory": "../after-iv/episode.json"
+      "profile": "../worlds/after-iv/PROFIL.md",
+      "memory": "../worlds/after-iv/episode.json"
     },
     {
       "id": "stranded",
       "title": "STRANDED",
       "status": "draft",
       "premise": "Terdampar, memindahkan barang sebelum ombak naik.",
-      "profile": "stranded/profil.json",
-      "memory": "stranded/memori.json"
+      "profile": "../worlds/stranded/profil.json",
+      "memory": "../worlds/stranded/memori.json"
     },
     {
       "id": "back-in-time",

@@ -22,7 +22,7 @@ Pertanyaan yang mengikat kedua adegan adalah mengapa rintangan yang sama terasa 
 2. Tentukan peran, ciri pembeda dan pola reaksi setiap tokoh. Nama dan desain hanya dibawa jika cerita memang berlanjut dengan tokoh yang sama.
 3. Isi satu episode. Mulai dengan kejadian yang bisa langsung ditunjuk. Tuliskan apa yang diharapkan tokoh, pilihan yang mereka buat, bukti perubahan dan keadaan akhir.
 4. Baca adegan tanpa judul. Jika yang tersisa masih terdengar seperti bengkel pascaperang padahal latarnya pasar, ubah alasan bertindak dan propertinya.
-5. Tulis versi Indonesia dan Inggris secara alami dari maksud yang sama. Uji apakah pertanyaan selesai sebelum gambar menjawabnya. Cocokkan gerak dan efek suara untuk kedua bacaan.
+5. Gunakan naskah kreator. Adaptasi bahasa hanya jika diminta. Uji apakah pertanyaan selesai sebelum gambar menjawabnya. Cocokkan gerak dan efek suara untuk kedua bacaan.
 6. Simpan kondisi benda setelah adegan berakhir. Episode berikut dimulai dari kondisi itu. Tandai sumber yang sudah tersedia dan hal yang masih berupa usulan.
 
 ## Instruksi singkat untuk AI
