@@ -1,0 +1,50 @@
+{
+  "engine": "2.0.0",
+  "canon": "WID-DUO-1.0.0",
+  "world": "body-on-autopilot",
+  "format": { "width": 1080, "height": 1920, "fps": 30, "subtitleY": 1340, "safeWidth": 836 },
+  "scene": ["kitchen_morning", "living_room", "workshop_evening"],
+  "camera": ["two_shot", "jules_close", "oren_close", "follow_falling_object", "counter", "push_in", "arm"],
+  "props": ["pan", "spoon", "glass", "toast", "onion", "flour", "radio", "toaster", "towel"],
+  "push": ["pan", "spoon", "glass", "onion", "toast"],
+  "effects": [
+    "wind",
+    "splash",
+    "sound",
+    "dust",
+    "notes",
+    "toast_pop",
+    "teardrop",
+    "steam",
+    "chills",
+    "hic",
+    "spoon_drop"
+  ],
+  "diagrams": [
+    "arm",
+    "follicle",
+    "nerve",
+    "pull",
+    "wave",
+    "warm_air",
+    "fine_hair",
+    "wiring",
+    "sound_path",
+    "blink_guard",
+    "sneeze_path",
+    "diaphragm",
+    "onion_cells"
+  ],
+  "physics": {
+    "reach": 0.45,
+    "release": 0.72,
+    "landingOffset": 94,
+    "gravity": 6600,
+    "floor": 1588,
+    "counter": 1052,
+    "catX": 830,
+    "julesX": 274,
+    "scale": 0.74
+  },
+  "aliases": { "OREN_01": { "push_object": "paw", "tap_radio": "paw" }, "JULES_01": {} }
+}

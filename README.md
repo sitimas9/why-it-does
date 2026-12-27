@@ -1,5 +1,18 @@
 # Why It Does · Blueprint 2.1
 
+## Engine v2.0 · Jules & Si Oren
+
+[Mulai untuk Muse dan agent lain](engine/wid/SKILL.md) · [Panduan dan perintah](engine/wid/README.md) · [Demo siap jalan](episodes/body-on-autopilot/demo.json) · [Direktori adegan](engine/wid/catalog.json)
+
+```sh
+python3 tools/wid.py check demo
+python3 tools/wid.py board demo
+```
+
+Buka `Studio.html` dalam folder yang dicetak. Demo 11 detik memakai karakter terkunci, dua bahasa dan kamera yang mengikuti panci jatuh. Untuk sketsa cukup Python 3.9+ dan browser modern. Proyek ini berdampingan dengan AFTER IV.
+
+## Blueprint AFTER IV
+
 **Satu masalah yang dekat dengan penonton, satu percobaan yang terlihat, satu hal yang bisa mereka pakai.** Kreator menulis naskah. ChatGPT mencari ide, memeriksa klaim dan menyiapkan VO. Dot mengerjakan animasi 2D, pemasangan suara dan pemeriksaan akhir.
 
 [Mulai dengan AI](PROMPT-MULAI.md) · [Kirim instruksi ke Dot](PROMPT-DOT.md) · [Metode](bible/METODE.md) · [Status episode](worlds/after-iv/episode.json)

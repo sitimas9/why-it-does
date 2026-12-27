@@ -1,0 +1,72 @@
+{
+  "engine": "2.0.0",
+  "canon": "WID-DUO-1.0.0",
+  "world": "body-on-autopilot",
+  "ep": 0,
+  "stage": "test",
+  "topic": { "en": "Watch her paw", "id": "Lihat kakinya" },
+  "entry": "Dapur pagi, panci kosong yang dingin di tepi meja.",
+  "exit": "Panci di lantai. Si Oren menatap radio.",
+  "initial": { "pan": "counter" },
+  "sources": [],
+  "beats": [
+    {
+      "key": "tap",
+      "frames": 100,
+      "still": 20,
+      "scene": "kitchen_morning",
+      "camera": "follow_falling_object",
+      "characters": [
+        { "id": "OREN_01", "action": "push_object", "target": "pan" },
+        { "id": "JULES_01", "action": "startle", "after": "impact", "delay": 0.12 }
+      ],
+      "note": "Kaki depan mendorong gagang. Ikuti putaran lalu benturan panci.",
+      "en": "One little tap.|Down it goes.",
+      "id": "Disenggol sedikit.|Langsung jatuh."
+    },
+    {
+      "key": "reaction",
+      "frames": 72,
+      "still": 20,
+      "scene": "kitchen_morning",
+      "camera": "jules_close",
+      "characters": [
+        { "id": "JULES_01", "action": "curious", "gaze": 0.85, "lookY": 0.6 },
+        { "id": "OREN_01", "action": "blink", "delay": 0.3 }
+      ],
+      "note": "Bahu rileks, Jules mencari sumber bunyi.",
+      "en": "He knows|that sound.",
+      "id": "Dia kenal|suara itu."
+    },
+    {
+      "key": "alibi",
+      "frames": 76,
+      "still": 37,
+      "scene": "kitchen_morning",
+      "camera": "oren_close",
+      "props": { "radio": "counter" },
+      "characters": [
+        { "id": "OREN_01", "action": "judge", "gaze": -0.7 },
+        { "id": "JULES_01", "action": "curious" }
+      ],
+      "note": "Kucing memasang wajah polos. Tampilkan radio.",
+      "en": "She looks|so innocent.",
+      "id": "Mukanya polos|banget."
+    },
+    {
+      "key": "music",
+      "frames": 82,
+      "still": 33,
+      "scene": "kitchen_morning",
+      "camera": "two_shot",
+      "effects": ["notes"],
+      "characters": [
+        { "id": "OREN_01", "action": "tap_radio" },
+        { "id": "JULES_01", "action": "groove", "delay": 0.6 }
+      ],
+      "note": "Tekan tombol radio. Panci tetap terlihat di lantai.",
+      "en": "Maybe a little music|will help.",
+      "id": "Coba nyalakan|musik dulu."
+    }
+  ]
+}

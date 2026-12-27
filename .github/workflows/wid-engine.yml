@@ -1,0 +1,38 @@
+name: Check Why It Does v2
+on:
+  push:
+    paths:
+      - 'engine/wid/**'
+      - 'episodes/body-on-autopilot/**'
+      - 'worlds/body-on-autopilot/**'
+      - 'tools/wid.py'
+      - 'bible/dunia.json'
+      - '.github/workflows/wid-engine.yml'
+  pull_request:
+    paths:
+      - 'engine/wid/**'
+      - 'episodes/body-on-autopilot/**'
+      - 'worlds/body-on-autopilot/**'
+      - 'tools/wid.py'
+      - 'bible/dunia.json'
+      - '.github/workflows/wid-engine.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check cast, episode contracts and handoff
+        run: |
+          python3 tools/wid.py test
+          python3 tools/wid.py status
+          python3 tools/wid.py check contact
+          python3 tools/wid.py check demo
+          python3 tools/wid.py board demo
+          python3 tools/wid.py audit private/wid/runs/EP00/board-001
+      - name: Check active world
+        run: node tools/check.mjs

@@ -1,0 +1,28 @@
+{
+ "project":"Why It Does",
+ "arc":"Body on Autopilot",
+ "canon":"WID-DUO-1.0.0",
+ "mode":"procedural-2d",
+ "characters":[
+  {
+   "id":"JULES_01","name":"Jules","pronouns":"he/him","role":"Tokoh utama dewasa muda yang ingin tahu, sedikit ceroboh. Gerak tubuhnya bereaksi dulu, baru matanya mencari penyebabnya.",
+   "design":"Wajah putih bulat. Rambut pendek cokelat tua tersisir, satu jambul kecil dan poni pendek turun di kiri layar. Mata oval berbingkai gelap, alis pendek, pipi semu merah. Badan ramping berbentuk lonceng. Lengan dan kaki berupa garis tebal berwarna tinta. Tangan krem dan sepatu bulat cokelat bertali.",
+   "outfit":"Kaus teal dengan tiga detail dada dari atas ke bawah, yaitu pita krem, pita jingga dan garis tipis kuning. Saku teal tua berlis emas di kanan tubuh Jules, kiri layar saat frontal. Bawah baju biru tua.",
+   "swatches":[["Rambut","#3A2A22"],["Wajah","#FCFBF7"],["Kaus","#087780"],["Pita atas","#FFF1C8"],["Pita bawah","#FA6235"],["Lis","#FFC755"],["Bawah","#143750"],["Sepatu","#804529"]],
+   "poses":["idle","curious","cold","startle","blink","sneeze","hiccup","tears","groove"],
+   "ref":"Jules.png"
+  },
+  {
+   "id":"OREN_01","name":"Si Oren","alias":["Oren","Ginger"],"pronouns":"she/her","role":"Kucing betina yang penasaran. Sering jadi pemicu kekacauan, lalu pasang wajah polos dan mengedip pelan.",
+   "design":"Tabby jingga berbulu pendek, pipi berjumbai, mata hijau mint, hidung merah muda, tiga garis dahi, empat belang punggung, tiga kumis di tiap pipi, moncong dan perut krem. Empat kaki. Satu ekor melengkung dengan empat gelang gelap dan ujung krem. Kepala menghadap kiri dan sedikit ke kamera saat posisi standar.",
+   "outfit":"Tanpa kalung, pita, aksesori dan pakaian. Bulu boleh menegak hanya selama reaksi. Pola tetap melekat pada tubuh.",
+   "swatches":[["Bulu","#F89331"],["Belang","#BB4D23"],["Krem","#FFF1CF"],["Mata","#71CDB0"],["Hidung","#EC7869"],["Garis","#201A2B"]],
+   "poses":["idle","watch","cold","startle","blink","paw","judge","groove"],
+   "ref":"Si-Oren.png"
+  }
+ ],
+ "ground_units":{"JULES_01":1000,"OREN_01":1428.5714285714287},
+ "immutable":["facial proportions","hair silhouette","outfit","pocket side","eye color","fur pattern","paw count","body scale","line style"],
+ "allowed_controls":["pose","t","amount","gaze","lookY","blink"],
+ "negative":"No outfit swaps, new hair, human skin shading, photoreal fur, collar, changed stripes, mirrored chest pocket, duplicate characters, extra limbs or tails, lip sync, text or logos on the actors. Keep the same adult human and the same female ginger tabby in every shot."
+}

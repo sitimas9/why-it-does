@@ -1,6 +1,13 @@
 # Panduan untuk AI dan Dot
 
-Gunakan bahasa Indonesia yang singkat. Baca `bible/dunia.json` untuk dunia aktif dan ikuti berkas memori yang dirujuk dari folder `bible/`. Pada 2.1 dunia aktifnya AFTER IV. Mulai dari `worlds/after-iv/episode.json` dan cocokkan status dengan berkas yang benar-benar tersedia. Jangan membuka `archive/` atau `worlds/after-iv/riwayat/` kecuali diminta menelusuri versi lama.
+Gunakan bahasa Indonesia yang singkat. Pilih jalur dari nama seri atau tokoh pada permintaan.
+
+- **Why It Does Engine v2, Body on Autopilot, Jules, Si Oren, Ginger atau EP.29–35** memakai [panduan agent WID](engine/wid/SKILL.md). Jalankan `python3 tools/wid.py status` dan `python3 tools/wid.py check demo`. Kerjakan cerita sebagai data JSON. Jangan menggambar ulang karakter, mengubah pengunci rilis, menerbitkan media privat, atau menukar dunia aktif untuk menjalankan WID.
+- Untuk permintaan tanpa konteks seri, gunakan dunia aktif. Nomor H01, H02 dan seterusnya tetap mengikuti dunia masing-masing.
+
+## Jalur Blueprint 2.1
+
+Baca `bible/dunia.json` untuk dunia aktif dan ikuti berkas memori yang dirujuk dari folder `bible/`. Pada 2.1 dunia aktifnya AFTER IV. Mulai dari `worlds/after-iv/episode.json` dan cocokkan status dengan berkas yang benar-benar tersedia. Jangan membuka `archive/` atau `worlds/after-iv/riwayat/` kecuali diminta menelusuri versi lama.
 
 ## Pembagian kerja
 

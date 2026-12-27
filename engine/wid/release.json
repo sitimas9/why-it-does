@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "canon": "WID-DUO-1.0.0",
+  "files": {
+    "engine/wid/catalog.json": "6b06e116b6779374f02ecdea7f6d1f280c09e797aaf8c7520ea9e8db2ff653de",
+    "engine/wid/characters/cast.js": "7922950282262aa174420cdf5463e01a28fcf130bd9626d1b230db252084a42e",
+    "engine/wid/characters/identity.json": "778ca224f0a9a302caaa7b31a239c26a746f795847b6f8d0661ff3ff38ff5c59",
+    "engine/wid/episode.schema.json": "3e6d66170bb285dd432d5b4714117b8f8cc75913c2fd5b14fbd6569c0a337733",
+    "engine/wid/lib/import_v1.py": "f73994a9db6fb5a4923664a424ece54d85e9fb642d94f6d1f1471d85cc420ec8",
+    "engine/wid/lib/media.py": "faa70b1a3c13a0f8f48dcecddd66b3b599a17f1c149847e81e0c59c07bad654e",
+    "engine/wid/lib/story.py": "b5b38dcf94d0ba5ef9b3524bd2a0b2374f9d9627f596a93365757602af2a6581",
+    "engine/wid/studio/diagrams.js": "1ef106fc35b3ca2c35dffbd75012065581005352d6df2249edea0a698b08327e",
+    "engine/wid/studio/illustration.js": "7b202bcb140789b01f65831bf86ce5e7d7da77b4e29bc65cc176b5f8a7330300",
+    "engine/wid/studio/motion.js": "9a5e999503b12b4febcb1030a737057ad0844df35618d51767185ce9f860d535",
+    "engine/wid/studio/player.html": "7aef90f482a82b16570334cfff3b2e893464be95fb6d21c0455ef7e2fdbfe75e",
+    "engine/wid/studio/player.js": "3db2a455cfed2650a8cb3aaaa28c638706b666510afee246d139c24b24ee19e4",
+    "engine/wid/studio/stage.js": "4e04afa133366ab052f7dffdaeb176bee497682dcbe86cc3512758f96d6eb6ea",
+    "engine/wid/style/Montserrat.woff2": "defd0e9855688499a01d8e6f849c74715eeb9ccb014325eb9f0b4fb93afe936a",
+    "engine/wid/style/OFL-Montserrat.txt": "e8ea3e532e2fcccd6fc50989bbb31869e424cd5f00dc4f63f866b08a4c2ebd9c",
+    "tools/wid.py": "bebc9f4d32a476c224cef5e196256a685db55ce3f219d992674b7823e65ef82e"
+  }
+}
