@@ -1,0 +1,26 @@
+name: Check Why It Does Series v3
+on:
+  push:
+    paths: ['engine/series/**', 'engine/wid/**', 'tools/series.py', 'tools/wid.py', 'worlds/one-cat/**', 'episodes/one-cat/**', '.github/workflows/wid-series.yml']
+  pull_request:
+    paths: ['engine/series/**', 'engine/wid/**', 'tools/series.py', 'tools/wid.py', 'worlds/one-cat/**', 'episodes/one-cat/**', '.github/workflows/wid-series.yml']
+permissions:
+  contents: read
+jobs:
+  public-demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate series and public demo
+        run: |
+          node --check engine/series/player.js
+          node --check engine/series/stage.js
+          python3 tools/series.py test
+          python3 tools/series.py demo
+          python3 tools/series.py audit private/one-cat/runs/build-demo/v001
+          python3 tools/series.py playlist
+          python3 tools/wid.py check demo
+          node tools/check.mjs

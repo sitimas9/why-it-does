@@ -1,5 +1,17 @@
 # Why It Does · Blueprint 2.1
 
+## Why It Does Engine v3.0 · One Cat, Twelve Owners
+
+[Mulai di Muse atau agent lain](engine/series/SKILL.md) · [Panduan produksi](engine/series/README.md) · [Playlist Season 1](worlds/one-cat/README.md) · [Demo](episodes/one-cat/demo.json)
+
+~~~sh
+python3 tools/series.py status
+python3 tools/series.py demo
+python3 tools/series.py playlist
+~~~
+
+Buka Studio.html pada lokasi keluaran demo. Paket privat kreator menambahkan sumber S01E01–S01E10, komposisi lebar, teaser vertikal, naskah dua bahasa dan data kontinuitas. Perintah baru memakai rig asli WID-DUO-1.0.0 dan mempertahankan dua alur di bawah.
+
 ## Engine v2.0 · Jules & Si Oren
 
 [Mulai untuk Muse dan agent lain](engine/wid/SKILL.md) · [Panduan dan perintah](engine/wid/README.md) · [Demo siap jalan](episodes/body-on-autopilot/demo.json) · [Direktori adegan](engine/wid/catalog.json)
