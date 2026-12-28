@@ -1,6 +1,8 @@
 # Why It Does · Blueprint 2.1
 
-## Why It Does Engine v3.0 · One Cat, Twelve Owners
+## Why It Does Engine v3.1 · One Cat, Twelve Owners
+
+[Aturan gambar untuk semua agen](engine/series/VISUAL.md) · Profil `WID-3.1.0` otomatis aktif di kedua jalur. Untuk Shorts gunakan `--cut short`, misalnya `python3 -IB MULAI.py S01E01 --cut short --lang en --seconds 3`. Masukan EP bernomor tetap memakai skema v2.
 
 [Instruksi siap salin](MUSE-MULAI.txt) · [Render Segment Zero 16∶9](engine/series/segment/README.md) · [Mulai di Muse atau agent lain](engine/series/SKILL.md) · [Panduan produksi](engine/series/README.md) · [Playlist Season 1](worlds/one-cat/README.md) · [Demo](episodes/one-cat/demo.json)
 

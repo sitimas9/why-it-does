@@ -1,4 +1,5 @@
 import * as T from 'three';
+import { castContact } from './look.mjs';
 import { ss } from './core/cam.js';
 
 const guestLayout = { width: 480, height: 760, cx: 240, floor: 728, unitsPerMetre: 352 };
@@ -28,7 +29,9 @@ function create(ctx, w, k, draft) {
   shadowCanvas.height = 128;
   const b = shadowCanvas.getContext('2d'),
     grad = b.createRadialGradient(64, 64, 2, 64, 64, 63);
-  grad.addColorStop(0, '#2c1328b8');
+  grad.addColorStop(0, '#251b26db');
+  grad.addColorStop(0.26, '#2c1c2b9c');
+  grad.addColorStop(0.64, '#3023373b');
   grad.addColorStop(1, '#2c132800');
   b.fillStyle = grad;
   b.fillRect(0, 0, 128, 128);
@@ -46,13 +49,13 @@ function create(ctx, w, k, draft) {
       card.visible = true;
       shadow.visible = y < 0.05 || k === 'o';
       card.position.set(x, y + bounce + (sz * (floor - height / 2)) / ppm, z);
-      shadow.position.set(x, y + 0.006, z);
-      shadow.scale.setScalar(sz);
+      castContact(shadow, ctx, x, y, z, sz, bounce);
       card.scale.setScalar(sz);
       ctx.faceCamera(card);
       const light = ctx.L.STATES[ctx.state().split('_')[0]].puppet;
       const dir = ctx.sunDir,
         uniform = material.uniforms;
+      for (const [name, value] of Object.entries(ctx.wid.puppet)) uniform[name].value = value;
       uniform.ldir.value
         .set(dir.x * Math.cos(card.rotation.y) - dir.z * Math.sin(card.rotation.y), dir.y)
         .normalize();

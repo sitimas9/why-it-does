@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parent
-PIN = "00f94be24a36c1373e0cd87da2d2c6b142967f55672a7baae6a1f067d224c73a"
+PIN = "1569a2abfc902b0a32f1ca131e3a4b92b44e08f77fa89a0d9111b2aa047ae63e"
 LOCK = "engine/series/runtime.lock.json"
 
 
@@ -70,7 +70,8 @@ def verify_engine(root=ROOT):
                 continue
             raise ValueError("Berkas baru di area terkunci • " + key)
     check_inputs(root)
-    return {"runtime": PIN, "locked_files": len(files)}
+    look = json.loads(read_frozen(root, "engine/wid/catalog.json"))["visual"]["id"]
+    return {"runtime": PIN, "locked_files": len(files), "engine": "3.1.0", "visual": look}
 
 
 def enforce():

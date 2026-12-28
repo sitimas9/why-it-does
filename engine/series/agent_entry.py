@@ -147,6 +147,7 @@ def classic_verify(out, a):
         cut="short",
         lang=r["lang"],
         verified=True,
+        visual=r["visual"],
         runtime=MULAI.PIN,
         receipt_sha256=c.hash_file(out / "receipt.json"),
         samples=len(errors),

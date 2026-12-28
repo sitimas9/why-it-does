@@ -88,6 +88,7 @@ def assets():
             "studio/stage.js",
             "studio/motion.js",
             "studio/diagrams.js",
+            "studio/compare.js",
             "studio/player.html",
             "studio/player.js",
             "episode.schema.json",
@@ -156,6 +157,15 @@ def schema():
         effects=array(enum(CAT["effects"]), 0, 3, True),
         props=props,
         diagram=enum(CAT["diagrams"]),
+        experiment=obj(
+            dict(
+                kind=enum(["drop", "swing", "lever", "pulse", "echo", "shadow", "wheel", "fill"]),
+                a=num(1, 9, "integer"),
+                b=num(1, 9, "integer"),
+                phase=enum(["predict", "run", "trace"]),
+            ),
+            ["kind", "a", "b", "phase"],
+        ),
         frames=num(15, 1800, "integer"),
         note=string(800),
         en=string(800, 0),
@@ -301,6 +311,10 @@ def compile_story(raw):
         seconds = n / FPS
         require(key not in keys, key + " ganda")
         keys.add(key)
+        require(
+            (b.get("diagram") == "compare") == ("experiment" in b),
+            key + " · diagram compare dan experiment harus berpasangan",
+        )
         require(b.get("still", 0) < n, key + " posisi still di luar adegan")
         if ready:
             require(

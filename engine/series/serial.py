@@ -1,4 +1,4 @@
-"""Series 3.0 • validated season state and frame-exact edit decisions."""
+"""Series 3.1 • validated season state and frame-exact edit decisions."""
 
 from pathlib import Path
 import hashlib, re, sys, json
@@ -15,7 +15,7 @@ PUBLIC = ROOT / "episodes/one-cat"
 BASE = ROOT / "private/one-cat"
 SOURCE = BASE / "S01"
 FPS = 30
-VER = "3.0.0"
+VER = "3.1.0"
 LANGS = ("en", "id")
 IDS = [f"S01E{i:02}" for i in range(1, 11)]
 MODES = {
@@ -236,9 +236,9 @@ def load(season):
     )
     lock = read(SOURCE / "canon.lock.json")
     require(
-        lock
-        == {
-            "engine": VER,
+        lock.get("engine") in (VER, "3.0.0")
+        and lock == {
+            "engine": lock["engine"],
             "world": hash_file(SOURCE / "world.json"),
             "plan": hash_file(SOURCE / "season.json"),
         },

@@ -103,6 +103,23 @@ def three(path=None):
     return out
 
 
+def tone(data):
+    """Blend an ACES-style fitted curve on environment pixels in the verified shader.
+    Keep the native transfer for puppet pixels, including alpha coverage.
+    """
+    weight = core.story.CAT["visual"]["acesMix"]
+    core.require(0 <= weight <= 1, "Bobot tone mapping salah")
+    patch = (
+        "  vec3 widLinear = max(c * expo, vec3(0.));\n"
+        "  vec3 widX = widLinear * 0.72;\n"
+        "  vec3 widFilm = clamp((widX*(2.51*widX+0.03))/(widX*(2.43*widX+0.59)+0.14),0.,1.);\n"
+        f"  c = mix(1.-exp(-widLinear), widFilm, {weight} * s.a);"
+    )
+    result, count = re.subn(r"(?m)^  c = 1\. - exp\(-c \* expo\);", patch, data.decode())
+    core.require(count == 1, "Shader WID tidak cocok dengan pack")
+    return result.encode()
+
+
 def stage(data, size):
     width, height = size
     core.require(

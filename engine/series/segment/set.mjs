@@ -55,6 +55,17 @@ export function build(ctx, w, short, q, lang) {
       }
       const focusGroup = node(stage);
       item = prop(focusGroup, s, notes, short, lang);
+      // Gallery portraits stay above the single foreground row. Keep the table to one side.
+      if (!many && short && A && s.cast.length > 2 && !s.cast.includes('o')) {
+        focusGroup.scale.setScalar(0.645);
+      }
+      if (many && s.block !== 'lineup') {
+        focusGroup.position.x = short ? 0.465 : 0.617;
+        focusGroup.scale.setScalar(short ? 0.64 : 0.81);
+      }
+      if (!many && short && A && s.cast.length > 2 && !s.cast.includes('o')) {
+        focusGroup.scale.setScalar(0.645);
+      }
       if (many && s.block === 'lineup') focusGroup.visible = false;
       last = s.id;
     }
@@ -70,14 +81,17 @@ export function build(ctx, w, short, q, lang) {
     const poster = s.prop === 'poster',
       seat = s.prop === 'chair';
     const catX0 = short ? (seat ? 0 : 0.427) : poster ? 0.68 : seat ? 0 : 0.619;
-    const catX = catX0 + (notes.approach ? 0.166 * (1 - ss(u * 1.59)) : 0);
-    const catY = seat ? 0.584 : item.surface;
-    const catZ = seat ? 0.076 : 0.48;
+    const onGalleryTable = many && s.block !== 'lineup';
+    const galleryScale = onGalleryTable ? (short ? 0.64 : 0.81) : 1;
+    const galleryX = onGalleryTable ? (short ? 0.465 : 0.617) : 0;
+    const catX = galleryX + catX0 * galleryScale + (notes.approach ? 0.166 * (1 - ss(u * 1.59)) : 0);
+    const catY = (seat ? 0.584 : item.surface) * galleryScale;
+    const catZ = (seat ? 0.076 : 0.48) * galleryScale;
     const spread = short ? 0.561 : poster ? 1.027 : 1.086;
     const focus = notes.focus || (cat && C ? 'o' : crew[0]);
     function actorX(i) {
       if (crew.length <= 2) return (i === 0 ? -1 : 1) * spread;
-      return (i - (crew.length - 1) / 2) * (short ? 0.445 : 0.946);
+      return (i - (crew.length - 1) / 2) * (short ? 0.561 : 0.946);
     }
     const leadX = actorX(Math.max(0, crew.indexOf(focus)));
     const focusCat = focus === 'o' && cat;
@@ -107,7 +121,7 @@ export function build(ctx, w, short, q, lang) {
     } else if (C && notes.focus !== '+') {
       const center = focusCat
         ? [catX, catY + 0.335, catZ]
-        : [leadX, short ? (large ? 1.015 : 1.31) : 1.51, -0.125];
+        : [leadX, short ? (large ? 1.53 : 1.31) : 1.51, -0.125];
       camera(
         ctx,
         short,
@@ -125,7 +139,7 @@ export function build(ctx, w, short, q, lang) {
         ctx,
         short,
         center,
-        short ? (large ? 4.57 : 3.807) : large ? 2.87 : 2.52,
+        short ? (large ? 4.19 : 3.807) : large ? 2.87 : 2.52,
         pan,
         push + 0.022,
         4.13,
@@ -161,11 +175,11 @@ export function build(ctx, w, short, q, lang) {
           s,
           t,
           u,
-          s.block === 'lineup' ? 0 : short ? -0.45 : -0.786,
+          s.block === 'lineup' ? 0 : short ? -0.505 : -0.786,
           0,
           0.322,
           0,
-          short ? 0.61 : 0.644,
+          short ? 0.59 : 0.644,
           0.036 * pulse,
           1,
         );
@@ -179,7 +193,11 @@ export function build(ctx, w, short, q, lang) {
             : s.pose === 'groove'
               ? 0.042 * (1 + Math.sin(7 * t + i))
               : 0;
-        const sz = short ? (large ? 0.663 : 0.858) : large ? 0.93 : 1;
+        // Keep the heads in a crowd above the top of a sign, even on a narrow cut.
+        const crowded = large && !cat && A;
+        const sz = short
+          ? crowded ? (i === 1 ? 1.1 : 0.973) : large ? 0.79 : 0.858
+          : large ? 0.98 : 1;
         puppets.actor(k, s, t, u, x, 0, -0.208 - 0.099 * (i % 2), i, sz, bounce, x < 0 ? 1 : -1);
       });
     }
@@ -193,7 +211,7 @@ export function build(ctx, w, short, q, lang) {
         catY,
         catZ,
         4,
-        short ? 0.726 : 1,
+        (short ? 0.726 : 1) * galleryScale,
         s.pose === 'paw' ? 0.021 * pulse : 0,
         -1,
       );

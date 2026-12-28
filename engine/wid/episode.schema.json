@@ -429,8 +429,50 @@
                   "blink_guard",
                   "sneeze_path",
                   "diaphragm",
-                  "onion_cells"
+                  "onion_cells",
+                  "compare"
                 ]
+              },
+              "experiment": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "drop",
+                      "swing",
+                      "lever",
+                      "pulse",
+                      "echo",
+                      "shadow",
+                      "wheel",
+                      "fill"
+                    ]
+                  },
+                  "a": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 9
+                  },
+                  "b": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 9
+                  },
+                  "phase": {
+                    "enum": [
+                      "predict",
+                      "run",
+                      "trace"
+                    ]
+                  }
+                },
+                "required": [
+                  "kind",
+                  "a",
+                  "b",
+                  "phase"
+                ],
+                "additionalProperties": false
               },
               "frames": {
                 "type": "integer",
@@ -775,8 +817,50 @@
             "blink_guard",
             "sneeze_path",
             "diaphragm",
-            "onion_cells"
+            "onion_cells",
+            "compare"
           ]
+        },
+        "experiment": {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "drop",
+                "swing",
+                "lever",
+                "pulse",
+                "echo",
+                "shadow",
+                "wheel",
+                "fill"
+              ]
+            },
+            "a": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9
+            },
+            "b": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9
+            },
+            "phase": {
+              "enum": [
+                "predict",
+                "run",
+                "trace"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "a",
+            "b",
+            "phase"
+          ],
+          "additionalProperties": false
         },
         "frames": {
           "type": "integer",

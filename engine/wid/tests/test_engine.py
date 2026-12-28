@@ -204,6 +204,22 @@ class Studio(unittest.TestCase):
                     330,
                 )
 
+    def test_experiments(self):
+        cases = []
+        for i, kind in enumerate(("swing", "pulse", "drop", "wheel", "lever", "shadow", "echo", "fill")):
+            shot = dict(sample()["beats"][-1])
+            shot.update(key="proof" + str(i), frames=105, diagram="compare",
+                        experiment=dict(kind=kind, a=1, b=9, phase="trace"))
+            cases.append(shot)
+        data = st.compile_story({**sample(), "beats": cases})
+        with tempfile.TemporaryDirectory() as tmp:
+            with media.page(media.write_plan(Path(tmp), data)) as tab:
+                for beat in data["beats"]:
+                    a = media.frame(tab, beat["sample"], "en", False)
+                    b = media.frame(tab, beat["sample"] + 21, "en", False)
+                    self.assertNotEqual(a, b)
+                    self.assertEqual(a, media.frame(tab, beat["sample"], "en", False))
+
     def test_gallery(self):
         cases = []
 
@@ -217,9 +233,11 @@ class Studio(unittest.TestCase):
 
         for i, diagram in enumerate(st.CAT["diagrams"]):
             shot = clip(diagram=diagram)
+            if diagram == "compare":
+                shot.update(experiment=dict(kind="drop", a=2, b=4, phase="run"))
             shot.update(
                 scene=st.CAT["scene"][i % 3],
-                frames=66,
+                frames=60,
                 key="d" + str(i),
                 note="Diagram",
                 en="",

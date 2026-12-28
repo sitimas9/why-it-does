@@ -1,5 +1,7 @@
 # Kontrak serial dan QC
 
+Ikuti [profil WID 3.1](VISUAL.md) untuk semua hasil produksi. Seri harian memakai `--cut short` dan `visual=WID-3.1.0`. Contoh wide hanya untuk edisi panjang terpisah.
+
 ## Sumber
 
 Sumber publik terdiri atas profil dan playlist pada `worlds/one-cat` serta satu demo yang berdiri sendiri. Setiap naskah asli tinggal di `private/one-cat/S01/S01E##.json`. Salin sumber ke tempat privat yang aman sebelum revisi. Edit JSON sumber, bangun ulang dan periksa perubahan. Jangan mengedit salinan dalam folder run.

@@ -1,5 +1,7 @@
 # Why It Does v3 × Segment Zero 1.2.0
 
+Ikuti [profil WID 3.1](../VISUAL.md) untuk semua hasil produksi. Seri harian memakai `--cut short` dan `visual=WID-3.1.0`. Contoh wide hanya untuk edisi panjang terpisah.
+
 Gunakan jalur ini untuk menyutradarai Jules dan Si Oren. Jalankan perintah yang sama dari Muse, agen lain atau terminal. WID menyimpan urutan, properti, pemain, pose, dialog narator dan takarir. Segment Zero menjalankan panggung WebGL, kamera perspektif, bayangan, material dan pascaproses. Rig vektor WID digambar ulang dari kontrol pose setiap frame pada bidang yang menghadap kamera. Set dan benda menggunakan geometri 3D. Wajah dan kostum tetap bersumber dari rilis WID. Studio 2D tetap tersedia untuk membaca naskah dan mengecek durasi.
 
 ## Siapkan mesin sekali

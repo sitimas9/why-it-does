@@ -35,7 +35,8 @@ def selection(tl, ids):
 
 
 def packet(tl, w, lang, cc, quality, notes):
-    return {"world": w, "tl": tl, "lang": lang, "captions": cc, "quality": quality, "notes": notes}
+    return {"world": w, "tl": tl, "lang": lang, "captions": cc, "quality": quality, "notes": notes,
+            "visual": core.story.CAT["visual"]}
 
 
 @contextmanager
@@ -50,6 +51,7 @@ def browser(files, job, software):
     size = dimensions(job["tl"]["cut"], quality)
     _, scale, sm, pcss = PROFILES[quality]
     content = dict(files)
+    content["core/post.js"] = src.tone(files["core/post.js"])
     content["core/stage.js"] = src.stage(files["core/stage.js"], size)
     content["plan.json"] = json.dumps(job, ensure_ascii=True).encode()
     content["timeline.json"] = json.dumps(src.clock(job["tl"], job["lang"])).encode()
@@ -73,6 +75,7 @@ def browser(files, job, software):
                 info["size"] == size
                 and info["buffer"] == [round(v * scale) for v in size]
                 and abs(info["aspect"] - size[0] / size[1]) < 1e-6
+                and info.get("visual") == core.story.CAT["visual"]["id"]
                 and info["revision"] == src.LOCK["three"]
                 and round(info["clock"] * 30) == job["tl"]["frames"],
                 "Kamera, buffer atau versi renderer tidak sesuai",
@@ -165,6 +168,7 @@ def run(a):
         lang=a.lang,
         captions=a.captions,
         profile=quality,
+        visual=core.story.CAT["visual"]["id"],
         size=size,
         fps=30,
         lock=core.fingerprint(src.LOCK),

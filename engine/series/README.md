@@ -1,4 +1,6 @@
-# Why It Does Engine 3.0 · Series Edition
+# Why It Does Engine 3.1 · Series Edition
+
+Ikuti [profil WID 3.1](VISUAL.md) untuk semua hasil produksi. Seri harian memakai `--cut short` dan `visual=WID-3.1.0`. Contoh wide hanya untuk edisi panjang terpisah.
 
 Satu paket kerja untuk Jules, Si Oren dan tetangga di Copper Row. Setiap episode memiliki dua bahasa dan dua komposisi. CLI lokal tidak memerlukan layanan AI, token atau jaringan. Hasil selalu ditulis ke revisi baru dalam `private/one-cat/runs/`.
 

@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0",
+  "version": "3.1.0",
   "canon": "WID-DUO-1.0.0",
-  "v2": "a93f5f3f83f4105c303ed2547831e941bd3186326561d62992ebba5ba6af67ce",
+  "v2": "6489272f6d810bbdb0b5d6e624dd992f18034a9f7f03efe4903a4ad04d09da6b",
   "files": {
     "worlds/one-cat/world.json": "087e0d0a82dc26988df9203d736e4773954fde9e3ecb177884adce18ee8397fe",
     "episodes/one-cat/demo.json": "06a2f26e8dacd2ed05f834b53e854e89ad53b3384ed5c810676a160b879597cd",
