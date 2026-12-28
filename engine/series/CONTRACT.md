@@ -25,6 +25,10 @@ Sumber publik terdiri atas profil dan playlist pada `worlds/one-cat` serta satu 
 - `vo` memuat en dan id. `sound` untuk catatan sutradara. Pisahkan pengucapan dari teks grafis dan bunyi. Jangan memotong narasi mengikuti pergantian kartu subtitle.
 - Jangan menyuntikkan kode, warna atau pakaian ke adegan. Gunakan aset kanonik dan bentuk vektor asli. Font Montserrat beserta lisensi OFL tersedia di engine/wid/style.
 
+## Jalur gambar serial
+
+[Segment Zero](segment/README.md) memakai rig dari WID dan arahan privat dalam folder `direction`. Setiap job memiliki ID shot, rentang frame setengah terbuka, `renderer` dan `command`. Perintah dihasilkan dari ID episode, cut dan shot tervalidasi. Jangan menjalankan teks naskah sebagai perintah. Rilis stage menyimpan identitas perangkat, ukuran buffer, hash arahan dan versi modul dalam receipt. Perubahan gerak harus melewati tinjauan visual meski urutan cerita tetap sama.
+
 ## Gambar dan suara
 
 1. Tinjau frame awal, satu frame sebelum dan sesudah setiap kontak, potongan terakhir serta jembatan episode. Periksa arah gerak, pengulangan prop dan eyeline. Untuk duo pada bidang yang sama, pakai piksel per meter adegan dibagi unitsPerMetre dari WIDCast.LAYOUT. Jangan memakai skala X negatif. Jaga saku Jules. Kaki, telinga, belang dan ekor Oren tetap lengkap.

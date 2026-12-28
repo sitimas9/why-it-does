@@ -1,6 +1,6 @@
 ---
 name: why-it-does-series
-description: Run Why It Does Engine 3.0 for One Cat, Twelve Owners, S01E01–S01E10, Jules, Si Oren, ensembles, shot handoffs, animatics and ordered playlists. Use in Muse or any file-capable agent.
+description: Run Why It Does Engine 3.0 for One Cat, Twelve Owners, S01E01–S01E10, Jules, Si Oren, ensembles, Segment Zero 1.2.0, wide 16:9, shot handoffs, animatics and ordered playlists. Use in Muse or any file-capable agent.
 ---
 
 # Mulai produksi dari sesi kosong
@@ -18,6 +18,18 @@ python3 tools/series.py brief S01E01 01A
 ```
 
 Ganti kode episode sesuai permintaan. Jika `stale` terisi, cocokkan revisi lama dengan sumber terbaru dan catatan editor sebelum menyatakan sambungan telah benar. Buka folder `output` yang dilaporkan perintah build.
+
+## Jalur render tetap
+
+Gunakan [Segment Zero 1.2.0](segment/README.md), Three.js r170, rig vektor WID dan arahan per shot privat. Jalankan kode bersama dari akar yang sama untuk setiap agen. Jangan menulis ulang kamera, gerak atau aset dari deskripsi prompt. Jika dependensi belum tersedia, sampaikan bagian yang kurang. Studio dan `tools/series.py render` hanya menghasilkan animatik 2D.
+
+~~~sh
+python3 tools/segment.py check S01E01
+python3 tools/segment.py stills S01E01 --shots 01A,01B,01C,12C
+python3 tools/segment.py preview S01E01 --cut wide --lang en --captions
+~~~
+
+Untuk demo publik gunakan ID `demo` dan shot 01A sampai 02C. Untuk produksi privat baca `private/one-cat/S01/direction/<episode>.json` serta `command` di jobs.jsonl. Periksa sumber di `lock.json`. Tinjau satu frame sebelum, saat, dan sesudah kontak yang penting. Saat perlu perbaikan gerak, ubah parameter yang didukung per ID di salinan privat dan render ulang. Simpan klip per shot dengan `tools/segment.py clips`, pakai `--reuse` untuk melanjutkan proses, lalu cocokkan semua klip lewat `tools/series.py assemble`.
 
 ## Kontrak kerja
 

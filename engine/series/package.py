@@ -193,7 +193,7 @@ def instructions(w, e, t):
             "detail": "Penuhi bidang dengan benda atau titik kontak. Tahan dampak, lalu beri reaksi sekunder.",
             "reaction": "Kembali ke wajah atau siluet. Biarkan mata bereaksi sebelum tubuh. Akhiri gerak sekunder menjelang potongan.",
         }[b["camera"]]
-        msg = f"{b['id']} • {t['size'][0]}×{t['size'][1]}, {frames} frame, 30 fps. Animasi vektor 2D penuh. {group}. {place['title']['id']} • {b['light']}. {place['anchor']} {cam} {b['action']}. Properti fokus {b['prop']}. Sikap {b['pose']}. "
+        msg = f"{b['id']} • {t['size'][0]}×{t['size'][1]}, {frames} frame, 30 fps. Segment Zero 1.2.0 dengan set 3D dan rig vektor WID. Jalankan renderer yang tersedia. {group}. {place['title']['id']} • {b['light']}. {place['anchor']} {cam} {b['action']}. Properti fokus {b['prop']}. Sikap {b['pose']}. "
         if b["archive"]:
             msg += "Rekaman atau kilas balik berbingkai. "
         msg += (
@@ -215,6 +215,8 @@ def instructions(w, e, t):
                 in_frame=b["start"],
                 out_exclusive=b["end"],
                 prompt=msg,
+                renderer="segment-zero-1.2.0",
+                command=f"python3 tools/segment.py clips {e['id']} --cut {t['cut']} --shots {b['id'].split('-')[-1]}",
                 canon=KEYS["canon"],
                 characters=[{k: a[k] for k in ("id", "style", "gesture", "colors")} for a in chars],
                 previous_action=prev,
@@ -368,7 +370,11 @@ def bundle(out, w, e, p, prior, rev, previous_note=None):
     save_new(
         out / "MUSE.txt",
         f"""Kerjakan {key} · {en}. Baca Director.md dan handoff.json. Kunci versi {VER}, WID-DUO-1.0.0 dan daftar tokoh di world.json pada folder induk. Pakai rig dari engine/wid/characters/cast.js. Baca engine/series/SKILL.md. Jika ada penutup aktual dari kreator, cocokkan dulu dengan planned_entry.
-Utamakan wide. Lihat Studio.html pada folder induk. Setiap shot punya ID tetap di shots.csv dan instruksi per klip di jobs.jsonl. Wujudkan setiap aksi, kontak, bayangan, reaksi dan akibat. Studio menunjukkan blocking dasar. Kerjakan detail gerak yang tertulis dalam Director.md pada salinan produksi terpisah. Uji tiga shot pertama dan transisi akhir sebelum merender keseluruhan. Ambil narasi dan subtitle satu bahasa dari folder cut yang sama. SRT masih panduan. Pertahankan jeda untuk bunyi kunci. Jangan membacakan arahan. Jangan belanja kredit atau mengunggah.
+Gunakan Segment Zero 1.2.0 dan Three.js r170 yang diverifikasi. Pertahankan rig, penataan kamera, set dan pencahayaan bersama. Mulai dari akar proyek.
+python3 tools/segment.py check {key}
+python3 tools/segment.py stills {key} --shots 01A,01B,01C
+python3 tools/segment.py preview {key} --cut wide --lang en --captions
+Pilih --software bila perlu. Bila modul hilang atau gagal, laporkan kendalanya, jangan mengganti renderer. Studio.html dan tools/series.py render hanya untuk animatik. Untuk review per shot pakai command di jobs.jsonl. Untuk satu rangkaian klip, gunakan tools/segment.py clips tanpa --shots. Periksa setiap aksi dan kontak terhadap Director.md. Tinjau penutupan dan transisi sebelum lanjut. Untuk revisi, ubah data gerak privat per ID. Ikuti engine/series/segment/README.md. Pilih VO dan SRT dari cut serta bahasa yang sama. SRT awal masih panduan. Jaga jeda untuk bunyi kunci. Jangan membeli kredit atau mengunggah.
 Serahkan preview, frame masalah dan catatan perubahan. Bila render diminta, periksa jumlah frame, bahasa, sinkron, ukuran dan SHA-256. Catat bagian yang belum ditinjau. Berhenti sebelum publikasi.
 """,
     )

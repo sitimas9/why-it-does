@@ -2,7 +2,7 @@
 
 Gunakan bahasa Indonesia yang singkat. Pilih jalur dari nama seri atau tokoh pada permintaan.
 
-- **Why It Does Engine v3, One Cat, Twelve Owners, Satu Kucing Dua Belas Majikan dan S01E01–S01E10** memakai [panduan serial](engine/series/SKILL.md). Dahulukan jalur ini bila nama Jules atau Si Oren muncul bersama episode musim. Jalankan `python3 tools/series.py status`. Naskah, kejutan cerita, hasil render, audio dan serah terima produksi tetap privat. Hanya demo terpisah, engine dan materi playlist boleh masuk Git.
+- **Why It Does Engine v3, One Cat, Twelve Owners, Satu Kucing Dua Belas Majikan dan S01E01–S01E10** memakai [panduan serial](engine/series/SKILL.md). Dahulukan jalur ini bila nama Jules atau Si Oren muncul bersama episode musim. Jalankan `python3 tools/series.py status`. Render serial menggunakan [Segment Zero 1.2.0](engine/series/segment/README.md) lewat `tools/segment.py` dengan rig WID, set 3D dan master 16∶9. Pertahankan renderer bersama dan pakai arahan shot privat. Naskah, kejutan cerita, hasil render, audio dan serah terima produksi tetap privat. Hanya demo terpisah, engine dan materi playlist boleh masuk Git.
 - **Why It Does Engine v2, Body on Autopilot, Jules, Si Oren, Ginger atau EP.29–35** memakai [panduan agent WID](engine/wid/SKILL.md). Jalankan `python3 tools/wid.py status` dan `python3 tools/wid.py check demo`. Kerjakan cerita sebagai data JSON. Jangan menggambar ulang karakter, mengubah pengunci rilis, menerbitkan media privat, atau menukar dunia aktif untuk menjalankan WID.
 - Untuk permintaan tanpa konteks seri, gunakan dunia aktif. Nomor H01, H02 dan seterusnya tetap mengikuti dunia masing-masing.
 

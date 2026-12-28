@@ -2,7 +2,7 @@
 
 Satu paket kerja untuk Jules, Si Oren dan tetangga di Copper Row. Setiap episode memiliki dua bahasa dan dua komposisi. CLI lokal tidak memerlukan layanan AI, token atau jaringan. Hasil selalu ditulis ke revisi baru dalam `private/one-cat/runs/`.
 
-[Instruksi Muse](SKILL.md) · [Kontrak data dan media](CONTRACT.md) · [Playlist](../../worlds/one-cat/README.md) · [Demo](../../episodes/one-cat/demo.json)
+[Segment Zero 16∶9](segment/README.md) · [Instruksi Muse](SKILL.md) · [Kontrak data dan media](CONTRACT.md) · [Playlist](../../worlds/one-cat/README.md) · [Demo](../../episodes/one-cat/demo.json)
 
 ## Coba tanpa paket cerita
 
@@ -43,7 +43,19 @@ Gunakan path revisi yang benar-benar dicetak di `output`. Seluruh perintah membe
 | timeline.json, shots.csv | Batas frame, bab, kamera, akting, lokasi dan bunyi |
 | VO-en.txt, VO-id.txt, cue-*.csv, *.srt | Naskah bersih, jendela rekaman dan subtitle untuk masing-masing bahasa |
 
-## Ekspor gambar dan video
+## Render serial dengan Segment Zero
+
+Gunakan [panduan renderer bersama](segment/README.md). Siapkan pack asli secara terpisah dan gunakan direktori produksi privat lengkap untuk semua shot. Perintah ini menguji dependensi dan panggung pada demo 15 detik.
+
+~~~sh
+python3 tools/segment.py check demo
+python3 tools/segment.py stills demo --shots 01A,01B,02C --quality draft
+python3 tools/segment.py preview demo --cut wide --lang en --captions
+~~~
+
+Untuk produksi, ganti demo dengan ID episode. Gunakan `clips` untuk menyimpan per shot dan `--reuse` untuk melanjutkan. Perintah `render` pada tools/segment.py menjalankan gambar 3D dan rig vektor. Jalur di bawah tetap tersedia untuk animatik 2D.
+
+## Ekspor animatik 2D
 
 Untuk ekspor animatik gunakan Playwright Python dengan Chromium, FFmpeg dan FFprobe yang mendukung libx264 dan AAC. Python dan browser biasa cukup untuk build. Pada lingkungan baru dengan akses instalasi paket, jalankan perintah berikut jika dibutuhkan.
 

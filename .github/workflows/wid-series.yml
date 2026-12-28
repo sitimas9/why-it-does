@@ -1,9 +1,9 @@
 name: Check Why It Does Series v3
 on:
   push:
-    paths: ['engine/series/**', 'engine/wid/**', 'tools/series.py', 'tools/wid.py', 'worlds/one-cat/**', 'episodes/one-cat/**', '.github/workflows/wid-series.yml']
+    paths: ['engine/series/**', 'engine/wid/**', 'tools/series.py', 'tools/segment.py', 'tools/wid.py', 'worlds/one-cat/**', 'episodes/one-cat/**', '.github/workflows/wid-series.yml']
   pull_request:
-    paths: ['engine/series/**', 'engine/wid/**', 'tools/series.py', 'tools/wid.py', 'worlds/one-cat/**', 'episodes/one-cat/**', '.github/workflows/wid-series.yml']
+    paths: ['engine/series/**', 'engine/wid/**', 'tools/series.py', 'tools/segment.py', 'tools/wid.py', 'worlds/one-cat/**', 'episodes/one-cat/**', '.github/workflows/wid-series.yml']
 permissions:
   contents: read
 jobs:
@@ -18,6 +18,8 @@ jobs:
         run: |
           node --check engine/series/player.js
           node --check engine/series/stage.js
+          for module in engine/series/segment/*.mjs; do node --check "$module"; done
+          python3 tools/segment.py --help
           python3 tools/series.py test
           python3 tools/series.py demo
           python3 tools/series.py audit private/one-cat/runs/build-demo/v001

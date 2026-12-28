@@ -2,7 +2,7 @@
 
 ## Why It Does Engine v3.0 · One Cat, Twelve Owners
 
-[Mulai di Muse atau agent lain](engine/series/SKILL.md) · [Panduan produksi](engine/series/README.md) · [Playlist Season 1](worlds/one-cat/README.md) · [Demo](episodes/one-cat/demo.json)
+[Render Segment Zero 16∶9](engine/series/segment/README.md) · [Mulai di Muse atau agent lain](engine/series/SKILL.md) · [Panduan produksi](engine/series/README.md) · [Playlist Season 1](worlds/one-cat/README.md) · [Demo](episodes/one-cat/demo.json)
 
 ~~~sh
 python3 tools/series.py status
@@ -10,7 +10,7 @@ python3 tools/series.py demo
 python3 tools/series.py playlist
 ~~~
 
-Buka Studio.html pada lokasi keluaran demo. Paket privat kreator menambahkan sumber S01E01–S01E10, komposisi lebar, teaser vertikal, naskah dua bahasa dan data kontinuitas. Perintah baru memakai rig asli WID-DUO-1.0.0 dan mempertahankan dua alur di bawah.
+Untuk produksi, pakai `python3 tools/segment.py check demo` dan `python3 tools/segment.py preview demo` dengan pack asli 1.2.0 dan Three.js r170. Untuk animatik, buka Studio.html pada lokasi keluaran demo. Paket privat kreator menambahkan sumber S01E01–S01E10, komposisi lebar, teaser vertikal, naskah dua bahasa dan data kontinuitas. Perintah baru memakai rig asli WID-DUO-1.0.0 dan mempertahankan dua alur di bawah.
 
 ## Engine v2.0 · Jules & Si Oren
 
