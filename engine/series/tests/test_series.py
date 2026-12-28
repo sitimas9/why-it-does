@@ -6,6 +6,7 @@ import sys, unittest, tempfile
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import MULAI
 import serial as c
 import package as p
 
@@ -169,9 +170,41 @@ class Series(unittest.TestCase):
             path = Path(root) / r["output"]
             with self.assertRaises(ValueError):
                 p.handoff(path, "S01E02", "out of order")
-            self.assertEqual(p.handoff(path, "S01E01", "editor note")["next"], "S01E02")
+            with self.assertRaisesRegex(ValueError, "video wide"):
+                p.handoff(path, "S01E01", "editor note")
+            direction = Path(root) / "direction" / "S01E01.json"
+            direction.parent.mkdir(exist_ok=True)
+            c.save_new(direction, {})
+            valid = dict(
+                verified=True,
+                op="assemble",
+                episode="S01E01",
+                cut="wide",
+                runtime=MULAI.PIN,
+                receipt_sha256="1" * 64,
+            )
+            with patch("segment.evidence.verify", return_value=valid) as verify:
+                self.assertEqual(p.handoff(path, "S01E01", "editor note", "video")["next"], "S01E02")
+                verify.assert_called_once_with(
+                    "video",
+                    key="S01E01",
+                    cut="wide",
+                    ops=("segment-render", "assemble"),
+                    pack=None,
+                    three=None,
+                )
             with self.assertRaises(ValueError):
                 p.handoff(path, "S01E01", "duplicate")
+            saved = Path(root) / "handoffs" / "S01E01.json"
+            record = c.read(saved)
+            saved.write_text("{}", encoding="utf-8")
+            self.assertEqual(p.status()["stale"], "S01E01")
+            saved.unlink()
+            c.save_new(saved, record)
+            direction.write_text('{"S01E01-01A": {"reverse": true}}')
+            self.assertEqual(p.status()["stale"], "S01E01")
+            direction.write_text("{}")
+            self.assertIsNone(p.status()["stale"])
             d[0]["guard"] = "changed"
             self.assertEqual(p.status()["stale"], "S01E01")
 

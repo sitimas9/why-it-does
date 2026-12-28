@@ -1,6 +1,7 @@
 """Local production packets, review receipts and sequential handoff."""
 
 import base64, csv, json, io, re
+import MULAI
 from pathlib import Path
 from serial import (
     BASE,
@@ -153,6 +154,12 @@ def receipt(out, values):
 def audit(out):
     out = Path(out).resolve()
     require(out.is_relative_to((BASE / "runs").resolve()), "Pilih direktori run")
+    require(
+        (out / "receipt.json").is_file()
+        and not (out / "receipt.json").is_symlink()
+        and not any(p.is_symlink() for p in out.rglob("*")),
+        "Run tidak lengkap atau berisi tautan",
+    )
     r = read(out / "receipt.json")
     require(
         r["version"] == VER and r["release"] == verify() and not r["published"],
@@ -216,7 +223,7 @@ def instructions(w, e, t):
                 out_exclusive=b["end"],
                 prompt=msg,
                 renderer="segment-zero-1.2.0",
-                command=f"python3 tools/segment.py clips {e['id']} --cut {t['cut']} --shots {b['id'].split('-')[-1]}",
+                command=f"python3 MULAI.py {e['id']} --mode clips --cut {t['cut']} --shots {b['id'].split('-')[-1]}",
                 canon=KEYS["canon"],
                 characters=[{k: a[k] for k in ("id", "style", "gesture", "colors")} for a in chars],
                 previous_action=prev,
@@ -370,11 +377,12 @@ def bundle(out, w, e, p, prior, rev, previous_note=None):
     save_new(
         out / "MUSE.txt",
         f"""Kerjakan {key} · {en}. Baca Director.md dan handoff.json. Kunci versi {VER}, WID-DUO-1.0.0 dan daftar tokoh di world.json pada folder induk. Pakai rig dari engine/wid/characters/cast.js. Baca engine/series/SKILL.md. Jika ada penutup aktual dari kreator, cocokkan dulu dengan planned_entry.
-Gunakan Segment Zero 1.2.0 dan Three.js r170 yang diverifikasi. Pertahankan rig, penataan kamera, set dan pencahayaan bersama. Mulai dari akar proyek.
-python3 tools/segment.py check {key}
-python3 tools/segment.py stills {key} --shots 01A,01B,01C
-python3 tools/segment.py preview {key} --cut wide --lang en --captions
-Pilih --software bila perlu. Bila modul hilang atau gagal, laporkan kendalanya, jangan mengganti renderer. Studio.html dan tools/series.py render hanya untuk animatik. Untuk review per shot pakai command di jobs.jsonl. Untuk satu rangkaian klip, gunakan tools/segment.py clips tanpa --shots. Periksa setiap aksi dan kontak terhadap Director.md. Tinjau penutupan dan transisi sebelum lanjut. Untuk revisi, ubah data gerak privat per ID. Ikuti engine/series/segment/README.md. Pilih VO dan SRT dari cut serta bahasa yang sama. SRT awal masih panduan. Jaga jeda untuk bunyi kunci. Jangan membeli kredit atau mengunggah.
+Gunakan hanya peluncur resmi dari akar proyek. Input produksi berupa JSON yang tervalidasi. Pakai engine WID v3, Segment Zero 1.2.0 dan Three r170 yang sudah dipatok. Jangan tulis renderer, HTML atau rig pengganti. Jangan mengubah pin, kode, daftar hash atau receipt.
+python3 MULAI.py {key} --check
+python3 MULAI.py {key} --mode stills --shots 01A,01B,01C
+python3 MULAI.py {key} --cut wide --lang en
+Untuk klip per shot, gunakan command di jobs.jsonl. Untuk seluruh cut, gunakan --mode clips tanpa --shots. Perbaiki parameter gerak di salinan privat folder direction. Jika gerak belum didukung, laporkan shot yang perlu arahan tambahan. Jika dependensi tidak tersedia, berhenti dan laporkan kesalahan. Jangan mengganti renderer atau memalsukan tanda terima. Cocokkan kontak, tatapan dan transisi dengan Director.md. Takarir bersifat sementara hingga VO sinkron.
+Sertakan MP4 atau PNG, receipt.json, SHA-256 dan hasil pemeriksaan peluncur. Studio.html hanya acuan. Jangan membelanjakan kredit atau mengunggah.
 Serahkan preview, frame masalah dan catatan perubahan. Bila render diminta, periksa jumlah frame, bahasa, sinkron, ukuran dan SHA-256. Catat bagian yang belum ditinjau. Berhenti sebelum publikasi.
 """,
     )
@@ -436,8 +444,19 @@ def history(revs):
         if not path.exists():
             break
         rec = read(path)
+        check = rec.get("media_check") or {}
+        direction = SOURCE / "direction" / (key + ".json")
         if (
-            rec["revision"] != revs[key]
+            not isinstance(check, dict)
+            or check.get("verified") is not True
+            or check.get("op") not in ("segment-render", "assemble")
+            or check.get("episode") != key
+            or check.get("cut") != "wide"
+            or check.get("runtime") != MULAI.PIN
+            or not re.fullmatch("[0-9a-f]{64}", str(check.get("receipt_sha256", "")))
+            or not direction.is_file()
+            or rec.get("direction") != fingerprint(read(direction))
+            or rec["revision"] != revs[key]
             or rec["id"] != key
             or rec["parent"] != (fingerprint(trail[-1]) if trail else None)
         ):
@@ -466,7 +485,7 @@ def status():
     )
 
 
-def handoff(out, key, note):
+def handoff(out, key, note, video=None, pack=None, three=None):
     w, d, p, plan = load(True)
     rev = chain(w, d, plan)
     trail, stale = history(rev)
@@ -482,7 +501,15 @@ def handoff(out, key, note):
         "Paket tidak sesuai revisi",
     )
     require(note.strip() and len(note) <= 1500, "Isi catatan penutup aktual")
+    require(video is not None, "Serah terima memerlukan folder video wide")
+    from segment import evidence
+
+    checked = evidence.verify(
+        video, key=key, cut="wide", ops=("segment-render", "assemble"), pack=pack, three=three
+    )
     record = dict(
+        media_check=checked,
+        direction=fingerprint(read(SOURCE / "direction" / (key + ".json"))),
         id=key,
         revision=rev[key],
         parent=fingerprint(trail[-1]) if trail else None,

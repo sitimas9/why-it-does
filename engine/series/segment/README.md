@@ -13,16 +13,16 @@ python3 -m playwright install chromium
 
 - Pakai salinan Segment Zero 1.2.0 milik kreator. Taruh ZIP asli di samping folder proyek atau di akarnya. Nama seperti `segment-zero-style-v1.2.0(1).zip` dikenali. Alternatifnya beri `--pack PATH` atau variabel `WID_SZ_PACK` menuju ZIP, folder paket atau direktori engine. Bila ada beberapa salinan, pilih satu secara eksplisit. Jangan mengunggah pack ke Git.
 - Paket privat sudah memuat Three.js r170 bersama lisensi MIT. Untuk checkout publik, siapkan `three@0.170.0` di luar repositori dan arahkan `WID_THREE` atau `--three` ke direktori paket. Contohnya gunakan `npm install --prefix private/deps --no-save three@0.170.0` lalu `export WID_THREE="$PWD/private/deps/node_modules/three"` pada shell POSIX. Runtime memeriksa tiga berkas yang dipakai.
-- Beri `WID_CHROME` bila perlu memilih executable. Jika WebGL gagal di mesin tanpa GPU, ulangi perintah dengan `--software` untuk SwiftShader di Chromium yang mendukungnya. Opsi ini lebih lambat. Hanya gunakan modul lokal terverifikasi. Jika tahap ini gagal, beri tahu pengguna dan simpan log di ruang privat. Jangan mengganti renderer, menggambar ulang tokoh, atau menandai animatik sebagai hasil Segment Zero.
-- `check` memeriksa data dan berkas. Perhatikan nilai `playwright`, `ffmpeg`, `ffprobe` dan pilihan browser. `stills` menguji GPU sesungguhnya. Tidak ada layanan TTS, unggahan, akses akun atau pengunduhan saat render. Proses ini hanya memerlukan berkas lokal. Page Chromium memakai resource virtual dalam memori tanpa membuka port. Semua permintaan di luar daftar berkas ditolak.
+- Beri `WID_CHROME` bila perlu memilih executable. Peluncur memakai SwiftShader secara default. Tambahkan `--gpu` untuk membiarkan Chromium memilih perangkat. Jika memakai Playwright dari lingkungan virtual, aktifkan lingkungan tersebut dahulu. Hanya gunakan modul lokal terverifikasi. Jika tahap ini gagal, beri tahu pengguna dan simpan log di ruang privat. Jangan mengganti renderer, menggambar ulang tokoh, atau menandai animatik sebagai hasil Segment Zero.
+- `--check` memeriksa data dan berkas. Perhatikan nilai `playwright`, `ffmpeg`, `ffprobe` dan pilihan browser. `--mode stills` menguji render dan perbandingan frame. Tidak ada layanan TTS, unggahan, akses akun atau pengunduhan saat render. Proses ini hanya memerlukan berkas lokal. Page Chromium memakai resource virtual dalam memori tanpa membuka port. Semua permintaan di luar daftar berkas ditolak.
 
 ## Demo publik
 
 ~~~sh
 python3 tools/series.py test
-python3 tools/segment.py check demo
-python3 tools/segment.py stills demo --shots 01A,01B,02C --quality draft
-python3 tools/segment.py preview demo --captions --seconds 3
+python3 -IB MULAI.py demo --check
+python3 -IB MULAI.py demo --mode stills --shots 01A,01B,02C --quality draft
+python3 -IB MULAI.py demo --mode preview --seconds 3
 ~~~
 
 Demo berdurasi 15 detik. Untuk uji lokal dengan modul asli, gunakan `WID_SZ_SMOKE=1 python3 tools/series.py test`. Uji ini memeriksa kedua rasio dan meminta kembali frame awal setelah melompat ke akhir. CI publik memeriksa kontrak dan data sintetis saja.
@@ -35,10 +35,10 @@ Bekerja dari akar paket privat, atau pindahkan `private/one-cat/S01` lengkap den
 python3 tools/series.py status
 python3 tools/series.py check all
 python3 tools/series.py build S01E01
-python3 tools/segment.py check S01E01
-python3 tools/segment.py stills S01E01 --shots 01A,01B,01C,12C --at 0.45
-python3 tools/segment.py preview S01E01 --cut wide --lang en --start 0 --seconds 3 --captions
-python3 tools/segment.py preview S01E01 --cut short --lang id --captions
+python3 -IB MULAI.py S01E01 --check
+python3 -IB MULAI.py S01E01 --mode stills --shots 01A,01B,01C,12C
+python3 -IB MULAI.py S01E01 --mode preview --cut wide --lang en --start 0 --seconds 3
+python3 -IB MULAI.py S01E01 --mode preview --cut short --lang id
 ~~~
 
 | Opsi | Hasil |
@@ -49,21 +49,21 @@ python3 tools/segment.py preview S01E01 --cut short --lang id --captions
 | `--quality draft` | Sisi panjang 960 px. Default preview |
 | `--quality master` | Sisi panjang 1920 px, shadow map 2048, PCSS. Default stills, clips dan render |
 | `--quality fine` | Keluaran sama dengan master, buffer internal 1,5× dan shadow map 4096. Uji kapasitas GPU dahulu |
-| `--start` | Frame pertama preview dari nol. Khusus tools/segment.py, satuannya frame |
-| `--at` | Posisi relatif setiap still dari 0 sampai 1. Nilai 1 mengambil frame terakhir yang masih termasuk shot |
-| `--lang en` atau `--lang id` | Pilihan bahasa. Tambahkan `--captions` untuk membakar cue. Klip per shot selalu bersih tanpa CC atau audio |
+| `--start` | Frame pertama preview dari nol. Satuannya frame |
+| `--mode stills` | Frame sekitar 60% durasi setiap shot yang dipilih |
+| `--lang en` atau `--lang id` | Pilihan bahasa. Takarir aktif di preview, stills dan render. Gunakan `--clean` untuk mematikannya. Klip per shot selalu bersih tanpa CC atau audio |
 | `--mix` | WAV atau audio lokal sepanjang cut pada perintah render atau assemble. Tanpa mix, hasilnya bisu |
 
 ## Proses klip, lanjut, susun
 
 ~~~sh
-python3 tools/segment.py clips S01E01 --shots 01A,01B,01C
-python3 tools/segment.py clips S01E01 --reuse private/one-cat/runs/segment-S01E01-wide-clips/v001
-python3 tools/series.py audit private/one-cat/runs/segment-S01E01-wide-clips/v002
-python3 tools/series.py assemble S01E01 --cut wide --shots private/one-cat/runs/segment-S01E01-wide-clips/v002/clips
+python3 -IB MULAI.py S01E01 --mode clips --shots 01A,01B,01C
+python3 -IB MULAI.py S01E01 --mode clips --reuse private/one-cat/runs/segment-S01E01-wide-clips/v001
+python3 -IB MULAI.py S01E01 --mode clips --verify private/one-cat/runs/segment-S01E01-wide-clips/v002
+python3 -IB MULAI.py S01E01 --mode assemble --cut wide --from-clips private/one-cat/runs/segment-S01E01-wide-clips/v002
 ~~~
 
-Pakai nomor revisi yang benar. `--reuse` menerima direktori run lengkap atau terputus. Setiap MP4 yang telah selesai punya catatan di `progress`. Jika episode, data shot, versi engine, profil, format, bahasa, browser dan opsi perangkat cocok, periksa SHA-256, ukuran, durasi serta decode sebelum menggunakan kembali. Klip yang berubah datanya dibuat ulang. File lama selalu dipertahankan. Bila byte klip lama rusak, periksa sumber atau jalankan ulang tanpa `--reuse`. Untuk ekspor tunggal tanpa titik lanjut per shot, gunakan `python3 tools/segment.py render S01E01 --cut wide --captions`. Pastikan ada ruang disk dan waktu render yang cukup.
+Pakai nomor revisi yang benar. `--reuse` menerima direktori run lengkap atau terputus. Setiap MP4 yang telah selesai punya catatan di `progress`. Jika episode, data shot, versi engine, profil, format, bahasa, browser dan opsi perangkat cocok, periksa SHA-256, ukuran, durasi serta decode sebelum menggunakan kembali. Klip yang berubah datanya dibuat ulang. File lama selalu dipertahankan. Bila byte klip lama rusak, periksa sumber atau jalankan ulang tanpa `--reuse`. Untuk ekspor tunggal tanpa titik lanjut per shot, gunakan `python3 -IB MULAI.py S01E01 --mode render --cut wide`. Pastikan ada ruang disk dan waktu render yang cukup.
 
 ## Revisi tanpa mengubah gaya
 
@@ -78,5 +78,5 @@ Satu berkas `private/one-cat/S01/direction/S01E01.json` berisi seluruh ID wide u
 - `motion` mendukung `hold`, `slide`, `drop`, `tap`, `turn` dan `lift`. Respons bergantung properti. `duplicate` menambah cetakan kedua. `headline` memuat teks EN/ID pendek dalam huruf kapital pada lembar cetak. `number` mengatur nomor pada loket. `style` menerima `shelves` untuk variasi interior.
 - Paket ini menyediakan gerak dasar dan pengambilan gambar yang dapat diulang. Teks aksi tidak otomatis menjadi koreografi lengkap. Tinjau gerak dan kontak yang memerlukan penyutradaraan khusus. Tandai kebutuhan gerak baru dan buat perubahan teruji pada renderer bersama bila disetujui. Hindari penggantian karakter per episode.
 - `lock.json` mematok versi sumber, modul JS integrasi, Three dan modul pack. Rilis WID asli mematok rig dan bahan cerita publik. Stage yang sudah cocok diatur ke ukuran target **sebelum** renderer dan kamera dibuat. ZIP asli dan file terpasang tidak diubah. Jika deteksi gagal, jangan melewati verifikasi. Perbedaan browser dan GPU masih bisa mengubah antialiasing, shader dan hasil enkode.
-- Waktu cue adalah panduan sampai VO direkam. Lihat lagi frame kontak dan akhir, periksa 30 fps serta sinkron audio, lalu jalankan audit. Hasil berada di tahap review hingga keputusan kreator. Pertahankan naskah, catatan, pemeran privat, salinan pack, video, log dan hash hasil privat di luar Git.
+- Waktu cue adalah panduan sampai VO direkam. Lihat lagi frame kontak dan akhir, periksa 30 fps serta sinkron audio, lalu jalankan `python3 -IB MULAI.py S01E01 --verify RUN` pada folder run yang sesuai. Ikuti [kontrak pemeriksaan](../CONTRACT.md). Hasil berada di tahap review hingga keputusan kreator. Pertahankan naskah, catatan, pemeran privat, salinan pack, video, log dan hash hasil privat di luar Git.
 

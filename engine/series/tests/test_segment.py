@@ -34,7 +34,7 @@ class Stage(unittest.TestCase):
             for s, job in zip(timeline["shots"], tasks, strict=True):
                 self.assertEqual(
                     job["command"],
-                    f"python3 tools/segment.py clips demo --cut {cut} --shots {s['id'][-3:]}",
+                    f"python3 MULAI.py demo --mode clips --cut {cut} --shots {s['id'][-3:]}",
                 )
                 self.assertEqual(job["renderer"], "segment-zero-1.2.0")
                 self.assertEqual(job["frames"], s["end"] - s["start"])

@@ -1,43 +1,39 @@
 ---
 name: why-it-does-series
-description: Run Why It Does Engine 3.0 for One Cat, Twelve Owners, S01E01–S01E10, Jules, Si Oren, ensembles, Segment Zero 1.2.0, wide 16:9, shot handoffs, animatics and ordered playlists. Use in Muse or any file-capable agent.
+description: Run Why It Does Engine 3.0 for One Cat, Twelve Owners, S01E01–S01E10, Jules and Si Oren with the frozen Segment Zero 1.2.0 renderer. Use for production, verification and editorial handoff in Muse and other agents.
 ---
 
-# Mulai produksi dari sesi kosong
+# Mulai dari sesi baru
 
-1. Temukan akar yang memuat `tools/series.py`. Bila ada ZIP privat lengkap, ekstrak satu kali dan gunakan akar itu. Repo publik membawa perangkat, profil publik, daftar putar dan uji independen. Versi lama untuk EP.29–35 memakai `tools/wid.py`. Jangan pindah dunia AFTER IV.
-2. Jalankan perintah di bawah. Periksa versi 3.0.0 dan WID-DUO-1.0.0. `next` pada status menunjukkan serah terima editorial pertama yang belum ada. Belum ada izin publikasi.
-3. Tanpa sumber privat jalankan `python3 tools/series.py demo` untuk menguji lalu sampaikan bahwa paket cerita dibutuhkan. Dilarang mengisi naskah hilang dengan dugaan atau mencampur demo dan cerita produksi.
+Gunakan [instruksi Muse](../../MUSE-MULAI.txt) dan `MULAI.py` dari rilis yang sama di setiap sesi. Jika ada ZIP privat, ekstrak ke ruang kerja privat. Jalankan dari folder yang memuat `MULAI.py`. Gunakan kode yang disediakan. Jangan membuat renderer, halaman, skrip pembungkus atau rig sendiri. Jangan mengubah daftar hash, peluncur, engine, tools, receipt atau isi run yang sudah selesai.
 
-```sh
-python3 tools/series.py doctor
-python3 tools/series.py status
-python3 tools/series.py check all
-python3 tools/series.py build S01E01
-python3 tools/series.py brief S01E01 01A
-```
-
-Ganti kode episode sesuai permintaan. Jika `stale` terisi, cocokkan revisi lama dengan sumber terbaru dan catatan editor sebelum menyatakan sambungan telah benar. Buka folder `output` yang dilaporkan perintah build.
-
-## Jalur render tetap
-
-Gunakan [Segment Zero 1.2.0](segment/README.md), Three.js r170, rig vektor WID dan arahan per shot privat. Jalankan kode bersama dari akar yang sama untuk setiap agen. Jangan menulis ulang kamera, gerak atau aset dari deskripsi prompt. Jika dependensi belum tersedia, sampaikan bagian yang kurang. Studio dan `tools/series.py render` hanya menghasilkan animatik 2D.
+1. Cocokkan permintaan kreator dengan ID episode, tahap, bahasa dan format. S01E01–S01E10 memakai WID v3 × Segment Zero 1.2.0, Three r170 dan WID-DUO-1.0.0. EP.29–35 klasik memakai JSON v2 dan `python3 -IB MULAI.py EP30` dengan nomor yang benar. H01 dan seterusnya mengikuti proyek AFTER IV.
+2. Jalankan perintah berikut. Ganti S01E01 sesuai tugas. Bila diminta melanjutkan, lihat `next` dan `stale`. Jika rilis berubah, sumber tidak lengkap atau tidak ada terminal, laporkan kendala yang bisa diperiksa. Hentikan jalur yang gagal. Demo hanya atas permintaan eksplisit. Jangan menyusun ulang dari HTML, tangkapan layar, atau teks deskripsi.
 
 ~~~sh
-python3 tools/segment.py check S01E01
-python3 tools/segment.py stills S01E01 --shots 01A,01B,01C,12C
-python3 tools/segment.py preview S01E01 --cut wide --lang en --captions
+python3 -IB MULAI.py --integrity
+python3 -IB tools/series.py status
+python3 -IB MULAI.py S01E01 --check
+python3 -IB tools/series.py brief S01E01 01A
 ~~~
 
-Untuk demo publik gunakan ID `demo` dan shot 01A sampai 02C. Untuk produksi privat baca `private/one-cat/S01/direction/<episode>.json` serta `command` di jobs.jsonl. Periksa sumber di `lock.json`. Tinjau satu frame sebelum, saat, dan sesudah kontak yang penting. Saat perlu perbaikan gerak, ubah parameter yang didukung per ID di salinan privat dan render ulang. Simpan klip per shot dengan `tools/segment.py clips`, pakai `--reuse` untuk melanjutkan proses, lalu cocokkan semua klip lewat `tools/series.py assemble`.
+3. Periksa `Director.md`, `handoff.json`, `wide/jobs.jsonl` dan `timeline.json` pada revisi build yang sesuai. Di ZIP awal gunakan `private/one-cat/runs/build-all/v001/S01E01`. Bila sumber direvisi, bangun ulang dengan `python3 -IB tools/series.py build S01E01`. Baca batas klaim, keadaan awal dan akhir serta catatan editor. Tinjau soal gerak lewat ID shot. Jangan mengubah naskah tanpa arahan.
+4. Jalankan tahap yang diminta. Untuk tes awal gunakan preview tiga detik saja. Untuk detail lihat [opsi render](segment/README.md).
 
-## Kontrak kerja
+~~~sh
+python3 -IB MULAI.py S01E01 --cut wide --lang en --seconds 3
+python3 -IB MULAI.py S01E01 --mode stills --shots 01A,01B,01C,12C
+python3 -IB MULAI.py S01E01 --mode render --cut wide --lang en
+~~~
 
-- Lihat `Studio.html` dan baca `world.json`, `S01E01/Director.md`, `handoff.json`, lalu `wide/jobs.jsonl`. Gunakan nomor shot untuk mengambil satu instruksi per klip. Riwayat di `private/one-cat/handoffs` ikut dipindahkan saat pindah mesin. Keadaan dalam naskah adalah rencana. Catat apa yang benar-benar terlihat di hasil terbaru.
-- Utamakan wide 1920 × 1080, 30 fps, VO EN, lalu ID dari data waktu yang sama. Untuk teaser pakai short 1080 × 1920 dengan susunan vertikal sendiri. Keterangan adegan berbahasa Indonesia hanya untuk produksi. SRT adalah panduan awal sebelum sinkronisasi rekaman.
-- Gunakan `engine/wid/characters/cast.js` dan `identity.json` tanpa perubahan. Tokoh tambahan memakai kode, warna dan ciri dalam dunia. Jangan membuat wajah baru pada tiap potongan. Satu Si Oren betina, tanpa aksesori. Rekaman lama selalu dibedakan dari kejadian kini.
-- Garap gerak berdasarkan sebab, kontak, dampak dan jeda. Penonton perlu bisa mengikuti cerita ketika suara mati. Sampaikan sains sambil peristiwa berlangsung. Baca batas klaim di lembar sutradara. Pertahankan naskah dan jeda yang mendukung lelucon.
-- Untuk animasi produksi, buat klip per ID dari jobs.jsonl dalam folder privat terpisah. Animatik berfungsi sebagai acuan kamera dan waktu. Lengkapi gestur, perpindahan, interaksi benda, efek suara dan pencahayaan sesuai shot. Jangan menyebut render animatik sebagai master siap tayang.
-- Setelah QC, buat laporan ringkas berisi ID, revisi, format, waktu, jalur audio, masalah, ukuran dan SHA-256. Catat serah terima hanya sesuai hasil yang ditinjau. Jangan mengunggah materi privat, memesan rekaman, mengaktifkan layanan berbayar atau mengubah playlist di platform tanpa izin khusus.
+Default wide EN, master 1920 × 1080 pada 30 fps. Untuk teaser, pilih `--cut short` dengan tata letak 1080 × 1920. Pilih `--lang id` untuk adaptasi Indonesia. Audio memerlukan mix lokal yang sinkron. Takarir sementara mengikuti naskah. Jalur klip dan perakitan memakai gambar bersih. Untuk membagi pekerjaan gunakan `--mode clips` lalu `--reuse` dan `--mode assemble --from-clips RUN`. Pilih satu run lengkap yang sesuai. Hindari penggabungan manual.
 
-Bila agent hanya bisa membaca, buka paket yang sudah dikompilasi dan ikuti `MUSE.txt`. Nyatakan bagian yang belum dieksekusi. Lihat [panduan perintah](README.md) dan [kontrak](CONTRACT.md) untuk pengujian dan produksi.
+## Tinjau dan serahkan
+
+- Periksa hasil tanpa suara. Ikuti arah tatapan, pose awal, kontak, dampak, jeda dan perpindahan kamera. Pertahankan satu Si Oren betina tanpa aksesori, wajah dan busana Jules, serta identitas pemain lain. Pisahkan rekaman masa lalu dari kejadian kini. Jaga narasi orang ketiga.
+- Ubah arahan yang didukung pada salinan kerja `private/one-cat/S01/direction/<episode>.json` hanya sesuai permintaan. Bila gerak belum tersedia, catat kebutuhan per ID shot. Perubahan engine memerlukan rilis tersendiri.
+- Cek `verified`, `runtime`, `op`, episode, cut, bahasa, sampel dan SHA-256. Untuk penerimaan, ulangi `python3 -IB MULAI.py S01E01 --mode render --cut wide --lang en --verify RUN` pada rilis bersih. Sesuaikan tahap. Lihat [kontrak pemeriksaan](CONTRACT.md).
+- Serahkan MP4 atau PNG, folder run lengkap dengan `receipt.json`, serta laporan JSON di luar run. Sebutkan durasi, audio, ukuran, status REVIEW, kendala dan bagian yang belum diperiksa. Jika belum menjalankan perintah, katakan apa yang tersedia. Pratinjau lama dan animatik tidak memenuhi syarat serah terima.
+- Catat serah terima hanya sesudah peninjauan manusia atas video lebar penuh dan sesuai permintaan. Simpan hasil serta catatan di ruang privat. Tahan publikasi, pesanan VO, pemakaian kredit dan perubahan playlist publik sampai ada izin.
+
+Lihat [panduan produksi](README.md) untuk contoh klip, validasi, dan pergantian agen.

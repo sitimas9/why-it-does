@@ -4,6 +4,10 @@ from pathlib import Path
 import argparse, subprocess, shutil, sys, json, unittest, importlib.util
 
 sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import MULAI
+
+MULAI.enforce()
 HOME = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(HOME / "engine/series"))
 import serial as core
@@ -45,9 +49,16 @@ def run(args):
         return pack.receipt(d, dict(op="playlist"))
     if c == "audit":
         r = pack.audit(args.path)
-        return dict(verified=True, files=len(r["files"]), op=r["op"])
+        return dict(verified=True, scope="files-only", files=len(r["files"]), op=r["op"])
     if c == "handoff":
-        return pack.handoff(args.path, args.episode, args.note)
+        return pack.handoff(args.path, args.episode, args.note, args.video, args.pack, args.three)
+    if c != "assemble" and args.episode != "demo" and not args.animatic:
+        core.require(
+            False,
+            "Render produksi memakai python3 MULAI.py "
+            + args.episode
+            + ". Untuk storyboard 2D sertakan --animatic.",
+        )
     return output.export(args)
 
 
@@ -68,6 +79,14 @@ def parse():
     a.add_argument("episode", choices=core.IDS)
     a.add_argument("path", type=Path)
     a.add_argument("--note", required=True)
+    a.add_argument(
+        "--video",
+        required=True,
+        type=Path,
+        help="Folder render atau assemble wide yang sudah ditinjau",
+    )
+    a.add_argument("--pack", type=Path)
+    a.add_argument("--three", type=Path)
     for cmd in ["stills", "preview", "render", "assemble"]:
         t = sub.add_parser(cmd)
         t.add_argument("episode", choices=["demo"] + core.IDS)
@@ -80,8 +99,15 @@ def parse():
             t.add_argument("--mix", type=Path, help="Satu audio mix sepanjang video")
         if cmd == "assemble":
             t.add_argument("--shots", type=Path, required=True)
+            t.add_argument("--pack", type=Path)
+            t.add_argument("--three", type=Path)
         else:
             t.add_argument("--clean", action="store_true")
+            t.add_argument(
+                "--animatic",
+                action="store_true",
+                help="Sketsa 2D internal, tidak diterima sebagai hasil produksi",
+            )
     return p.parse_args()
 
 

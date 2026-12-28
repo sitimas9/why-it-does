@@ -2,6 +2,7 @@
 
 import base64, json, shutil, sys
 from contextlib import contextmanager
+import MULAI
 import serial as core
 import package as pack
 import output, media
@@ -131,15 +132,8 @@ def reuse_clip(previous, shot, match, dest, size):
     return True
 
 
-def run(a):
-    key = a.episode
-    w, docs, _, plan = core.load(key != "demo")
-    doc = next(x for x in docs if x["id"] == key)
-    tl = core.timeline(doc, a.cut)
-    files = src.resources(a.pack, a.three)
-    selected = selection(tl, a.shots)
-    quality = a.quality or ("draft" if a.op == "preview" else "master")
-    size = dimensions(a.cut, quality)
+def directions(doc):
+    key = doc["id"]
     notes = {}
     path = core.SOURCE / "direction" / (key + ".json")
     if key != "demo":
@@ -148,8 +142,23 @@ def run(a):
             "Pakai S01 privat dengan folder direction lengkap. Paket lama hanya mendukung animatik.",
         )
         notes = src.validate_notes(core.read(path), core.timeline(doc)["shots"])
+    return notes
+
+
+def run(a):
+    MULAI.verify_engine()
+    key = a.episode
+    w, docs, _, plan = core.load(key != "demo")
+    doc = next(x for x in docs if x["id"] == key)
+    tl = core.timeline(doc, a.cut)
+    files = src.resources(a.pack, a.three)
+    selected = selection(tl, a.shots)
+    quality = a.quality or ("draft" if a.op == "preview" else "master")
+    size = dimensions(a.cut, quality)
+    notes = directions(doc)
     job = packet(tl, w, a.lang, a.captions, quality, notes)
     details = dict(
+        runtime=MULAI.PIN,
         op="segment-" + a.op,
         episode=key,
         cut=a.cut,
@@ -205,6 +214,7 @@ def run(a):
                 dest = d / (s["id"] + ".mp4")
                 match = core.fingerprint(
                     [
+                        MULAI.PIN,
                         details["lock"],
                         details["continuity"],
                         s,
@@ -222,7 +232,7 @@ def run(a):
                     encode(dest, frame, tl, size, s["start"], s["end"] - s["start"], None)
                 core.save_new(
                     out / "progress" / (s["id"] + ".json"),
-                    dict(match=match, sha256=core.hash_file(dest)),
+                    dict(match=match, runtime=MULAI.PIN, sha256=core.hash_file(dest)),
                 )
                 details["shots"].append(s["id"])
                 print("OK • " + s["id"], file=sys.stderr, flush=True)
@@ -231,4 +241,8 @@ def run(a):
                 start, count = 0, tl["frames"]
             encode(out / f"{key}-{a.cut}-{a.op}.mp4", frame, tl, size, start, count, a.mix)
             details.update(start=start, frames=count)
+        MULAI.verify_engine()
+        core.require(
+            core.fingerprint(directions(doc)) == details["direction"], "Arahan berubah saat render"
+        )
         return pack.receipt(out, details)

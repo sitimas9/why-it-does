@@ -2,15 +2,19 @@
 
 ## Why It Does Engine v3.0 · One Cat, Twelve Owners
 
-[Render Segment Zero 16∶9](engine/series/segment/README.md) · [Mulai di Muse atau agent lain](engine/series/SKILL.md) · [Panduan produksi](engine/series/README.md) · [Playlist Season 1](worlds/one-cat/README.md) · [Demo](episodes/one-cat/demo.json)
+[Instruksi siap salin](MUSE-MULAI.txt) · [Render Segment Zero 16∶9](engine/series/segment/README.md) · [Mulai di Muse atau agent lain](engine/series/SKILL.md) · [Panduan produksi](engine/series/README.md) · [Playlist Season 1](worlds/one-cat/README.md) · [Demo](episodes/one-cat/demo.json)
+
+Mulai setiap sesi WID dengan `python3 -IB MULAI.py --integrity`. Gunakan [peluncur yang sama](MULAI.py) di Muse dan agen lain. Untuk mengecek distribusi publik tanpa sumber musim atau pack, jalankan dari akar proyek.
 
 ~~~sh
-python3 tools/series.py status
+python3 -IB tools/series.py status
 python3 tools/series.py demo
 python3 tools/series.py playlist
 ~~~
 
-Untuk produksi, pakai `python3 tools/segment.py check demo` dan `python3 tools/segment.py preview demo` dengan pack asli 1.2.0 dan Three.js r170. Untuk animatik, buka Studio.html pada lokasi keluaran demo. Paket privat kreator menambahkan sumber S01E01–S01E10, komposisi lebar, teaser vertikal, naskah dua bahasa dan data kontinuitas. Perintah baru memakai rig asli WID-DUO-1.0.0 dan mempertahankan dua alur di bawah.
+Untuk musim privat, ekstrak ZIP kreator di luar Git. Taruh paket asli Segment Zero 1.2.0 di sebelah folder hasil ekstraksi. Dari dalam folder itu jalankan `python3 -IB MULAI.py S01E01` untuk preview 16∶9 EN tiga detik. Keluaran berupa MP4, receipt dan JSON hasil pemeriksaan. Tambahkan `--mode render` untuk episode penuh. Gunakan `demo` bila memang ingin menguji demo publik dengan pack dan Three.js r170.
+
+Peluncur memeriksa kode, rig WID-DUO-1.0.0, aset, sumber dan frame hasil render. Masukan untuk agen berbentuk JSON. Syarat penerimaan dan pemeriksaan di mesin terpisah ada di [kontrak produksi](engine/series/CONTRACT.md). Setiap kali memulai ulang, gunakan rilis yang sama. Simpan naskah, audio, laporan dan video di ruang privat.
 
 ## Engine v2.0 · Jules & Si Oren
 
@@ -21,7 +25,7 @@ python3 tools/wid.py check demo
 python3 tools/wid.py board demo
 ```
 
-Buka `Studio.html` dalam folder yang dicetak. Demo 11 detik memakai karakter terkunci, dua bahasa dan kamera yang mengikuti panci jatuh. Untuk sketsa cukup Python 3.9+ dan browser modern. Proyek ini berdampingan dengan AFTER IV.
+Untuk episode privat klasik gunakan `python3 -IB MULAI.py EP30` sesuai nomor dan sediakan JSON v2 yang benar. Untuk melihat demo secara opsional, buka `Studio.html` dalam folder yang dicetak. Demo 11 detik memakai karakter terkunci, dua bahasa dan kamera yang mengikuti panci jatuh. Untuk sketsa cukup Python 3.9+ dan browser modern. Proyek ini berdampingan dengan AFTER IV.
 
 ## Blueprint AFTER IV
 

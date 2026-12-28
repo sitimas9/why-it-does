@@ -122,6 +122,27 @@ def export(args):
         first = args.start * 30
         require(0 <= first < count and args.seconds > 0, "Rentang preview tidak valid")
         count = min(count - first, args.seconds * 30)
+    if mode == "assemble":
+        from segment import evidence
+        from package import audit
+
+        require(season, "Pilih episode produksi")
+        clip_dir = args.shots.absolute()
+        require(
+            clip_dir.name == "clips" and clip_dir.resolve() == clip_dir,
+            "Tunjuk subfolder clips dari satu run resmi",
+        )
+        proof = evidence.verify(
+            clip_dir.parent,
+            key=key,
+            cut=args.cut,
+            lang=lang,
+            ops=("segment-clips",),
+            complete=True,
+            pack=args.pack,
+            three=args.three,
+        )
+        clips = audit(clip_dir.parent)
     out = folder(key + "-" + mode)
     rev = chain(w, docs, plan)[key]
     info = dict(
@@ -156,13 +177,37 @@ def export(args):
     require(shutil.which("ffprobe") and shutil.which("ffmpeg"), "Butuh FFmpeg dan FFprobe")
     if mode == "assemble":
         require(season, "Pilih episode produksi")
-        info["classification"] = "conformed-review"
+        info.update(
+            {
+                k: clips[k]
+                for k in (
+                    "runtime",
+                    "episode",
+                    "size",
+                    "fps",
+                    "lock",
+                    "segment",
+                    "continuity",
+                    "direction",
+                    "profile",
+                    "device",
+                    "software_requested",
+                )
+            }
+        )
+        info.update(
+            classification="conformed-review",
+            start=0,
+            captions=False,
+            clip_check=proof,
+            mix=hash_file(mix) if mix else None,
+        )
         info["sources"] = {}
         for b in tl["shots"]:
             path = args.shots / (b["id"] + ".mp4")
             require(path.is_file(), f"Klip belum tersedia • {path.name}")
-            validate_video(path, tl["size"], b["end"] - b["start"])
-            info["sources"][b["id"]] = hash_file(path)
+            info["sources"][b["id"]] = clips["files"]["clips/" + path.name]["sha256"]
+            require(hash_file(path) == info["sources"][b["id"]], "Klip berubah setelah pemeriksaan")
         info["burned_captions"] = False
     else:
         save_new(out / "Studio.html", html(w, p, [doc]))
@@ -211,6 +256,8 @@ def export(args):
         proc.stdin.close()
         require(proc.wait() == 0, "Enkode gagal")
         validate_video(tmp, tl["size"], count, mix is not None)
+        if mode == "assemble":
+            require(audit(clip_dir.parent) == clips, "Klip berubah saat penyusunan")
         video = out / f"{key}-{args.cut}-{lang}-{mode}.mp4"
         tmp.rename(video)
         info.update(
