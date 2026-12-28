@@ -1,0 +1,18 @@
+{
+  "world": "body-on-autopilot",
+  "series": "Why It Does",
+  "arc": "One Chaotic Morning",
+  "status": "draft",
+  "engine": "2.0.0",
+  "canon": "WID-DUO-1.0.0",
+  "characters": ["JULES_01", "OREN_01"],
+  "current_episode": null,
+  "approved_events": [],
+  "publish_approved": false,
+  "language_tracks": ["en","id"],
+  "pov": "third_person",
+  "dialogue": false,
+  "public_example": "episodes/body-on-autopilot/demo.json",
+  "private_state": "private/wid/continuity/",
+  "next_task": "Baca permintaan, periksa berkas privat yang benar-benar ada dan jalankan check. Impor sumber v1 hanya bila tersedia. EP.0 hanya uji."
+}

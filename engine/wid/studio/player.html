@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:">
+<title>Why It Does · Studio</title>
+<style>
+@font-face{font-family:M29;font-weight:100 900;src:url(data:font/woff2;base64,@@FONT@@)}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#fcf9ec;--muted:#a8babc;--sun:#ffda67;--mint:#86e0cd;--slate:#223a45}
+body{margin:0;color:var(--paper);background:#0b1b23;font:500 15px/1.55 M29,system-ui,sans-serif}
+header,main{max-width:1140px;margin:auto;padding:0 4vw}
+header{display:flex;align-items:center;justify-content:space-between;min-height:70px;font-weight:900;letter-spacing:-.04em}
+header i{display:inline-grid;place-items:center;width:31px;height:31px;background:#ff6638;color:#0b1b23;border-radius:50%;font-style:normal;font-size:23px;vertical-align:middle;margin-right:7px;transform:rotate(-12deg)}
+main{display:grid;grid-template-columns:min(45%,42vh) 1fr;gap:clamp(32px,6vw,105px);align-items:center;padding-bottom:28px}
+figure{margin:0}canvas{display:block;width:100%;aspect-ratio:9/16;border-radius:17px;box-shadow:0 13px 32px #020a0f5c;background:#19394a}
+.rail,.row,.opts,.controls,.pill{display:flex;align-items:center;gap:9px}
+.rail,.controls{margin-top:13px}.row{justify-content:space-between;flex-wrap:wrap}
+button{border:1px solid #38515d;color:var(--paper);background:#15333e;border-radius:13px;padding:9px 14px;font:700 13px M29,system-ui;cursor:pointer}
+button:hover{background:#27505f}button:focus-visible{outline:3px solid var(--mint)}
+button[aria-pressed=true],#play{background:var(--sun);color:#10232a;border-color:var(--sun)}
+.rail input{flex:1;min-width:45px;accent-color:var(--sun)}
+.controls button{flex:1}#play{flex:1.7}
+small,.pill,output{color:var(--muted);font:650 12px/1.45 M29,system-ui;font-variant-numeric:tabular-nums;letter-spacing:0}
+.pill,.marker{letter-spacing:.13em;color:var(--mint);font-weight:800;font-size:11px}
+.pill:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--mint)}
+h1{font-size:clamp(32px,4.2vw,57px);line-height:1.04;letter-spacing:-.055em;margin:21px 0 11px;overflow-wrap:anywhere}
+h2{font-size:clamp(18px,2.05vw,26px);line-height:1.35;margin:18px 0 10px;letter-spacing:-.026em;overflow-wrap:anywhere}
+p{color:#c6d7d7;margin:8px 0 19px;overflow-wrap:anywhere}
+hr{margin:24px 0;border:0;border-top:1px solid #30444e}
+nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:7px;max-height:137px;overflow:auto}
+nav button{border-radius:8px;padding:11px 5px}
+#actions span{background:var(--slate);color:#d4eddf;font-size:12px;font-weight:650;padding:6px 10px;border-radius:7px}
+#actions{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0 0}
+#label{color:var(--sun);font-size:13px}#focus{font-weight:700;color:#adc5c9}
+#warning{color:#ffa981;font-weight:700}
+@media(max-width:740px){header{min-height:53px;font-size:13px;padding:0 5vw}header i{width:24px;height:24px;font-size:18px}.pill{font-size:9px}main{display:flex;flex-direction:column;gap:23px;padding:6px 5vw 24px}figure{width:min(100%,32vh)}section{width:100%;max-width:475px}h1{margin:13px 0 5px;font-size:30px}hr{margin:13px 0}button{padding:8px 10px}.controls{gap:5px}.controls button{font-size:12px;padding:10px 5px}#time{font-size:10px}}
+</style></head>
+<body><header><div><i>?</i> WHY IT DOES</div><div class="pill">STUDIO &nbsp; / &nbsp; v2.0</div></header>
+<main>
+<figure>
+<canvas id="screen" width="1080" height="1920" aria-label="Pratinjau episode vertikal"></canvas>
+<div class="rail"><input id="seek" type="range" min="0" step="1" value="0" aria-label="Posisi frame"><output id="time"></output></div>
+<div class="controls"><button id="prev" aria-label="Frame sebelumnya">−1</button><button id="play">Putar</button><button id="next" aria-label="Frame berikutnya">+1</button><button id="png" aria-label="Simpan bingkai PNG">PNG ↓</button></div></figure>
+<section><div class="row"><span class="marker" id="ep"></span><div class="opts"><button id="en">EN</button><button id="id">ID</button><button id="clean">Polos</button></div></div>
+<h1 id="title"></h1><small id="summary"></small><hr>
+<div class="row"><strong id="label"></strong><small id="range"></small></div>
+<h2 id="speech"></h2><p id="action"></p>
+<nav id="beats" aria-label="Adegan"></nav>
+<div id="actions"></div>
+<hr><div class="row"><small id="focus"></small><small id="version"></small></div>
+<small>Sketsa tanpa audio · waktu teks masih perkiraan</small><div id="warning" role="alert"></div>
+</section>
+</main>
+<script>const PROJECT=@@DATA@@, CATALOG=@@CATALOG@@;</script>
+<script>@@RUNTIME@@</script>
+<script>@@PLAYER@@</script>
+</body></html>

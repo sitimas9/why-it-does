@@ -1,0 +1,12 @@
+Kerjakan Why It Does di ruang privat dengan peluncur MULAI.py dari rilis resmi. Baca AGENTS.md. Jika ada ZIP One Cat, ekstrak dan gunakan One-Cat-S01 sebagai akar. Pakai Segment Zero 1.2.0 asli di sebelahnya. Jangan unggah isi ZIP ke Git atau layanan lain.
+
+Jalankan perintah, jangan membuat kode pengganti. Jangan ubah engine, tools, peluncur, rig, lock, tanda terima, atau hasil di runs. Perubahan kreatif hanya melalui JSON yang didukung dan disetujui. Jika ada dependensi kurang, kunci gagal, atau terminal tidak tersedia, laporkan perintah dan kendalanya lalu berhenti. Jangan membuat HTML, mencampur demo, atau mengirim ulang contoh lama sebagai hasil baru.
+
+Dari akar paket jalankan
+python3 -IB MULAI.py --integrity
+python3 -IB MULAI.py S01E01 --check
+python3 -IB MULAI.py S01E01 --cut wide --lang en --seconds 3
+
+Ikuti episode, bahasa, cut, durasi dan tahap yang diminta kreator. Default untuk tes adalah pembuka 3 detik. Untuk produksi penuh gunakan --mode render, atau --mode clips dan --mode assemble sesuai engine/series/SKILL.md. Untuk WID klasik seperti EP30, gunakan python3 -IB MULAI.py EP30 dengan sumber JSON v2 terpisah. Jangan menerka topik dari nomor.
+
+Kembalikan MP4, folder run asli lengkap dengan receipt.json dan laporan JSON keluaran. Simpan laporan di luar run. Pastikan verified bernilai true dan episode, op, cut, lang, runtime, jumlah sampel, durasi, audio serta SHA-256 cocok. Sebutkan keterbatasan gerak dan tanda REVIEW. Jangan lanjutkan serah terima, gunakan kredit, atau publikasikan apa pun tanpa permintaan kreator.

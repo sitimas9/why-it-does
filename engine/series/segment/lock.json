@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "segment": "1.2.0",
+  "wid": "3.0.0",
+  "three": "170",
+  "modules": {
+    "VERSION": "9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2",
+    "core/cam.js": "b4add46addc29cbfe63f487d74222a10e2501172042fb9b69eeb233a690064ac",
+    "core/stage.js": "7ae0bbfb3c02e6a83e2dc7aa7c0e0320daf47ab9f13d2fdbb3a0bc12107383e8",
+    "core/layout.js": "4d053defe4affabc8ada9ba232b3ab90d32e5021f641408dd8d1df10c89fedd7",
+    "core/post.js": "28677af18eacdb370cbfa2f36538c3622dfcbcd4bb874b4dd2d2a1c85a15c150",
+    "core/util.js": "a7f665b6b3e71c8867ad59f1572c5810ae84e066740f3aa2db41339ea98890dd",
+    "kit/mat.js": "3f0252528b89c9710a7034e09f07c6c4751f8ff4dd33fb35e3bcb4b233a00343"
+  },
+  "vendor": {
+    "three.module.js": "75902fcc2118d0b3c72a86ca2a69d5eca04b71ae9748fa786b3bfa6f87a0d4cb",
+    "addons/geometries/RoundedBoxGeometry.js": "f3597ca5504ef34d6bc3f7617908d9c36de7d7b55a00505f022fff8c6c851b39",
+    "addons/utils/BufferGeometryUtils.js": "da09f1bb669fbf064cb94b67357aae7e4b2051e43e5909d78fc471a31257e72b"
+  },
+  "bridge": {
+    "film.mjs": "795dd45af0972d5292d7acf8aea2fe27c0c98e053c9ccef95a9ab828b4993191",
+    "props.mjs": "e3eaced4068f579eb1a58a6cf57696d808db1e889252cd1a1a3d1af5b1dad8b1",
+    "puppets.mjs": "a52b53a70933f25c345517644ad6fcecabfa5edb44e42341f213b521598de71c",
+    "room.mjs": "8a7818b50fd809b743bda80d9c065321f5846db7b2682c1803fa4594895a770f",
+    "set.mjs": "cc58a9c889f81ada63b0a4eb25232ffeaf51072e0df20dfb14ff29870910977f",
+    "workshop.mjs": "c880a7f5b50645f817b50e6303d554e167f6e8c58e7a7d5d9d70e75ae12fde34"
+  }
+}

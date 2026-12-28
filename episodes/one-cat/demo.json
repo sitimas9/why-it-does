@@ -1,0 +1,83 @@
+{
+  "id": "demo",
+  "when": "Noncanon • open studio",
+  "question": "Siapa mencetak duplikat?",
+  "turn": "Ternyata ada kaki di tombol cetak.",
+  "guard": "Uji teknis, terpisah dari musim.",
+  "before": {},
+  "changes": {},
+  "after": {},
+  "science": "names",
+  "tease": {
+    "en": "A busy paw",
+    "id": "Kaki yang sibuk"
+  },
+  "pin": {
+    "en": "One more copy?",
+    "id": "Cetak lagi?"
+  },
+  "art": {
+    "prop": "poster",
+    "guest": "k",
+    "cover": {
+      "en": "ONE MORE?",
+      "id": "LAGI?"
+    },
+    "illustration": "Ink, one paw, flying sheets."
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "block": "regular",
+      "seconds": 7,
+      "location": "loft",
+      "light": "day",
+      "cast": [
+        "j",
+        "o"
+      ],
+      "prop": "poster",
+      "reaction": "startle",
+      "archive": false,
+      "action": [
+        "Mesin bangun",
+        "Lembar pertama terbang",
+        "Jules tersentak"
+      ],
+      "sound": "rol, lembaran",
+      "vo": {
+        "en": "Jules needed one copy. The printer had other plans.",
+        "id": "Jules butuh satu lembar. Mesin cetak punya rencana lain."
+      },
+      "plants": [],
+      "pays": []
+    },
+    {
+      "n": 2,
+      "block": "regular",
+      "seconds": 8,
+      "location": "loft",
+      "light": "day",
+      "cast": [
+        "j",
+        "k",
+        "o"
+      ],
+      "prop": "card",
+      "reaction": "paw",
+      "archive": false,
+      "action": [
+        "Kit datang",
+        "Tunjuk tombol salin",
+        "Oren mengangkat kaki"
+      ],
+      "sound": "bel, klik",
+      "vo": {
+        "en": "Kit found the problem. Somebody had fallen asleep on the copy button.",
+        "id": "Kit menemukan masalahnya. Ada yang ketiduran di tombol salin."
+      },
+      "plants": [],
+      "pays": []
+    }
+  ]
+}

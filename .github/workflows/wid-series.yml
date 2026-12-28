@@ -1,0 +1,36 @@
+name: Check Why It Does Series v3
+on:
+  push:
+    paths: ['MULAI.py', 'MUSE-MULAI.txt', '.gitattributes', 'AGENTS.md', 'private/**', 'episodes/body-on-autopilot/**', 'engine/series/**', 'engine/wid/**', 'tools/series.py', 'tools/segment.py', 'tools/wid.py', 'worlds/one-cat/**', 'episodes/one-cat/**', '.github/workflows/wid-series.yml']
+  pull_request:
+    paths: ['MULAI.py', 'MUSE-MULAI.txt', '.gitattributes', 'AGENTS.md', 'private/**', 'episodes/body-on-autopilot/**', 'engine/series/**', 'engine/wid/**', 'tools/series.py', 'tools/segment.py', 'tools/wid.py', 'worlds/one-cat/**', 'episodes/one-cat/**', '.github/workflows/wid-series.yml']
+permissions:
+  contents: read
+jobs:
+  public-demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check WID launcher and release before running project code
+        run: |
+          printf '%s  %s\n' '7a77aa998cc627a8b3f2ca0f9616fc852a21ffac4e9b35067f1296ada47711fe' 'MULAI.py' | sha256sum --check --strict -
+          if git ls-files -- private/ engine/series/ engine/wid/ worlds/one-cat/ episodes/one-cat/ episodes/body-on-autopilot/ | grep -Ei '(^private/|[.](mp4|zip|wav|mov|mp3)$)'; then
+            echo 'Keep WID production files outside Git.'
+            exit 1
+          fi
+          python3 -IB MULAI.py --integrity
+      - name: Validate series and public demo
+        run: |
+          node --check engine/series/player.js
+          node --check engine/series/stage.js
+          for module in engine/series/segment/*.mjs; do node --check "$module"; done
+          python3 tools/segment.py --help
+          python3 tools/series.py test
+          python3 tools/series.py demo
+          python3 tools/series.py audit private/one-cat/runs/build-demo/v001
+          python3 tools/series.py playlist
+          python3 tools/wid.py check demo
+          node tools/check.mjs

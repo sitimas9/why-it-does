@@ -1,0 +1,12 @@
+{
+  "version": "3.0.0",
+  "canon": "WID-DUO-1.0.0",
+  "v2": "a93f5f3f83f4105c303ed2547831e941bd3186326561d62992ebba5ba6af67ce",
+  "files": {
+    "worlds/one-cat/world.json": "087e0d0a82dc26988df9203d736e4773954fde9e3ecb177884adce18ee8397fe",
+    "episodes/one-cat/demo.json": "06a2f26e8dacd2ed05f834b53e854e89ad53b3384ed5c810676a160b879597cd",
+    "engine/series/stage.js": "7ad231d1780b3cc66e0e21ee67152f7ac71c93cfb85b9f023f733072c1c12f08",
+    "engine/series/player.js": "f63a0effe5f14487d86eaa48fd4f3692f7e1b07c01700abc9fcdb5e0838192f8",
+    "engine/series/studio.html": "d1f19439f72d55f06d881a5f87e228eae5071db44182020e8c3e59d3f8d30b5c"
+  }
+}

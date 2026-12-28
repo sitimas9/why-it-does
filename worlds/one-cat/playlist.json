@@ -1,0 +1,125 @@
+{
+  "series": "one-cat",
+  "season": 1,
+  "engine": "3.0.0",
+  "title": {
+    "en": "One Cat, Twelve Owners • Season 1 in order",
+    "id": "Satu Kucing, Dua Belas Majikan • Musim 1 berurutan"
+  },
+  "description": {
+    "en": "Start at Part 1. One missing poster, eleven unexpected visitors and a cat with a very full calendar. A Copper Row mystery from Why It Does.",
+    "id": "Mulai dari Bagian 1. Satu poster, sebelas tamu tak diundang dan seekor kucing dengan agenda padat. Misteri Gang Tembaga dari Why It Does."
+  },
+  "items": [
+    {
+      "id": "S01E01",
+      "title": {
+        "en": "That's My Cat!",
+        "id": "Itu Kucingku!"
+      },
+      "hook": {
+        "en": "A missing poster brings eleven furious strangers to one door.",
+        "id": "Sebelas orang mendatangi Jules gara-gara selembar poster."
+      }
+    },
+    {
+      "id": "S01E02",
+      "title": {
+        "en": "The Great Food War",
+        "id": "Perang Mangkuk"
+      },
+      "hook": {
+        "en": "Twelve neighbors set a table for one very small judge.",
+        "id": "Dua belas tetangga menjamu satu juri mungil."
+      }
+    },
+    {
+      "id": "S01E03",
+      "title": {
+        "en": "The Double Life",
+        "id": "Hidup Rangkap"
+      },
+      "hook": {
+        "en": "Three cameras follow a familiar tail across Copper Row.",
+        "id": "Tiga kamera mengungkap rute rahasia Si Oren."
+      }
+    },
+    {
+      "id": "S01E04",
+      "title": {
+        "en": "Where Does She Go at 3 AM?",
+        "id": "Jam Tiga, Dia ke Mana?"
+      },
+      "hook": {
+        "en": "Jules tries to stay awake for the end of a very strange route.",
+        "id": "Jules begadang demi tahu ke mana rute itu berakhir."
+      }
+    },
+    {
+      "id": "S01E05",
+      "title": {
+        "en": "The Thirteenth Owner",
+        "id": "Majikan Ketiga Belas"
+      },
+      "hook": {
+        "en": "A familiar sound comes from a window that closed years ago.",
+        "id": "Ada bunyi akrab dari loket yang sudah lama tutup."
+      }
+    },
+    {
+      "id": "S01E06",
+      "title": {
+        "en": "The Day She Didn't Come Home",
+        "id": "Hari Si Oren Tak Pulang"
+      },
+      "hook": {
+        "en": "Every shop is open. Every favorite seat is empty.",
+        "id": "Semua toko buka. Semua kursi favorit kosong."
+      }
+    },
+    {
+      "id": "S01E07",
+      "title": {
+        "en": "Twelve Enemies, One Team",
+        "id": "Dua Belas Musuh, Satu Tim"
+      },
+      "hook": {
+        "en": "Eleven rivals and one printer get a second try at listening.",
+        "id": "Sebelas pesaing dan satu tukang cetak belajar mendengar."
+      }
+    },
+    {
+      "id": "S01E08",
+      "title": {
+        "en": "Before Jules",
+        "id": "Sebelum Jules"
+      },
+      "hook": {
+        "en": "An old film shows who started a ritual Jules thought was his.",
+        "id": "Film lama membuka asal kebiasaan kesayangan Jules."
+      }
+    },
+    {
+      "id": "S01E09",
+      "title": {
+        "en": "The First Owner",
+        "id": "Majikan Pertama"
+      },
+      "hook": {
+        "en": "A passenger steps off the ferry with half a story.",
+        "id": "Seorang penumpang turun dari feri membawa separuh cerita."
+      }
+    },
+    {
+      "id": "S01E10",
+      "title": {
+        "en": "Who Does She Choose?",
+        "id": "Siapa yang Dia Pilih?"
+      },
+      "hook": {
+        "en": "Two doors, twelve neighbors and one last night at the window.",
+        "id": "Dua pintu, dua belas tetangga, dan malam terakhir di loket."
+      }
+    }
+  ]
+}

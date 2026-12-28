@@ -1,0 +1,353 @@
+{
+  "id": "one-cat",
+  "name": {
+    "en": "One Cat, Twelve Owners",
+    "id": "Satu Kucing, Dua Belas Majikan"
+  },
+  "season": 1,
+  "canon": "WID-DUO-1.0.0",
+  "cast": {
+    "j": {
+      "id": "JULES_01",
+      "name": "Jules",
+      "claim": "Oren",
+      "job": "printer · apartemen di atas percetakan",
+      "colors": [
+        "#3A2A22",
+        "#087780",
+        "#FFC755"
+      ],
+      "style": "rig",
+      "want": "Bukti kalau dirinya dipilih",
+      "gesture": "Tubuh kaget dulu, baru melirik. Meratakan kertas ketika gelisah."
+    },
+    "o": {
+      "id": "OREN_01",
+      "name": "Si Oren",
+      "claim": "",
+      "job": "tabby betina dewasa",
+      "colors": [
+        "#BB4D23",
+        "#F89331",
+        "#71CDB0"
+      ],
+      "style": "rig",
+      "want": "Rutinitas yang bisa ia tinggalkan dan datangi sendiri",
+      "gesture": "Mata mencari bunyi, satu kaki maju, tahan, kedip. Gerak ekor terpisah."
+    },
+    "k": {
+      "id": "KIT_01",
+      "name": "Kit",
+      "claim": "Nugget",
+      "job": "pemilik kedai ayam",
+      "colors": [
+        "#432234",
+        "#DF4330",
+        "#FFC84C"
+      ],
+      "style": "cap",
+      "want": "Membuktikan kedekatan dengan Nugget",
+      "gesture": "Ketuk penjepit dua kali lalu salah tingkah. Topi merah miring."
+    },
+    "b": {
+      "id": "BEA_01",
+      "name": "Bea",
+      "claim": "Elizabeth",
+      "job": "pensiunan penjahit",
+      "colors": [
+        "#CAC5E0",
+        "#7552AA",
+        "#FFC5BB"
+      ],
+      "style": "bun",
+      "want": "Menyediakan kamar yang dulu ramai",
+      "gesture": "Sanggul perak, menyematkan meteran di bahu dan menaksir jarak."
+    },
+    "d": {
+      "id": "DEE_01",
+      "name": "Dee",
+      "claim": "Deputy",
+      "job": "petugas pos polisi lingkungan",
+      "colors": [
+        "#282043",
+        "#284783",
+        "#8EE3FD"
+      ],
+      "style": "visor",
+      "want": "Punya aturan yang adil untuk semua",
+      "gesture": "Topi dinas biru tanpa lambang nyata. Merapikan benda sejajar."
+    },
+    "m": {
+      "id": "MAX_01",
+      "name": "Max",
+      "claim": "Socks",
+      "job": "penatu",
+      "colors": [
+        "#372050",
+        "#187399",
+        "#CFED9C"
+      ],
+      "style": "curls",
+      "want": "Mendapatkan kembali kaus kaki pasangannya",
+      "gesture": "Rambut keriting, manset hijau. Melipat bahkan saat panik."
+    },
+    "p": {
+      "id": "PIP_01",
+      "name": "Pip",
+      "claim": "Turbo",
+      "job": "montir sepeda",
+      "colors": [
+        "#702B21",
+        "#EC8025",
+        "#153253"
+      ],
+      "style": "visor",
+      "want": "Mencetak rekor tercepat di gang",
+      "gesture": "Visor jingga, jaket balap. Langkah pendek cepat."
+    },
+    "a": {
+      "id": "ADA_01",
+      "name": "Ada",
+      "claim": "Peaches",
+      "job": "perangkai bunga",
+      "colors": [
+        "#472330",
+        "#22775E",
+        "#FFAFAB"
+      ],
+      "style": "bun",
+      "want": "Menjaga halaman yang damai",
+      "gesture": "Sanggul gelap dan jepit merah muda. Sebelum bergerak ia menunggu."
+    },
+    "n": {
+      "id": "BO_01",
+      "name": "Bo",
+      "claim": "Sunday",
+      "job": "penjual koran",
+      "colors": [
+        "#24263A",
+        "#A53F69",
+        "#F7DEA1"
+      ],
+      "style": "cap",
+      "want": "Jadi yang pertama mengumumkan kabar",
+      "gesture": "Topi datar beri, kertas selalu di ketiak. Angkat alis satu."
+    },
+    "f": {
+      "id": "JO_01",
+      "name": "Jo",
+      "claim": "Popcorn",
+      "job": "operator proyektor bioskop",
+      "colors": [
+        "#753A28",
+        "#453267",
+        "#FFB732"
+      ],
+      "style": "bob",
+      "want": "Punya penonton setia di pemutaran pagi",
+      "gesture": "Rambut bob, kacamata bulat kuning. Membingkai dengan jemari."
+    },
+    "l": {
+      "id": "LEN_01",
+      "name": "Len",
+      "claim": "Minute",
+      "job": "tukang jam",
+      "colors": [
+        "#DCD9CF",
+        "#276478",
+        "#DBAE64"
+      ],
+      "style": "curls",
+      "want": "Menjelaskan semua selisih waktu",
+      "gesture": "Ikal perak, rompi dan rantai jam. Menghitung dengan jari."
+    },
+    "t": {
+      "id": "TESS_01",
+      "name": "Tess",
+      "claim": "Skipper",
+      "job": "petugas pelabuhan",
+      "colors": [
+        "#2F2847",
+        "#185B9A",
+        "#FFE15A"
+      ],
+      "style": "cap",
+      "want": "Memastikan tidak ada yang tertinggal",
+      "gesture": "Topi pelaut biru, lis kuning. Isyarat telapak berhenti."
+    },
+    "g": {
+      "id": "GUS_01",
+      "name": "Gus",
+      "claim": "Crumb",
+      "job": "pembuat roti",
+      "colors": [
+        "#7D3C27",
+        "#A95124",
+        "#FFEFCE"
+      ],
+      "style": "chef",
+      "want": "Ada yang menyaksikan roti pertama mengembang",
+      "gesture": "Topi koki gading, janggut pendek. Mengecek dari samping."
+    }
+  },
+  "claims": [
+    "j",
+    "k",
+    "b",
+    "d",
+    "m",
+    "p",
+    "a",
+    "n",
+    "f",
+    "l",
+    "t",
+    "g"
+  ],
+  "locations": {
+    "loft": {
+      "title": {
+        "en": "Print shop",
+        "id": "Percetakan"
+      },
+      "set": "room",
+      "color": "#087D7B",
+      "anchor": "Jendela lengkung kiri. Meja cetak menghadap timur. Tangga ke apartemen di kanan."
+    },
+    "lane": {
+      "title": {
+        "en": "Copper Row",
+        "id": "Gang Tembaga"
+      },
+      "set": "street",
+      "color": "#F06444",
+      "anchor": "Kanopi belang, ubin gading, batu jalan membentuk panah ke dermaga."
+    },
+    "grill": {
+      "title": {
+        "en": "Kit’s counter",
+        "id": "Kedai Kit"
+      },
+      "set": "room",
+      "color": "#DA3F2D",
+      "anchor": "Kursi merah di ujung kanan, etalase tertutup, garis kuning di lantai."
+    },
+    "parlor": {
+      "title": {
+        "en": "Bea’s parlor",
+        "id": "Ruang Bea"
+      },
+      "set": "room",
+      "color": "#775091",
+      "anchor": "Kursi ungu, tirai bergelombang, meja jahit bulat."
+    },
+    "square": {
+      "title": {
+        "en": "The courtyard",
+        "id": "Pelataran"
+      },
+      "set": "street",
+      "color": "#278A78",
+      "anchor": "Lingkaran ubin dan jam bundar. Sebelas jendela toko menghadap pusat."
+    },
+    "booth": {
+      "title": {
+        "en": "Front desk",
+        "id": "Meja piket"
+      },
+      "set": "room",
+      "color": "#205184",
+      "anchor": "Baki kartu mainan dan kaca buram. Jauh dari ruang tahanan."
+    },
+    "wash": {
+      "title": {
+        "en": "Spin cycle",
+        "id": "Penatu"
+      },
+      "set": "room",
+      "color": "#138CA4",
+      "anchor": "Tiga pintu mesin bundar selalu tertutup. Rak linen di barat."
+    },
+    "cinema": {
+      "title": {
+        "en": "Bijou cinema",
+        "id": "Bioskop Bijou"
+      },
+      "set": "room",
+      "color": "#67396F",
+      "anchor": "Tirai lipit tua, proyektor dan kursi lipat. Layar di timur."
+    },
+    "dock": {
+      "title": {
+        "en": "Ferry landing",
+        "id": "Dermaga"
+      },
+      "set": "water",
+      "color": "#225C8D",
+      "anchor": "Pagar laut biru utuh. Terminal aktif kiri. Loket lama di bawah jam kanan."
+    },
+    "bakery": {
+      "title": {
+        "en": "First loaf",
+        "id": "Roti pertama"
+      },
+      "set": "room",
+      "color": "#C97322",
+      "anchor": "Kaca kukus, roti dalam etalase dan jam dinding. Lampu pertama sebelum subuh."
+    }
+  },
+  "props": [
+    "poster",
+    "card",
+    "bowl",
+    "camera",
+    "clock",
+    "tin",
+    "map",
+    "key",
+    "tag",
+    "photo",
+    "letter",
+    "crate",
+    "ticket",
+    "blanket",
+    "chair",
+    "reel",
+    "bell",
+    "stamp",
+    "sign"
+  ],
+  "rules": [
+    "Jules dan Si Oren memakai rig v1, tanpa kalung. Semua manusia dewasa. Jangan membalik saku atau mengganti warna.",
+    "Satu tabby fisik. Foto dan rekaman diberi bingkai dan waktu lampau. Semua nama panggilan menunjuk tokoh yang sama.",
+    "Ke timur menuju air bergerak ke kanan layar. Pulang ke kiri. Perlihatkan putar balik sebelum ganti arah.",
+    "Narator tunggal orang ketiga. Tanpa sinkron bibir. Jangan pernah menaruh kamera, kalung atau pakaian di badan Si Oren.",
+    "Seluruh dunia fiktif. Gunakan benda aman dan animasi orisinal. Tak ada uji coba pada hewan nyata."
+  ],
+  "science": {
+    "names": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30948740/",
+      "limit": "Sebagian kucing membedakan nama dari kata lain. Respons tidak menentukan pemilik."
+    },
+    "scent": {
+      "url": "https://www.cats.org.uk/help-and-advice/getting-a-cat/preparing-for-a-cat",
+      "limit": "Bau yang akrab dapat membantu kucing merasa nyaman. Pilihan Oren khusus cerita."
+    },
+    "route": {
+      "url": "https://www.cats.org.uk/cats-blog/why-do-cats-go-back-to-their-old-home",
+      "limit": "Beberapa petunjuk lingkungan dapat membantu navigasi. Hindari klaim kompas sempurna."
+    },
+    "light": {
+      "url": "https://www.cats.org.uk/cats-blog/cat-eyesight-facts",
+      "limit": "Lebih baik saat cahaya redup. Tetap perlu cahaya."
+    },
+    "voice": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23525707/",
+      "limit": "Kucing dalam studi mengenali suara pengasuh. Gerakan kecil bisa menjadi respons. Tak membuktikan identitas dari ketukan."
+    },
+    "hide": {
+      "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-hiding",
+      "limit": "Kucing dapat mencari tempat berlindung saat stres. Jangan mengejar atau menariknya."
+    }
+  }
+}

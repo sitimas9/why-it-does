@@ -50,6 +50,14 @@
       "premise": "Eksperimen pikiran dengan gravitasi berbeda.",
       "profile": null,
       "memory": null
+    },
+    {
+      "id": "body-on-autopilot",
+      "title": "Why It Does · Body on Autopilot",
+      "status": "draft",
+      "premise": "Jules dan Si Oren mengalami satu reaksi tubuh dalam kejadian sehari-hari.",
+      "profile": "../worlds/body-on-autopilot/PROFIL.md",
+      "memory": "../worlds/body-on-autopilot/memori.json"
     }
   ]
 }

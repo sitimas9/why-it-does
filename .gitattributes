@@ -1,0 +1,8 @@
+# Byte-for-byte release checks also apply to Windows checkouts.
+/MULAI.py text eol=lf
+/tools/series.py text eol=lf
+/tools/segment.py text eol=lf
+/tools/wid.py text eol=lf
+/worlds/one-cat/*.json text eol=lf
+/episodes/body-on-autopilot/*.json text eol=lf
+/episodes/one-cat/*.json text eol=lf

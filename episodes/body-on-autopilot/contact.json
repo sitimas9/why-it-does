@@ -1,0 +1,8 @@
+{
+  "scene": "kitchen_morning",
+  "characters": [
+    { "id": "OREN_01", "action": "push_object", "target": "pan" },
+    { "id": "JULES_01", "action": "startle", "after": "impact", "delay": 0.2 }
+  ],
+  "camera": "follow_falling_object"
+}

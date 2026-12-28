@@ -1,0 +1,819 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Why It Does 2.0",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "engine": {
+          "const": "2.0.0"
+        },
+        "canon": {
+          "const": "WID-DUO-1.0.0"
+        },
+        "world": {
+          "const": "body-on-autopilot"
+        },
+        "ep": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9999
+        },
+        "topic": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 65
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 65
+            }
+          },
+          "required": [
+            "en",
+            "id"
+          ],
+          "additionalProperties": false
+        },
+        "stage": {
+          "enum": [
+            "test",
+            "draft",
+            "ready"
+          ]
+        },
+        "entry": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 900
+        },
+        "exit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 900
+        },
+        "initial": {
+          "type": "object",
+          "properties": {
+            "pan": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "spoon": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "glass": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "toast": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "onion": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "flour": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "radio": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "toaster": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "towel": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "carry": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 700
+          },
+          "minItems": 0,
+          "maxItems": 24,
+          "uniqueItems": true
+        },
+        "fact_check": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "beats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scene": {
+                "enum": [
+                  "kitchen_morning",
+                  "living_room",
+                  "workshop_evening"
+                ]
+              },
+              "camera": {
+                "enum": [
+                  "two_shot",
+                  "jules_close",
+                  "oren_close",
+                  "follow_falling_object",
+                  "counter",
+                  "push_in",
+                  "arm"
+                ]
+              },
+              "characters": {
+                "type": "array",
+                "items": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "const": "JULES_01"
+                        },
+                        "action": {
+                          "enum": [
+                            "idle",
+                            "curious",
+                            "cold",
+                            "startle",
+                            "blink",
+                            "sneeze",
+                            "hiccup",
+                            "tears",
+                            "groove"
+                          ]
+                        },
+                        "delay": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 60
+                        },
+                        "amount": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "gaze": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "lookY": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "blink": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "hold": {
+                          "enum": [
+                            false,
+                            true
+                          ]
+                        },
+                        "after": {
+                          "enum": [
+                            "start",
+                            "impact"
+                          ]
+                        },
+                        "target": {
+                          "enum": [
+                            "pan",
+                            "spoon",
+                            "glass",
+                            "onion",
+                            "toast"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "action"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "const": "OREN_01"
+                        },
+                        "action": {
+                          "enum": [
+                            "idle",
+                            "watch",
+                            "cold",
+                            "startle",
+                            "blink",
+                            "paw",
+                            "judge",
+                            "groove",
+                            "push_object",
+                            "tap_radio"
+                          ]
+                        },
+                        "delay": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 60
+                        },
+                        "amount": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "gaze": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "lookY": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "blink": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "hold": {
+                          "enum": [
+                            false,
+                            true
+                          ]
+                        },
+                        "after": {
+                          "enum": [
+                            "start",
+                            "impact"
+                          ]
+                        },
+                        "target": {
+                          "enum": [
+                            "pan",
+                            "spoon",
+                            "glass",
+                            "onion",
+                            "toast"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "action"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                "minItems": 1,
+                "maxItems": 2,
+                "uniqueItems": false
+              },
+              "effects": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "wind",
+                    "splash",
+                    "sound",
+                    "dust",
+                    "notes",
+                    "toast_pop",
+                    "teardrop",
+                    "steam",
+                    "chills",
+                    "hic",
+                    "spoon_drop"
+                  ]
+                },
+                "minItems": 0,
+                "maxItems": 3,
+                "uniqueItems": true
+              },
+              "props": {
+                "type": "object",
+                "properties": {
+                  "pan": {
+                    "enum": [
+                      "hidden",
+                      "counter",
+                      "floor"
+                    ]
+                  },
+                  "spoon": {
+                    "enum": [
+                      "hidden",
+                      "counter",
+                      "floor"
+                    ]
+                  },
+                  "glass": {
+                    "enum": [
+                      "hidden",
+                      "counter",
+                      "floor"
+                    ]
+                  },
+                  "toast": {
+                    "enum": [
+                      "hidden",
+                      "counter",
+                      "floor"
+                    ]
+                  },
+                  "onion": {
+                    "enum": [
+                      "hidden",
+                      "counter",
+                      "floor"
+                    ]
+                  },
+                  "flour": {
+                    "enum": [
+                      "hidden",
+                      "counter",
+                      "floor"
+                    ]
+                  },
+                  "radio": {
+                    "enum": [
+                      "hidden",
+                      "counter",
+                      "floor"
+                    ]
+                  },
+                  "toaster": {
+                    "enum": [
+                      "hidden",
+                      "counter",
+                      "floor"
+                    ]
+                  },
+                  "towel": {
+                    "enum": [
+                      "hidden",
+                      "counter",
+                      "floor"
+                    ]
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              },
+              "diagram": {
+                "enum": [
+                  "arm",
+                  "follicle",
+                  "nerve",
+                  "pull",
+                  "wave",
+                  "warm_air",
+                  "fine_hair",
+                  "wiring",
+                  "sound_path",
+                  "blink_guard",
+                  "sneeze_path",
+                  "diaphragm",
+                  "onion_cells"
+                ]
+              },
+              "frames": {
+                "type": "integer",
+                "minimum": 15,
+                "maximum": 1800
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 800
+              },
+              "en": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 800
+              },
+              "id": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 800
+              },
+              "still": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1799
+              },
+              "key": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,39}$"
+              }
+            },
+            "required": [
+              "scene",
+              "camera",
+              "characters",
+              "frames",
+              "key",
+              "note",
+              "en",
+              "id"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 96,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "engine",
+        "canon",
+        "world",
+        "ep",
+        "topic",
+        "stage",
+        "entry",
+        "exit",
+        "initial",
+        "sources",
+        "beats"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "scene": {
+          "enum": [
+            "kitchen_morning",
+            "living_room",
+            "workshop_evening"
+          ]
+        },
+        "camera": {
+          "enum": [
+            "two_shot",
+            "jules_close",
+            "oren_close",
+            "follow_falling_object",
+            "counter",
+            "push_in",
+            "arm"
+          ]
+        },
+        "characters": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "JULES_01"
+                  },
+                  "action": {
+                    "enum": [
+                      "idle",
+                      "curious",
+                      "cold",
+                      "startle",
+                      "blink",
+                      "sneeze",
+                      "hiccup",
+                      "tears",
+                      "groove"
+                    ]
+                  },
+                  "delay": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 60
+                  },
+                  "amount": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "gaze": {
+                    "type": "number",
+                    "minimum": -1,
+                    "maximum": 1
+                  },
+                  "lookY": {
+                    "type": "number",
+                    "minimum": -1,
+                    "maximum": 1
+                  },
+                  "blink": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "hold": {
+                    "enum": [
+                      false,
+                      true
+                    ]
+                  },
+                  "after": {
+                    "enum": [
+                      "start",
+                      "impact"
+                    ]
+                  },
+                  "target": {
+                    "enum": [
+                      "pan",
+                      "spoon",
+                      "glass",
+                      "onion",
+                      "toast"
+                    ]
+                  }
+                },
+                "required": [
+                  "id",
+                  "action"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "OREN_01"
+                  },
+                  "action": {
+                    "enum": [
+                      "idle",
+                      "watch",
+                      "cold",
+                      "startle",
+                      "blink",
+                      "paw",
+                      "judge",
+                      "groove",
+                      "push_object",
+                      "tap_radio"
+                    ]
+                  },
+                  "delay": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 60
+                  },
+                  "amount": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "gaze": {
+                    "type": "number",
+                    "minimum": -1,
+                    "maximum": 1
+                  },
+                  "lookY": {
+                    "type": "number",
+                    "minimum": -1,
+                    "maximum": 1
+                  },
+                  "blink": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "hold": {
+                    "enum": [
+                      false,
+                      true
+                    ]
+                  },
+                  "after": {
+                    "enum": [
+                      "start",
+                      "impact"
+                    ]
+                  },
+                  "target": {
+                    "enum": [
+                      "pan",
+                      "spoon",
+                      "glass",
+                      "onion",
+                      "toast"
+                    ]
+                  }
+                },
+                "required": [
+                  "id",
+                  "action"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": false
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "wind",
+              "splash",
+              "sound",
+              "dust",
+              "notes",
+              "toast_pop",
+              "teardrop",
+              "steam",
+              "chills",
+              "hic",
+              "spoon_drop"
+            ]
+          },
+          "minItems": 0,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "props": {
+          "type": "object",
+          "properties": {
+            "pan": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "spoon": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "glass": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "toast": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "onion": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "flour": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "radio": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "toaster": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            },
+            "towel": {
+              "enum": [
+                "hidden",
+                "counter",
+                "floor"
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "diagram": {
+          "enum": [
+            "arm",
+            "follicle",
+            "nerve",
+            "pull",
+            "wave",
+            "warm_air",
+            "fine_hair",
+            "wiring",
+            "sound_path",
+            "blink_guard",
+            "sneeze_path",
+            "diaphragm",
+            "onion_cells"
+          ]
+        },
+        "frames": {
+          "type": "integer",
+          "minimum": 15,
+          "maximum": 1800
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800
+        },
+        "en": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 800
+        },
+        "id": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 800
+        },
+        "still": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1799
+        },
+        "key": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,39}$"
+        }
+      },
+      "required": [
+        "scene",
+        "camera",
+        "characters"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}
