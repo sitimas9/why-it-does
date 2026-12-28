@@ -21,12 +21,37 @@ class Runtime(unittest.TestCase):
                 "tools/series.py",
                 "tools/wid.py",
                 "engine/series/segment/lock.json",
+                "engine/series/segment/look.mjs",
+                "engine/wid/catalog.json",
+                "engine/wid/studio/compare.js",
                 "engine/wid/characters/cast.js",
                 "engine/series/segment/evidence.py",
             }
             <= set(frozen)
         )
         self.assertFalse(any(p.startswith("private/") for p in frozen))
+
+    def test_visual_contract(self):
+        self.assertEqual(MULAI.verify_engine()["visual"], "WID-3.1.0")
+        doc = core.story.read(core.story.DEMO / "demo.json")
+        shot = doc["beats"][-1]
+        shot["diagram"] = "compare"
+        with self.assertRaises(ValueError):
+            core.story.compile_story(doc)
+        trial = shot["experiment"] = dict(a=1, b=9, kind="wheel", phase="trace")
+        core.story.compile_story(doc)
+        for patch in (dict(a=0), dict(b=10), dict(kind="anything"), dict(phase="paint"),
+                      dict(tint="#ff00ff"), dict(a=True)):
+            shot["experiment"] = {**trial, **patch}
+            with self.subTest(patch=patch), self.assertRaises(ValueError):
+                core.story.compile_story(doc)
+        del shot["experiment"]
+        del shot["diagram"]
+        shot["visual"] = {"sat": 1.2}
+        with self.assertRaises(ValueError):
+            core.story.compile_story(doc)
+        with self.assertRaises(ValueError):
+            source.tone(b"")
 
     def test_rewrites_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -39,6 +64,9 @@ class Runtime(unittest.TestCase):
             for name in (
                 "MULAI.py",
                 "engine/series/segment/lock.json",
+                "engine/series/segment/look.mjs",
+                "engine/wid/catalog.json",
+                "engine/wid/studio/compare.js",
                 "engine/wid/characters/cast.js",
                 "engine/series/segment/render.py",
                 "tools/segment.py",

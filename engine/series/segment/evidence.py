@@ -125,6 +125,7 @@ def manifest(out, *, key=None, cut=None, lang=None, ops=()):
         r["size"] == expected
         and r["fps"] == 30
         and r["device"]["size"] == expected
+        and r.get("visual") == r["device"].get("visual") == c.story.CAT["visual"]["id"]
         and r["device"]["revision"] == source.LOCK["three"],
         "Spesifikasi panggung tidak cocok",
     )
@@ -232,6 +233,7 @@ def verify(out, *, key=None, cut=None, lang=None, ops=(), complete=False, pack=N
     MULAI.verify_engine()
     return dict(
         verified=True,
+        visual=r["visual"],
         runtime=MULAI.PIN,
         episode=r["episode"],
         cut=r["cut"],

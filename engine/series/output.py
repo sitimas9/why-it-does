@@ -190,6 +190,7 @@ def export(args):
                     "continuity",
                     "direction",
                     "profile",
+                    "visual",
                     "device",
                     "software_requested",
                 )

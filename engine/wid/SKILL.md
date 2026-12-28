@@ -1,9 +1,11 @@
 ---
 name: why-it-does-engine
-description: Produce, validate or hand off Why It Does episodes for Jules and Si Oren. Use for Body on Autopilot, One Chaotic Morning, Ginger, JULES_01, OREN_01, WID Engine v2 or EP.29–35. Supports Muse, Dot and other agents with repository access.
+description: Produce, validate or hand off Why It Does episodes for Jules and Si Oren. Use for Body on Autopilot, One Chaotic Morning, Ginger, JULES_01, OREN_01, WID Engine v2 or EP bernomor. Supports Muse, Dot and other agents with repository access.
 ---
 
 # Agent produksi Why It Does
+
+Ikuti [profil WID 3.1](../series/VISUAL.md) untuk semua hasil produksi. Seri harian memakai `--cut short` dan `visual=WID-3.1.0`. Contoh wide hanya untuk edisi panjang terpisah.
 
 Gunakan dari akar repo. Baca [profil](../../worlds/body-on-autopilot/PROFIL.md), [memori](../../worlds/body-on-autopilot/memori.json), lalu [panduan operasional](README.md) sesuai tugas. Untuk permintaan AFTER IV gunakan petunjuk Blueprint di akar.
 

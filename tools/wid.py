@@ -119,6 +119,7 @@ def report(data):
         episode=data["doc"]["ep"],
         stage=data["doc"]["stage"],
         canon=BASE["canon"],
+        visual=CAT["visual"]["id"],
         frames=data["total"],
         seconds=data["total"] / FPS,
         beats=len(data["beats"]),
@@ -130,6 +131,7 @@ def report(data):
 
 def audit(folder, release):
     receipt = read(folder / "receipt.json")
+    require(receipt.get("visual") == CAT["visual"]["id"], "Profil visual berbeda.")
     require(receipt["release"] == release, "Hasil menggunakan rilis berbeda.")
     for k in receipt["files"]:
         p = folder / k

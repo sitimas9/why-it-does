@@ -11,6 +11,7 @@ MODULES = [
     "studio/motion.js",
     "studio/stage.js",
     "studio/diagrams.js",
+    "studio/compare.js",
 ]
 
 
@@ -289,6 +290,7 @@ def export(data, args, release):
     receipt = dict(
         engine=CAT["engine"],
         canon=CAT["canon"],
+        visual=CAT["visual"]["id"],
         release=release,
         op=args.op,
         story=data["sha256"],

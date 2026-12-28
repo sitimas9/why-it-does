@@ -1,11 +1,13 @@
 import * as T from 'three';
 import { createStage } from './core/stage.js';
+import { installLook, reflect } from './look.mjs';
 import { build } from './set.mjs';
 
 export async function start() {
-  const { tl, world, lang, captions, quality, notes } = await (await fetch('/plan.json')).json();
+  const { tl, world, lang, captions, quality, notes, visual } = await (await fetch('/plan.json')).json();
   await document.fonts.load('850 50px Mont');
   const ctx = await createStage();
+  installLook(ctx, visual);
   const { W, H, scene, renderer, camera } = ctx;
   const out = document.createElement('canvas');
   out.width = W;
@@ -19,6 +21,7 @@ export async function start() {
     const t = f / 30,
       u = (f - shot.start) / Math.max(1, shot.end - shot.start - 1);
     director(shot, t, u, notes[shot.id] || {});
+    reflect(ctx, t);
     ctx.render(t);
     if (renderer.getContext().isContextLost() || renderer.getContext().getError())
       throw Error('WebGL context failed');
@@ -56,6 +59,7 @@ export async function start() {
     aspect: camera.aspect,
     buffer: ctx.post.size,
     revision: T.REVISION,
+    visual: ctx.wid.id,
     clock: ctx.L.DUR,
   };
 }

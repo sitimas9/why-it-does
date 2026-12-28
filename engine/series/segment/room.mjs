@@ -18,6 +18,8 @@ import {
   graphic,
 } from './workshop.mjs';
 
+import { leafMaterial, lighting, water, pavingMaterial } from './look.mjs';
+
 function greenery(p, x, y, z, s) {
   const pot = node(p, x, y, z);
   pot.scale.setScalar(s);
@@ -35,7 +37,7 @@ function greenery(p, x, y, z, s) {
       0.112,
       h * 0.36,
       0.048,
-      ['#087059', '#25a065', '#66b841'][i % 3],
+      leafMaterial(['#28604c', '#458267', '#81a35b'][i % 3]),
     );
     leaf.rotation.order = 'YXZ';
     leaf.rotation.y = a;
@@ -177,16 +179,17 @@ function interior(p, k, color, night, style) {
   p.add(light);
   return (t) => lamps.forEach((l, i) => (l.rotation.z = 0.025 * Math.sin(t * 1.9 + i)));
 }
-function exterior(p, k, color, night, water, notes) {
-  box(p, 0, 0, -6, 36, 0.035, 8, water ? '#289caf' : '#bea186');
-  if (water) {
+function exterior(ctx, p, k, color, night, byWater, notes) {
+  const bed = box(p, 0, 0, -6, 36, 0.035, 8, '#bea186');
+  if (byWater) water(ctx, bed);
+  if (byWater) {
     for (let i = -5; i <= 5; i++) box(p, i * 0.64, 0.51, -1.27, 0.062, 1.02, 0.07, '#205374');
     for (const y of [0.18, 0.63, 1.01]) box(p, 0, y, -1.26, 12, 0.055, 0.072, '#205374');
     for (let j = 0; j < 9; j++)
       box(p, j * 0.81 - 3.42, 0.019, -2.35 - (j % 3) * 0.91, 0.64, 0.01, 0.054, '#83d8df');
   }
   for (let i = -3; i <= 3; i++) {
-    const z = water ? -9 : -3.68,
+    const z = byWater ? -9 : -3.68,
       x = i * 2.12;
     box(
       p,
@@ -205,7 +208,7 @@ function exterior(p, k, color, night, water, notes) {
       egg(p, x + j * 0.222, 2.079, z + 1.48, 0.113, 0.098, 0.035, c);
     }
   }
-  if (water) {
+  if (byWater) {
     box(p, 1.99, 1.4, -1.99, 2.07, 2.8, 1.2, color, 0.04);
     pane(p, 1.99, 0.98, -1.38, 1.51, 0.91, night);
     dial(p, 1.99, 2.62, -1.11, 0.29);
@@ -249,9 +252,9 @@ export function location(ctx, p, w, shot, notes) {
   ctx.setState(state, inside, true);
   ctx.setShadow({ cx: 0, cz: 0, half: 5, dist: 30, near: 5, far: 60, normalBias: 0.006, bias: -0.00035 });
   ctx.scene.background = new T.Color(night ? '#233059' : shot.light === 'day' ? '#72d1ef' : '#ffb080');
-  ctx.sun.intensity = inside ? (night ? 1.45 : 3.75) : night ? 2.08 : 5.1;
-  ctx.scene.environmentIntensity = night ? 0.41 : 0.89;
-  box(p, 0, -0.091, 0.96, 16, 0.18, loc.set === 'water' ? 5 : 12, loc.set === 'street' ? '#dabb94' : oak);
+  ctx.waterSurface = null;
+  lighting(ctx, inside, night);
+  box(p, 0, -0.091, 0.96, 16, 0.18, loc.set === 'water' ? 5 : 12, loc.set === 'street' ? pavingMaterial() : oak);
   if (notes.gallery) {
     box(p, 0, 2.15, -2.15, 14, 5, 0.1, loc.color);
     for (let i = -6; i <= 6; i++) box(p, i * 0.59, 1.65, -2.04, 0.027, 5, 0.08, bronze);
@@ -260,5 +263,5 @@ export function location(ctx, p, w, shot, notes) {
   }
   return inside
     ? interior(p, shot.location, loc.color, night, notes.style)
-    : exterior(p, shot.location, loc.color, night, loc.set === 'water', notes);
+    : exterior(ctx, p, shot.location, loc.color, night, loc.set === 'water', notes);
 }

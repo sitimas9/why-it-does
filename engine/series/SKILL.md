@@ -1,13 +1,15 @@
 ---
 name: why-it-does-series
-description: Run Why It Does Engine 3.0 for One Cat, Twelve Owners, S01E01–S01E10, Jules and Si Oren with the frozen Segment Zero 1.2.0 renderer. Use for production, verification and editorial handoff in Muse and other agents.
+description: Run Why It Does Engine 3.1 for One Cat, Twelve Owners, S01E01–S01E10, Jules and Si Oren with the frozen Segment Zero 1.2.0 renderer. Use for production, verification and editorial handoff in Muse and other agents.
 ---
 
 # Mulai dari sesi baru
 
+Ikuti [profil WID 3.1](VISUAL.md) untuk semua hasil produksi. Seri harian memakai `--cut short` dan `visual=WID-3.1.0`. Contoh wide hanya untuk edisi panjang terpisah.
+
 Gunakan [instruksi Muse](../../MUSE-MULAI.txt) dan `MULAI.py` dari rilis yang sama di setiap sesi. Jika ada ZIP privat, ekstrak ke ruang kerja privat. Jalankan dari folder yang memuat `MULAI.py`. Gunakan kode yang disediakan. Jangan membuat renderer, halaman, skrip pembungkus atau rig sendiri. Jangan mengubah daftar hash, peluncur, engine, tools, receipt atau isi run yang sudah selesai.
 
-1. Cocokkan permintaan kreator dengan ID episode, tahap, bahasa dan format. S01E01–S01E10 memakai WID v3 × Segment Zero 1.2.0, Three r170 dan WID-DUO-1.0.0. EP.29–35 klasik memakai JSON v2 dan `python3 -IB MULAI.py EP30` dengan nomor yang benar. H01 dan seterusnya mengikuti proyek AFTER IV.
+1. Cocokkan permintaan kreator dengan ID episode, tahap, bahasa dan format. S01E01–S01E10 memakai WID v3 × Segment Zero 1.2.0, Three r170 dan WID-DUO-1.0.0. EP bernomor klasik memakai JSON v2 dan `python3 -IB MULAI.py EP30` dengan nomor yang benar. H01 dan seterusnya mengikuti proyek AFTER IV.
 2. Jalankan perintah berikut. Ganti S01E01 sesuai tugas. Bila diminta melanjutkan, lihat `next` dan `stale`. Jika rilis berubah, sumber tidak lengkap atau tidak ada terminal, laporkan kendala yang bisa diperiksa. Hentikan jalur yang gagal. Demo hanya atas permintaan eksplisit. Jangan menyusun ulang dari HTML, tangkapan layar, atau teks deskripsi.
 
 ~~~sh

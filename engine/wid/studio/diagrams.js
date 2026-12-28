@@ -24,6 +24,11 @@
       g.arc(x, y, 1190 * a, 0, 2 * PI);
       g.clip();
     }
+    if (k === 'compare') {
+      WIDCompare.draw(g, s, plain, id);
+      g.restore();
+      return;
+    }
     const ranges = {
       arm: [0.74, 2],
       follicle: [2, 3],

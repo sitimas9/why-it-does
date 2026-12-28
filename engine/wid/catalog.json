@@ -2,6 +2,67 @@
   "engine": "2.0.0",
   "canon": "WID-DUO-1.0.0",
   "world": "body-on-autopilot",
+  "visual": {
+    "id": "WID-3.1.0",
+    "light": {
+      "indoor": [
+        3.35,
+        1.39
+      ],
+      "outdoor": [
+        4.6,
+        1.94
+      ],
+      "fill": [
+        0.81,
+        0.43
+      ],
+      "inFog": 0.002,
+      "outFog": 0.014,
+      "dayBloom": 0.05,
+      "nightBloom": 0.095
+    },
+    "post": {
+      "sat": 0.81,
+      "contrast": 0.115,
+      "aoStr": 0.62,
+      "aoRad": 0.29,
+      "fogMax": 0.48,
+      "vig": 0.085,
+      "thr": 2.5,
+      "sharp": 0.08,
+      "split": 0.13
+    },
+    "puppet": {
+      "shadeK": 0.31,
+      "rimK": 0.125,
+      "satK": 1.0
+    },
+    "contact": {
+      "strength": 0.91,
+      "height": 0.108
+    },
+    "acesMix": 0.28,
+    "flat": {
+      "kitchen_morning": [
+        "#355664",
+        "#e9dfc5",
+        0.21
+      ],
+      "living_room": [
+        "#5a4a51",
+        "#f2dab8",
+        0.24
+      ],
+      "workshop_evening": [
+        "#132b46",
+        "#6b757f",
+        0.18
+      ],
+      "grain": 0.029,
+      "edge": 0.16
+    }
+  },
   "format": { "width": 1080, "height": 1920, "fps": 30, "subtitleY": 1340, "safeWidth": 836 },
   "scene": ["kitchen_morning", "living_room", "workshop_evening"],
   "camera": ["two_shot", "jules_close", "oren_close", "follow_falling_object", "counter", "push_in", "arm"],
@@ -33,7 +94,8 @@
     "blink_guard",
     "sneeze_path",
     "diaphragm",
-    "onion_cells"
+    "onion_cells",
+    "compare"
   ],
   "physics": {
     "reach": 0.45,

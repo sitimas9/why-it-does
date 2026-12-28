@@ -16,7 +16,7 @@ jobs:
           persist-credentials: false
       - name: Check WID launcher and release before running project code
         run: |
-          printf '%s  %s\n' '7a77aa998cc627a8b3f2ca0f9616fc852a21ffac4e9b35067f1296ada47711fe' 'MULAI.py' | sha256sum --check --strict -
+          printf '%s  %s\n' '012946baa159070d7cbbf2721c34cb67bb1bef8bebd19056220ce32654f5c5ec' 'MULAI.py' | sha256sum --check --strict -
           if git ls-files -- private/ engine/series/ engine/wid/ worlds/one-cat/ episodes/one-cat/ episodes/body-on-autopilot/ | grep -Ei '(^private/|[.](mp4|zip|wav|mov|mp3)$)'; then
             echo 'Keep WID production files outside Git.'
             exit 1

@@ -2,21 +2,22 @@
   "version": "2.0.0",
   "canon": "WID-DUO-1.0.0",
   "files": {
-    "engine/wid/catalog.json": "6b06e116b6779374f02ecdea7f6d1f280c09e797aaf8c7520ea9e8db2ff653de",
+    "engine/wid/catalog.json": "4e119a63cc949beee58c0d165b47cce55c801ef7e01e9b866972d3d046e5e3e1",
     "engine/wid/characters/cast.js": "7922950282262aa174420cdf5463e01a28fcf130bd9626d1b230db252084a42e",
     "engine/wid/characters/identity.json": "778ca224f0a9a302caaa7b31a239c26a746f795847b6f8d0661ff3ff38ff5c59",
-    "engine/wid/episode.schema.json": "3e6d66170bb285dd432d5b4714117b8f8cc75913c2fd5b14fbd6569c0a337733",
+    "engine/wid/episode.schema.json": "271334eed8a2b3e0c2fa878e72a48f95d090d4a04eb61b4ee1db4fe3728451d5",
     "engine/wid/lib/import_v1.py": "f73994a9db6fb5a4923664a424ece54d85e9fb642d94f6d1f1471d85cc420ec8",
-    "engine/wid/lib/media.py": "faa70b1a3c13a0f8f48dcecddd66b3b599a17f1c149847e81e0c59c07bad654e",
-    "engine/wid/lib/story.py": "b5b38dcf94d0ba5ef9b3524bd2a0b2374f9d9627f596a93365757602af2a6581",
-    "engine/wid/studio/diagrams.js": "1ef106fc35b3ca2c35dffbd75012065581005352d6df2249edea0a698b08327e",
+    "engine/wid/lib/media.py": "08125b91411013a2faf78e6b3df10180e91cee3f2f1cc6b8035f5b27728600c7",
+    "engine/wid/lib/story.py": "785bb39a2594f50b62b7dc67259d04245772660e0f94e9902940d968b81fcad4",
+    "engine/wid/studio/diagrams.js": "d5d329bba5a35a310e3c8a1d5245c175ad3c690f109809fa25d42e49cb17bf77",
     "engine/wid/studio/illustration.js": "7b202bcb140789b01f65831bf86ce5e7d7da77b4e29bc65cc176b5f8a7330300",
     "engine/wid/studio/motion.js": "9a5e999503b12b4febcb1030a737057ad0844df35618d51767185ce9f860d535",
     "engine/wid/studio/player.html": "7aef90f482a82b16570334cfff3b2e893464be95fb6d21c0455ef7e2fdbfe75e",
     "engine/wid/studio/player.js": "3db2a455cfed2650a8cb3aaaa28c638706b666510afee246d139c24b24ee19e4",
-    "engine/wid/studio/stage.js": "4e04afa133366ab052f7dffdaeb176bee497682dcbe86cc3512758f96d6eb6ea",
+    "engine/wid/studio/stage.js": "a6081757ba94f84ba87321df9f96276be63698e441c1b84750b120b8968dae0e",
     "engine/wid/style/Montserrat.woff2": "defd0e9855688499a01d8e6f849c74715eeb9ccb014325eb9f0b4fb93afe936a",
     "engine/wid/style/OFL-Montserrat.txt": "e8ea3e532e2fcccd6fc50989bbb31869e424cd5f00dc4f63f866b08a4c2ebd9c",
-    "tools/wid.py": "bebc9f4d32a476c224cef5e196256a685db55ce3f219d992674b7823e65ef82e"
+    "tools/wid.py": "0a60e14c176592a4fa2d44c26eea8ca911555905404128e4be47f6b60315d727",
+    "engine/wid/studio/compare.js": "55a12cbf59d8a7f2448f7757a670b33e109f6976035610d284fd4bf381b573b9"
   }
 }

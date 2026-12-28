@@ -290,6 +290,50 @@
   const { kit, smooth } = WIDIllustration;
   const O = 'OREN_01',
     J = 'JULES_01';
+  // Backdrop only. Keep the model sheet, diagrams, text and shot timing untouched.
+  let paper;
+  function lightSet(g, scene, profile) {
+    const [shade, warmth, strength] = profile[scene];
+    g.save();
+    const field = g.createLinearGradient(40, 380, 1210, 1010);
+    field.addColorStop(0, warmth);
+    field.addColorStop(0.65, shade);
+    field.addColorStop(1, shade);
+    g.globalAlpha = strength;
+    g.fillStyle = field;
+    g.fillRect(-900, -750, 3200, 3550);
+    if (!paper) {
+      paper = document.createElement('canvas');
+      paper.width = paper.height = 128;
+      const ctx = paper.getContext('2d');
+      const pixel = ctx.createImageData(128, 128);
+      let seed = 310;
+      for (let i = 0; i < pixel.data.length; i += 4) {
+        seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+        pixel.data[i] = pixel.data[i + 1] = pixel.data[i + 2] = seed >>> 24;
+        pixel.data[i + 3] = 255;
+      }
+      ctx.putImageData(pixel, 0, 0);
+    }
+    g.globalAlpha = profile.grain;
+    g.fillStyle = g.createPattern(paper, 'repeat');
+    g.fillRect(-900, -750, 3200, 3550);
+    g.restore();
+  }
+  function contact(g, x, y, width, height, distance = 0) {
+    const lift = Math.max(0, Math.min(distance / 260, 1));
+    g.save();
+    g.translate(x + width * 0.25 * lift, y);
+    g.scale(width * (1 + 0.4 * lift), height * (1 + lift));
+    g.globalAlpha = 1 - 0.86 * lift;
+    const penumbra = g.createRadialGradient(0, 0, 0, 0, 0, 1);
+    penumbra.addColorStop(0, '#221827a8');
+    penumbra.addColorStop(0.47, '#261e324a');
+    penumbra.addColorStop(1, '#2a233200');
+    g.fillStyle = penumbra;
+    g.fillRect(-1, -1, 2, 2);
+    g.restore();
+  }
   function draw(g, data, c, frame, lang, plain = false) {
     const s = WIDMotion.sample(data, c, frame),
       {
@@ -309,14 +353,17 @@
     g.scale(z, z);
     g.translate(-x, -y);
     WIDStage.set(g, s);
+    lightSet(g, b.scene, c.visual.flat);
     WIDStage.bench(g);
-    disk(P.julesX, P.floor, 243, 37, '#30233747');
-    disk(P.catX, P.counter - 4, 194, 18, '#30233755');
+    contact(g, P.julesX + 31, P.floor, 267, 42);
+    contact(g, P.julesX - 78, P.floor, 100, 18);
+    contact(g, P.julesX + 78, P.floor, 100, 18);
+    contact(g, P.catX + 12, P.counter, 213, 28);
     const cs = (P.scale * 1000) / WIDCast.LAYOUT[O].unitsPerMetre;
     WIDCast.draw(g, J, P.julesX, P.floor, P.scale, actors[J]);
     WIDCast.draw(g, O, P.catX, P.counter, cs, actors[O]);
     const drawItem = (k, x, y, ang = 0, size = 1) => {
-      disk(x, y + 1, 84 * size, 12 * size, '#22223637');
+      contact(g, x, y + 1, 109 * size, 16 * size);
       WIDStage.prop(g, k, x, y, ang, t, size);
     };
     const taps = b.actors[O]?.action === 'tap_radio';
@@ -334,11 +381,20 @@
       }
     }
     if (fall) {
-      if (s.dt < b.drop.release) disk(fall.x, P.counter, 79, 9, '#22223622');
-      disk(fall.x, P.floor + P.landingOffset, 99, 14, '#22223637');
+      if (s.dt < b.drop.release) contact(g, fall.x, P.counter, 93, 12);
+      const landing = P.floor + P.landingOffset;
+      contact(g, fall.x, landing, 117, 17, landing - fall.y);
       WIDStage.prop(g, fall.name, fall.x, fall.y, fall.angle, t);
     }
     WIDInsets.effects(g, s);
+    g.restore();
+    g.save();
+    const edge = g.createRadialGradient(510, 865, 438, 510, 865, 1210);
+    edge.addColorStop(0, '#10243900');
+    edge.addColorStop(1, '#102439');
+    g.globalAlpha = c.visual.flat.edge;
+    g.fillStyle = edge;
+    g.fillRect(0, 0, 1080, 1920);
     g.restore();
     const origin = [540 + (435 - x) * z, 960 + (871 - y) * z];
     const continuous = (other) =>
